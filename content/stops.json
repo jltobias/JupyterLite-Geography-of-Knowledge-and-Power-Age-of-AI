@@ -730,6 +730,24 @@
     ]
   },
   {
+    "id": "impact-estimates",
+    "year": 2026,
+    "date": "24 Jan 2026",
+    "place": "Sub-Saharan Africa · PEPFAR adult model",
+    "lat": 0,
+    "lon": 22,
+    "theme": "Aid",
+    "type": "End of PEPFAR estimate period",
+    "title": "What does an impact counter count?",
+    "story": "The PEPFAR counter stops at one year. Its adult estimate assumes a three-month treatment interruption. The TB counter compares three paths to service recovery across 26 countries. Neither dashboard records individual deaths as they happen.",
+    "question": "If an AI system used these estimates to rank districts, which local differences in care would it miss?",
+    "refs": [
+      "A24",
+      "A25",
+      "A23"
+    ]
+  },
+  {
     "id": "deliveries",
     "year": 2026,
     "date": "Apr–May 2026",

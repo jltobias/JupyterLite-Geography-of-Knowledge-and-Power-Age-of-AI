@@ -8,6 +8,8 @@
 
 **Guided tours** · [Full history](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/) · [Space and power](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Space) · [Aid and power](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid) · [AI and inequality](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=AI) · [Future scenarios](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Futures)
 
+**Health impact estimates** · [PEPFAR Impact Counter](https://pepfar.impactcounter.com/) · [TB Impact Counter](https://tb.impactcounter.com/) · [What the counters measure](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=impact-estimates)
+
 ## When foreign aid leaves, who holds power?
 
 In Cabo Delgado, Mozambique, relief workers told [CNN](https://www.cnn.com/2025/11/21/africa/mozambique-isis-insurgency-us-aid-cuts-intl-cmd) that some food distributions and water services had stopped. Families were fleeing renewed ISIS attacks. If a family needs food tomorrow, who can help, who sets the terms and who can challenge a refusal?
@@ -28,13 +30,15 @@ Two fictional districts have equal need. One loses half its delivery records. A 
 | [PEPFAR partners in 46 countries](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=pulse) | Among respondents to the [site closure question](https://www.amfar.org/wp-content/uploads/2026/07/PEPFAR-Pulse-Study_2448.pdf#page=17), 21 of 90 local organizations and 4 of 68 international organizations reported at least one closure. | Compare which services each group provided and what reserves they had. These figures count organizations reporting closures, so they cannot tell us the share of patients who lost care. |
 | [Guyana](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=guyana) and [Bosnia and Herzegovina](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=bosnia) | Vaccination coverage exceeded the [study’s benchmark](REFERENCES.md#A20) in Guyana and fell below it in Bosnia and Herzegovina. | Each benchmark estimates what might have happened with continued support. Check earlier trends and other disruptions before attributing either result to withdrawal. |
 
-**[Read the literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html)** · **[Browse all 55 stops](content/stops.json)** · **[Run the atlas locally](#run-the-atlas-locally)**
+**How should we read an impact counter?** The [PEPFAR tracker](REFERENCES.md#A24) shows a fixed estimate for the year ending 24 January 2026. The [TB tracker](REFERENCES.md#A25) compares different paths to restoring services across 26 countries. Both estimate additional deaths under specific assumptions. The [Pulse Study](REFERENCES.md#A23) asked organizations about disruptions they experienced. What local evidence would you need before using any of these figures to prioritize one district?
+
+**[Read the literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html)** · **[Browse all 56 stops](content/stops.json)** · **[Run the atlas locally](#run-the-atlas-locally)**
 
 ## Explore the atlas
 
 Read the six chapters in the **Jupyter Book** or run their Python notebooks in **JupyterLite Lab**. The **2D map** and **rotatable globe** share a timeline, so you can switch views without losing your place.
 
-- **Full history** visits 53 stops from about 500 BCE through Eurostat’s [17 December 2026 release](REFERENCES.md#I13). Use the tour menu to follow space and power, aid and power, or AI and inequality. Select a date to center the view. Drag the globe, use the arrow keys or switch to the flat map. The address preserves the tour, stop and view.
+- **Full history** visits 54 stops from about 500 BCE through Eurostat’s [17 December 2026 release](REFERENCES.md#I13). Use the tour menu to follow space and power, aid and power, or AI and inequality. Select a date to center the view. Drag the globe, use the arrow keys or switch to the flat map. The address preserves the tour, stop and view.
 - **Future scenarios** opens separately. Imagine an appeals desk in Togo in 2030 or competing arrangements for control of a relief register in northern Mozambique in 2040. Both are classroom thought experiments. Their citations supply background only.
 - **[3D data map](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/relief.html)** compares life expectancy at birth across 12 countries at 13 dates. Column height represents years of life expectancy. The companion chart gives the values without perspective distortion.
 

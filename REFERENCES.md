@@ -264,6 +264,13 @@ CNN’s reporting [A16–A17] links three kinds of evidence. Residents describe 
 - <a id="A23"></a>**[A23]** amfAR, Funders Concerned About AIDS, Johns Hopkins Bloomberg School of Public Health, & Data Etc. (2026, July 21). [*Measuring the global impact of PEPFAR disruptions*](https://www.amfar.org/wp-content/uploads/2026/07/PEPFAR-Pulse-Study_2448.pdf). [Study announcement](https://www.amfar.org/news/amfar-pepfar-pulse-study-hiv-service-sites-closed-funding-cuts/).<br>
   **November 2025–April 2026 · 46 countries.** The Pulse Study surveyed 166 direct partners about disruptions in 2025. Table 10 (p. 17) gives different response counts for each question. Among partners that stayed open, 40 (30.5%) reported interruptions in access to data systems (p. 18). Organizations that closed may be missing, others may have declined to participate, and subpartners were outside the survey (p. 23). The direction of selection bias is uncertain.
 
+### How to read the health impact counters
+
+- <a id="A24"></a>**[A24]** [PEPFAR Impact Counter](https://pepfar.impactcounter.com/) · [Methodology](https://pepfar.impactcounter.com/methodology). Accessed 18 December 2026.<br>
+  **24 January 2025–24 January 2026.** The dashboard has stopped updating. Its adult estimate for sub-Saharan Africa assumes an average three-month interruption in HIV treatment and uses a 47% funding share to attribute a portion of modeled deaths to PEPFAR disruption. Local exposure can differ from a regional spending share. The child calculation on the methods page covers three months, while the dashboard displays one year. The page leaves the conversion between those periods unclear.
+- <a id="A25"></a>**[A25]** [Tuberculosis Impact Counter](https://tb.impactcounter.com/) · [Methodology and uncertainty ranges](https://tb.impactcounter.com/methodology). Accessed 18 December 2026.<br>
+  **26 countries with a high TB burden.** The analysts grouped countries by reliance on US funding, modeled one unnamed country per group and extrapolated across the groups. They varied funding dependence to explore uncertainty. The site compares a return to previous service coverage within three months, within a year, or no recovery. Its moving display uses average rates. The published totals cannot locate deaths in a particular district.
+
 ## Health, inequality, connectivity and rights
 
 - <a id="G01"></a>**[G01]** Rosling, H. (2004). [Världshälsan behöver en ny karta. Norr och söder byts mot frisk och sjuk – öster och väster mot rik och fattig](https://pubmed.ncbi.nlm.nih.gov/14763091/). *Läkartidningen, 101*(3), 198–201. Swedish. The article challenges broad geographic divisions in descriptions of health and income. Stockholm is the author’s institutional location.
