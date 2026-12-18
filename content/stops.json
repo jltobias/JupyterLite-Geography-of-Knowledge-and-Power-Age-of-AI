@@ -194,7 +194,8 @@
       "D25",
       "H42",
       "H43",
-      "H44"
+      "H44",
+      "H49"
     ],
     "context": "Fotheringham and Wong explore how the grouping of observations into areas can change statistical relationships. Try combining two neighbouring Georgia counties while keeping every resident in place. Which differences disappear when the map shows a single figure for both?",
     "reading": "P37",
@@ -676,7 +677,7 @@
     "theme": "Space",
     "type": "Author affiliation",
     "title": "Redrawing the health divide",
-    "story": "Hans Rosling challenged the use of broad geographical blocs to describe health and wealth. Compare trajectories over time. Even the size of the gap between two countries depends on the years you choose.",
+    "story": "Hans Rosling challenged the use of broad geographical blocs to describe health and wealth. Mark Monmonier shows how a legend can create a sharp divide. In Data, change the cutoff on the life expectancy map while keeping the year fixed.",
     "question": "Does the Sweden–Mozambique life expectancy gap widen or narrow if you start in 1950 instead of 1800?",
     "refs": [
       "G01",
@@ -685,10 +686,13 @@
       "P36",
       "P39",
       "B41",
-      "B44"
+      "B44",
+      "H49",
+      "H14"
     ],
     "context": "Diez-Roux distinguishes patterns among groups from relationships among individuals. Suppose the wealthier country has longer average life expectancy. To learn whether poorer households there share the advantage, we would need evidence about how health varies within each country.",
-    "reading": "P36"
+    "reading": "P36",
+    "review": "what-changes-when-the-legend-changes"
   },
   {
     "id": "indonesia",

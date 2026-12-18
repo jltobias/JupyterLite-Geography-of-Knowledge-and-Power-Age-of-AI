@@ -23,6 +23,32 @@ class LocalSite(SimpleHTTPRequestHandler):
             pass
 
 
+def check_legend(page, root):
+    page.goto(root + "storymap/relief.html#classify")
+    page.locator("#classify[open] #below").wait_for()
+    page.locator("#prisms .column").nth(11).wait_for()
+    geometry = page.locator("#prisms polygon")
+    shapes = "items => items.map(face => face.getAttribute('points'))"
+    original = geometry.evaluate_all(shapes)
+    for cutoff, expected in [(65, {"moz", "nga"}), (70, {"moz", "nga", "zaf", "tgo"}),
+                             (75, {"moz", "nga", "zaf", "tgo", "ind", "egy"})]:
+        button = page.get_by_role("button", name=f"{cutoff} years", exact=True)
+        button.click()
+        assert button.get_attribute("aria-pressed") == "true"
+        assert page.locator("#below").inner_text() == f"{len(expected)} below {cutoff}"
+        for area in ("#prisms", "#list"):
+            ids = page.locator(area + " .below").evaluate_all("els => els.map(e => e.dataset.country)")
+            assert set(ids) == expected
+        assert geometry.evaluate_all(shapes) == original
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.locator("#slider").press("Home")
+    assert "1800 · 12 of 12" in page.locator("#group-names").inner_text()
+    page.locator("#slider").press("End")
+    assert "2019 · 6 of 12" in page.locator("#group-names").inner_text()
+    page.locator("#classify summary").click()
+    assert page.locator("#classify[open]").count() == 0
+
+
 def run(page, root):
     url = root + "storymap/"
     stops = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
@@ -71,6 +97,8 @@ def run(page, root):
         data.click()
         page.locator(f'#data a[download="{key}.csv"]').wait_for()
         assert page.locator("#data dd").count() == 3
+        if key in ("georgia", "rosling"):
+            assert page.locator('#data a[href="relief.html#classify"]').is_visible(), key
         if key == "dhaka-measles":
             result = page.locator("#data output")
             assert "102%" in result.inner_text()
@@ -128,6 +156,7 @@ def run(page, root):
         btn.click()
         page.wait_for_function("() => !document.querySelector('[role=tabpanel]:not([hidden])').innerText.includes('Opening resources')")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    check_legend(page, root)
     assert not problems, problems
     print(f"All five tabs passed for {len(stops)} stops on {root}")
 

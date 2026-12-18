@@ -148,9 +148,9 @@ In Goa, the convent’s design expressed a plan for religious life. Daily ritual
 
 ## Critical geography in practice
 
-A health ministry is considering a map of missed appointments to decide where to send mobile teams. Before anyone trains a model, six questions could change what gets mapped, who makes the decision and where the teams go. The examples below apply the readings to the atlas. The authors wrote about different places and problems.
+A health ministry is considering a map of missed appointments to decide where to send mobile teams. Before anyone trains a model, seven questions could change what gets mapped, who makes the decision and where the teams go. The examples below apply the readings to the atlas. The authors wrote about different places and problems.
 
-[J. B. Harley](#how-does-a-map-exercise-power) · [David Harvey](#who-pays-for-distance) · [Gearóid Ó Tuathail](#who-names-a-crisis) · [Katherine McKittrick](#what-can-a-ledger-leave-out) · [Linda Tuhiwai Smith](#who-can-authorize-a-second-use-of-data) · [Gillian Rose](#whose-day-does-a-travel-model-assume)
+[J. B. Harley](#how-does-a-map-exercise-power) · [Mark Monmonier](#what-changes-when-the-legend-changes) · [David Harvey](#who-pays-for-distance) · [Gearóid Ó Tuathail](#who-names-a-crisis) · [Katherine McKittrick](#what-can-a-ledger-leave-out) · [Linda Tuhiwai Smith](#who-can-authorize-a-second-use-of-data) · [Gillian Rose](#whose-day-does-a-travel-model-assume)
 
 ### How does a map exercise power?
 
@@ -159,6 +159,8 @@ On a North Carolina highway map, where would you look for the state’s idea of 
 Drawing on [Foucault](#H12), Harley distinguishes two ways power enters cartography [H14, pp. 12–14](https://disp.web.uniroma1.it/sites/default/files/Harley%20-%20deconstructing%20the%20map.pdf#page=12). A patron can commission a survey or keep a map secret. Mapmakers also exercise power whenever they select categories, simplify a coastline or decide which features deserve the largest symbols. Those decisions can shape readers’ judgments without a deliberate plan to mislead.
 
 **Turn the question on this atlas.** In [Kalimantan](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=forests) a single marker locates a study of competing claims [H15](#H15). It tells you nothing about where a family may gather forest products in a particular season. In [Togo](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=novissi), a map of cantons helped decide where an aid programme would operate, while phone records informed individual rankings [I06](#I06). Which people can disappear between the two decisions?
+
+Try changing one of those choices yourself in [Monmonier’s discussion of classification and the atlas experiment](#what-changes-when-the-legend-changes).
 
 ### Who pays for distance?
 
@@ -219,6 +221,17 @@ Compare the [CARE principles](https://jltobias.github.io/JupyterLite-Geography-o
 Take the [New Delhi account](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=delhi-tb) of lost earnings during TB care [A47](#A47). Now return to the fictional [clinic exercise](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/book/02-clinic.html). Imagine that the Market traveller leaves from work and must collect a relative on the way home. Which part of that day fits into a one-way travel time? Ask the traveller to redraw the route and show which booking rule would have to change. The imagined journey tests the model without assigning those circumstances to the person in the report.
 
 - <a id="H48"></a>**[H48]** Rose, G. (1993). [*Feminism and geography: The limits of geographical knowledge*](https://www.wiley-vch.de/en/areas-interest/humanities-social-sciences/sociology-12so/social-identity-12so5/gender-sexuality-12so53/feminism-and-geography-978-0-7456-0818-1). Polity. [Publisher’s description](https://www.wiley.com/en-sg/shop/general-sociology/feminism-and-geography-the-limits-of-geographical-knowledge-p-9780745608181). ISBN 9780745608181.
+
+### What changes when the legend changes?
+
+In *How to Lie with Maps*, **Mark Monmonier** examines how grouping observations can make differences look sharp or make them disappear [H49](#H49). A cartographer must simplify. A reader can test the effect of that choice by holding the observations fixed and changing the dividing line between colours. [Harley](#how-does-a-map-exercise-power) adds a question about authority. Who gets to set that line when a map guides public spending?
+
+**Try the [life expectancy map](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/relief.html#classify).** Keep the year at 2019. With a cutoff of 65 years, Mozambique and Nigeria fall below the line. At 70, South Africa and Togo join them. At 75, Egypt and India join too. The number in the lower group triples from two to six in this twelve-country sample. The estimates, column heights and country rankings stay fixed [G03](#G03).
+
+These illustrative cutoffs come from the atlas exercise. Imagine that an automated rule used the lower group to shortlist countries for a grant. What evidence about need within each country would the rule overlook? Compare [Rosling’s critique of broad regional labels](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=rosling) with the [county counts in Georgia](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=georgia). Moving a colour threshold changes the display. Combining counties changes the units of analysis.
+
+- <a id="H49"></a>**[H49]** Monmonier, M. (1996). [*How to lie with maps*](https://openlibrary.org/books/OL796309M/How_to_Lie_With_Maps) (2nd ed.). University of Chicago Press. See chapter 10, pp. 139–162, especially pp. 145 and 151. [Goodreads reading pointer](https://www.goodreads.com/en/book/show/1005549.How_to_Lie_with_Maps). The [2018 third edition](https://press.uchicago.edu/ucp/books/book/chicago/H/bo27400568.html) revisits data maps in chapter 11, beginning on p. 153.<br>
+  Reproduce the comparison in [chapter 3](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/book/03-gaps.html) or [run the notebook](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/lite/lab/index.html?path=03-gaps.ipynb). The atlas uses the estimates in the CSV before rounding them for display.
 
 ### Before allocating a mobile team
 

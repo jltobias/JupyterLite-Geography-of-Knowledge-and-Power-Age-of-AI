@@ -87,6 +87,10 @@ function targetComparison() {
 }
 function describe(panel,s,guide) {
   panel.append(node("div",s.date+"  ·  "+s.type,"eyebrow"),node("h2",s.place));
+  if (s.id==="rosling" || s.id==="georgia") {
+    panel.append(links(link("Change the legend · 3D life expectancy map","relief.html#classify"),
+      source("H49","Monmonier · How to Lie with Maps")));
+  }
   const dl = node("dl");
   for (const item of guide.rows) dl.append(node("dt",item.label),node("dd",item.value));
   if (s.id==="dhaka-measles") panel.append(targetComparison());

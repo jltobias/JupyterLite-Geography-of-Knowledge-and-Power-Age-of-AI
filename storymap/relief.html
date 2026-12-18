@@ -67,6 +67,27 @@
   .bar {display:block; background:var(--teal); height:100%}
   [aria-pressed=true] .bar {background:var(--red)}
   .hint {margin-top:8px; font-size:.82rem; color:var(--muted)}
+  #classify {border:1px solid var(--rule);border-radius:6px;margin:0 0 20px;background:#fffdf7;scroll-margin-top:12px}
+  #classify summary {cursor:pointer;padding:11px 16px;font-weight:650;color:var(--teal)}
+  #classify summary:focus-visible {outline:3px solid var(--ink)}
+  .experiment {padding:0 16px 14px;font-size:.92rem}
+  .categories,.cutoffs,.counts {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .categories {justify-content:space-between;padding:10px 0}
+  .cutoffs {gap:6px}
+  .cutoffs button {border:1px solid var(--rule);border-radius:4px;min-height:40px;min-width:52px;padding:.4em .85em;font-weight:650}
+  .cutoffs button[aria-pressed=true] {background:var(--ink);color:white;border-color:var(--ink)}
+  .counts {font-weight:650;gap:6px 16px}
+  .counts span::before {content:"";display:inline-block;width:.85em;height:.85em;margin-right:.45em;background:var(--teal)}
+  #below::before {background:var(--red)}
+  #group-names {font-size:.88rem}
+  #classify[open] ~ .columns .column {--lit:#2b9186;--shade:#07514e;--cap:#90d1b7;color:var(--ink)}
+  #classify[open] ~ .columns .column.below {--lit:#d55631;--shade:#96341c;--cap:#f8a562}
+  #classify[open] ~ .columns .column.selected polygon {stroke:var(--ink);stroke-width:1.8}
+  #classify[open] ~ .columns .row[aria-pressed=true] {background:#e4ebea;color:var(--ink);box-shadow:inset 3px 0 var(--ink)}
+  #classify[open] ~ .columns .row .bar {background:var(--teal)}
+  #classify[open] ~ .columns .row.below .bar {background:var(--red)}
+  #classify[open] ~ .columns .readout {border-color:var(--ink)}
+  #classify[open] ~ .columns .value {color:var(--ink)}
   .notes {display:grid; grid-template-columns:1fr 1fr; gap:4vw; margin-top:25px; padding:18px 0; border-top:1px solid var(--ink)}
   .notes p {margin-top:8px; font-size:.93rem; max-width:74ch}
   footer {padding-top:14px; border-top:1px solid var(--rule)}
@@ -113,6 +134,22 @@
       <div id="ticks" aria-hidden="true"></div>
     </div>
   </div>
+  <details id="classify">
+    <summary>Change the legend · Inspired by Mark Monmonier’s <i>How to Lie with Maps</i></summary>
+    <div class="experiment">
+      <p>Keep the year fixed and change the life expectancy cutoff. Watch which countries change colour while their columns stay the same height.</p>
+      <div class="categories">
+        <div class="cutoffs" role="group" aria-label="Life expectancy cutoff in years">
+          <button type="button" aria-pressed="true" value="65">65 years</button>
+          <button type="button" aria-pressed="false" value="70">70 years</button>
+          <button type="button" aria-pressed="false" value="75">75 years</button>
+        </div>
+        <div class="counts"><span id="below"></span><span id="above"></span></div>
+      </div>
+      <p id="group-names" aria-live="polite" aria-atomic="true"></p>
+      <p class="hint">These cutoffs are teaching examples. We use the CSV values before rounding for display. The outline marks your selected country. <a href="../REFERENCES.html#what-changes-when-the-legend-changes">Read the analysis</a> · <a href="../lite/lab/index.html?path=03-gaps.ipynb">Run the calculation</a></p>
+    </div>
+  </details>
   <div class="columns">
     <figure aria-labelledby="map-title">
       <div class="legend"><h2 id="map-title">Life expectancy in 3D</h2><span>Column height in years</span></div>
@@ -295,6 +332,43 @@ function selectCountry(id) {
   byId("change").textContent = change;
 }
 
+const experiment = byId("classify");
+const choices = experiment.querySelectorAll(".cutoffs button");
+function updateLegend() {
+  if (!years) return;
+  const threshold = Number(experiment.querySelector('[aria-pressed="true"]').value);
+  const year = years[Number(slider.value)];
+  const values = samples.get(year);
+  const lower = [];
+  for (const item of document.querySelectorAll("[data-country]")) {
+    const id = item.dataset.country;
+    const value = values.get(id);
+    const below = value < threshold;
+    item.classList.toggle("below", below);
+    if (item.matches("button")) {
+      const name = anchors[id][0];
+      if (below) lower.push(name);
+      const category = below ? "below " : "at or above ";
+      item.setAttribute("aria-label", name + ", " + value.toFixed(1) + " years" +
+        (experiment.open ? ", " + category + threshold + " years" : ""));
+    }
+  }
+  byId("below").textContent = lower.length + " below " + threshold;
+  byId("above").textContent = (values.size - lower.length) + " at or above " + threshold;
+  byId("group-names").textContent = year + " · " + lower.length + " of " + values.size +
+    " below " + threshold + " years" + (lower.length ? " · " + lower.join(", ") : "") + ".";
+}
+for (const button of choices) button.addEventListener("click", () => {
+  for (const choice of choices) choice.setAttribute("aria-pressed", choice === button);
+  updateLegend();
+});
+experiment.addEventListener("toggle", updateLegend);
+function revealExperiment() {
+  if (location.hash === "#classify") experiment.open = true;
+}
+window.addEventListener("hashchange", revealExperiment);
+revealExperiment();
+
 function showYear() {
   const i = Number(slider.value);
   const year = years[i];
@@ -314,6 +388,7 @@ function showYear() {
   byId("spread").textContent = "The gap between the highest and lowest estimates in " + year +
     " was " + gap + " years (" + anchors[first.id][0] + " and " + anchors[last.id][0] + ").";
   selectCountry(selected);
+  updateLegend();
 }
 
 function loadEstimates(csv) {

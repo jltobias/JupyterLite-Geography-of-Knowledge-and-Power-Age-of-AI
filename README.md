@@ -119,6 +119,7 @@ Each chapter is the same notebook in the book and the lab. In the lab, open a nu
 | Scholar | In the literature review | StoryMap case |
 | --- | --- | --- |
 | J. B. Harley | [How does a map exercise power?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#how-does-a-map-exercise-power) | [Kalimantan](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=forests) |
+| Mark Monmonier | [What changes when the legend changes?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#what-changes-when-the-legend-changes) | [Rosling’s health divide](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=rosling) |
 | David Harvey | [Who pays for distance?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#who-pays-for-distance) | [Paris](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=produced) |
 | Gearóid Ó Tuathail | [Who names a crisis?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#who-names-a-crisis) | [Cabo Delgado](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=onset) |
 | Katherine McKittrick | [What can a ledger leave out?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#what-can-a-ledger-leave-out) | [Georgia](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=georgia) |
@@ -126,6 +127,8 @@ Each chapter is the same notebook in the book and the lab. In the lab, open a nu
 | Gillian Rose | [Whose day does a travel model assume?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#whose-day-does-a-travel-model-assume) | [New Delhi](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=delhi-tb) |
 
 [Read Harley’s original article](https://disp.web.uniroma1.it/sites/default/files/Harley%20-%20deconstructing%20the%20map.pdf) · [Try the clinic exercise](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/lite/lab/index.html?path=02-clinic.ipynb) · [Compare aid allocations](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/power.html)
+
+**[Change the map legend](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/relief.html#classify)** · Keep 2019 fixed and move the life expectancy cutoff from 65 to 75 years. How many countries change colour? Compare [Monmonier’s *How to Lie with Maps*](REFERENCES.md#H49) with Harley’s account of cartographic power, then [run the calculation](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/lite/lab/index.html?path=03-gaps.ipynb).
 
 ### Space and power
 
@@ -232,7 +235,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 <!-- BEGIN CITATIONS -->
 
 <details>
-<summary>History, geography and power (48)</summary>
+<summary>History, geography and power (49)</summary>
 
 - [**H01**](REFERENCES.md#H01) Hallock, R. T. (1969). [*Persepolis Fortification Tablets*](https://doi.org/10.83354/9b6c-t494). Oriental Institute Publications 92, University of Chicago. The [institute’s collection notes](https://isac.uchicago.edu/publications/persepolis-fortification-tablets) excerpt pp. 2–6 of D. M. Lewis (1990), “The Persepolis Fortification Texts,” in H. Sancisi-Weerdenburg & A. Kuhrt (Eds.), *Achaemenid History IV: Centre and Periphery*.
 - [**H02**](REFERENCES.md#H02) Mahendra, S. (2021, August 25). [The Islamic world map of 1154](https://blogs.loc.gov/loc/2021/08/the-islamic-world-map-of-1154/). *Timeless*, Library of Congress. See also Pastuch, C. (2022, January 13), [Al-Idrisi’s masterpiece of medieval geography](https://blogs.loc.gov/maps/2022/01/al-idrisis-masterpiece-of-medieval-geography/), *Worlds Revealed*, Library of Congress.
@@ -282,6 +285,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**H46**](REFERENCES.md#H46) Smith, L. T. (2015). [Kaupapa Māori research: Some Kaupapa Māori principles](https://hdl.handle.net/10289/12026). In L. Pihama & K. Southey (Eds.), *Kaupapa rangahau: A reader* (pp. 46–52). Te Kotahi Research Institute. [Research questions, p. 48](https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/c3eb833e-73ff-4239-a595-f64b4a00a36b/content#page=3).
 - [**H47**](REFERENCES.md#H47) Huria, T., Palmer, S. C., Pitama, S., Beckert, L., Lacey, C., Ewen, S., & Smith, L. T. (2019). [Consolidated criteria for strengthening reporting of health research involving Indigenous peoples: The CONSIDER statement](https://doi.org/10.1186/s12874-019-0815-8). *BMC Medical Research Methodology, 19*, Article 173. [Domains 1–2, items 1–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6688310/).
 - [**H48**](REFERENCES.md#H48) Rose, G. (1993). [*Feminism and geography: The limits of geographical knowledge*](https://www.wiley-vch.de/en/areas-interest/humanities-social-sciences/sociology-12so/social-identity-12so5/gender-sexuality-12so53/feminism-and-geography-978-0-7456-0818-1). Polity. [Publisher’s description](https://www.wiley.com/en-sg/shop/general-sociology/feminism-and-geography-the-limits-of-geographical-knowledge-p-9780745608181). ISBN 9780745608181.
+- [**H49**](REFERENCES.md#H49) Monmonier, M. (1996). [*How to lie with maps*](https://openlibrary.org/books/OL796309M/How_to_Lie_With_Maps) (2nd ed.). University of Chicago Press. See chapter 10, pp. 139–162, especially pp. 145 and 151. [Goodreads reading pointer](https://www.goodreads.com/en/book/show/1005549.How_to_Lie_with_Maps). The [2018 third edition](https://press.uchicago.edu/ucp/books/book/chicago/H/bo27400568.html) revisits data maps in chapter 11, beginning on p. 153.
 
 </details>
 
