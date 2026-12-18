@@ -178,11 +178,12 @@ canvas.onkeydown = e => {
   redraw();
 };
 
+// Record tab choices in the hash even while the map files are downloading.
+initTabs();
 try {
   const [data, land] = await Promise.all([readJSON("../content/stops.json"),readJSON("../assets/ne_110m_land.geojson")]);
   stops = data;
   grid = texture(land);
-  initTabs();
   $("theme").onchange = () => go("");
   $("reset").onclick = center;
   $("globe").onclick = () => go(active.id,true);

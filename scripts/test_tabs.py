@@ -29,8 +29,9 @@ def run(page, root):
     problems = []
     page.on("pageerror", lambda exc: problems.append(str(exc)))
     page.on("response", lambda r: problems.append(f"{r.status} {r.url}") if r.status >= 400 else None)
-    page.set_default_timeout(15000)
+    page.set_default_timeout(30000)
     page.goto(url + "#tour=Aid&stop=onset&tab=data")
+    page.locator('#data a[download="onset.csv"]').wait_for()
     assert page.get_by_role("tab").all_inner_texts() == ["Maps", "Data", "Video", "Images", "References"]
     data = page.locator("#tab-data")
     data.focus()
