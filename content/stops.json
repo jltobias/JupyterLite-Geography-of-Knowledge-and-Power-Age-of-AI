@@ -695,6 +695,24 @@
     ]
   },
   {
+    "id": "moz-treatment",
+    "year": 2025,
+    "date": "Sep 2025 · end of FY2025",
+    "place": "Cabo Delgado · comparison with Manica, Mozambique",
+    "lat": -12.5,
+    "lon": 39.5,
+    "theme": "Aid",
+    "type": "Year-on-year comparison",
+    "title": "Who disappears when a clinic stops reporting?",
+    "story": "From Q4 of FY2024 to Q4 of FY2025, reported HIV treatment enrollment rose 9.8% in Cabo Delgado and fell 8.6% in Manica. Five sites in Cabo Delgado stopped reporting. Their earlier reports counted 930 people whose later care is unknown.",
+    "question": "Before an AI system directs outreach staff elsewhere, how could residents check whether people still have access to treatment?",
+    "refs": [
+      "A32",
+      "A31",
+      "A33"
+    ]
+  },
+  {
     "id": "cabo",
     "year": 2025,
     "date": "21 Nov 2025",

@@ -10,6 +10,8 @@
 
 **Health impact estimates** · [PEPFAR Impact Counter](https://pepfar.impactcounter.com/) · [TB Impact Counter](https://tb.impactcounter.com/) · [What the counters measure](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=impact-estimates)
 
+**Reported HIV services** · [amfAR’s PEPFAR country factsheets](https://mer.amfar.org/impact_2025) · [Mozambique data, p. 2](https://mer.amfar.org/factsheets/MOZ_2025_factsheet.pdf#page=2) · [Compare Cabo Delgado and Manica](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=moz-treatment)
+
 ## When foreign aid leaves, who holds power?
 
 In Cabo Delgado, Mozambique, relief workers told [CNN](https://www.cnn.com/2025/11/21/africa/mozambique-isis-insurgency-us-aid-cuts-intl-cmd) that some food distributions and water services had stopped. Families were fleeing renewed ISIS attacks. If a family needs food tomorrow, who can help, who sets the terms and who can challenge a refusal?
@@ -25,6 +27,7 @@ Two fictional districts have equal need. One loses half its delivery records. A 
 | Follow the evidence | What changed | What might explain it? |
 | --- | --- | --- |
 | [Cabo Delgado](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=cabo) | Aid workers reported interruptions amid violence and displacement. | Funding cuts can disrupt services. Fighting can also prevent delivery. [Compare the dates](#mozambique-aid-and-human-rights) before inferring who gained control. |
+| [HIV treatment in Mozambique](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=moz-treatment) | From FY2024 Q4 to FY2025 Q4, the [number reported on treatment](REFERENCES.md#A32) rose 9.8% in Cabo Delgado and fell 8.6% in Manica. | Five sites in Cabo Delgado stopped reporting and six joined. What would a clinic or community group need to check before an AI system used either trend to allocate staff? |
 | [870 African regions](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=conflict-study) | After the US cuts, conflict rose more where prior USAID support was highest. | [Researchers](REFERENCES.md#A18) found smaller effects where institutions placed stronger checks on executive power. |
 | [Sri Lanka](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=sri-lanka) | Vaccination coverage held up after Gavi funding ended. | [Domestic financing, purchasing systems and existing clinics](REFERENCES.md#A19) supported the handover. |
 | [PEPFAR partners in 46 countries](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=pulse) | Among respondents to the [site closure question](https://www.amfar.org/wp-content/uploads/2026/07/PEPFAR-Pulse-Study_2448.pdf#page=17), 21 of 90 local organizations and 4 of 68 international organizations reported at least one closure. | Compare which services each group provided and what reserves they had. These figures count organizations reporting closures, so they cannot tell us the share of patients who lost care. |
@@ -34,13 +37,13 @@ Two fictional districts have equal need. One loses half its delivery records. A 
 
 **Whose access can a total hide?** [The Aid Report](https://www.theaidreport.us/as-a-result-of-us-foreign-aid-funding-cuts-pepfar-has-stopped-collecting) highlights a change in PEPFAR reporting. For October 2024 through March 2025, [PEPFAR’s guidance](REFERENCES.md#A27) retained HIV testing and treatment totals while dropping breakdowns by key population. A district could maintain its total even as fewer people in one community received care. An AI system assigning outreach staff from totals alone could miss that loss. Compare [field accounts](REFERENCES.md#A28) with [what the public could see](REFERENCES.md#A30) before drawing conclusions about access.
 
-**[Read the literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html)** · **[Citations and credits](#citations-and-resource-credits)** · **[Browse all 56 stops](content/stops.json)** · **[Run the atlas locally](#run-the-atlas-locally)**
+**[Read the literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html)** · **[Citations and credits](#citations-and-resource-credits)** · **[Browse all 57 stops](content/stops.json)** · **[Run the atlas locally](#run-the-atlas-locally)**
 
 ## Explore the atlas
 
 Read the six chapters in the **Jupyter Book** or run their Python notebooks in **JupyterLite Lab**. The **2D map** and **rotatable globe** share a timeline, so you can switch views without losing your place.
 
-- **Full history** visits 54 stops from about 500 BCE through Eurostat’s [17 December 2026 release](REFERENCES.md#I13). Use the tour menu to follow space and power, aid and power, or AI and inequality. Select a date to center the view. Drag the globe, use the arrow keys or switch to the flat map. The address preserves the tour, stop and view.
+- **Full history** visits 55 stops from about 500 BCE through Eurostat’s [17 December 2026 release](REFERENCES.md#I13). Use the tour menu to follow space and power, aid and power, or AI and inequality. Select a date to center the view. Drag the globe, use the arrow keys or switch to the flat map. The address preserves the tour, stop and view.
 - **Future scenarios** opens separately. Imagine an appeals desk in Togo in 2030 or competing arrangements for control of a relief register in northern Mozambique in 2040. Both are classroom thought experiments. Their citations supply background only.
 - **[3D data map](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/relief.html)** compares life expectancy at birth across 12 countries at 13 dates. Column height represents years of life expectancy. The companion chart gives the values without perspective distortion.
 
@@ -122,6 +125,7 @@ Reviewed 18 December 2026. The project favors public-domain and CC0 inputs. **Th
 | [Mozambique financial series](content/aid.csv) | [ForeignAssistance.gov](https://foreignassistance.gov/data), U.S. Department of State and USAID, Managing Agency Summary, via [Andrew Heiss’s archive](https://foreignassistance.andrewheiss.com/), [3 February 2025 snapshot](REFERENCES.md#G06). [Copyright-free government work, attribution requested](https://catalog.data.gov/dataset/foreignassistance-gov). We selected MOZ and managing agency USAID, reshaped 48 amounts into 24 fiscal years in current USD. The snapshot can differ from revisions. FY2025 and FY2026 are absent. |
 | Food assistance | [WFP Mozambique Country Brief, May 2026, pp. 1–2](REFERENCES.md#A09) supplies the April reach and two-month target. Chapter 5 compares their time periods. |
 | HIV services | The [PEPFAR Pulse Study, Table 10, p. 17](REFERENCES.md#A23) supplies the counts of partner organizations reporting at least one site closure. Chapter 5 calculates percentages and their difference from 21/90 and 4/68. The survey also reports interruptions to data access on p. 18. |
+| HIV treatment by province | [amfAR’s country factsheets](REFERENCES.md#A31) draw on PEPFAR Monitoring, Evaluation, and Reporting (MER) data. Chapter 5 uses the [Mozambique factsheet, p. 2](REFERENCES.md#A32) to calculate how sites entering and leaving the reports affect the count. The [peer-reviewed study](REFERENCES.md#A33) explains the reporting groups. |
 | Health projections | The [PEPFAR Impact Counter](REFERENCES.md#A24) supplies the HIV scenario and time period. Chapter 5 reproduces the three one-year TB estimates and bounds from the [TB Impact Counter methods](REFERENCES.md#A25) for comparison. Both counters model outcomes. |
 | Power and rights | The atlas adapts Table 2 (p. 7) of [Eshete et al.](REFERENCES.md#A21) into questions about a relief list. Figure 4 (p. 8) informs a fictional exercise. © 2026 The Author(s), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [Universal Declaration of Human Rights](REFERENCES.md#G04), Articles 19, 25 and 27, frames the discussion of rights. |
 | Teaching examples | The clinic journeys, eligibility exercise, relief registers, allocation experiment and future assumptions are original fictional examples. No individual records, article figures, book covers or third-party map images are bundled. |
@@ -200,7 +204,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 </details>
 
 <details>
-<summary>Aid, health and public authority (30)</summary>
+<summary>Aid, health and public authority (33)</summary>
 
 - [**A01**](REFERENCES.md#A01) Forquilha, S., & Pereira, J. (2020). [Face ao conflito no Norte, o que pode Moçambique aprender com a sua própria guerra civil (1976–1992)? Uma análise das dinâmicas da insurgência em Cabo Delgado](https://www.iese.ac.mz/wp-content/uploads/2020/12/SForquilhaJPereira-Desafios-2020.pdf). In *Desafios para Moçambique 2020* (pp. 47–55). Instituto de Estudos Sociais e Económicos.
 - [**A02**](REFERENCES.md#A02) Morier-Genoud, E. (2020). [The jihadi insurgency in Mozambique: origins, nature and beginning](https://doi.org/10.1080/17531055.2020.1789271). *Journal of Eastern African Studies, 14*(3), 396–412.
@@ -232,6 +236,9 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**A28**](REFERENCES.md#A28) Physicians for Human Rights. (2025, August). [*On the Brink of Catastrophe: U.S. Foreign Aid Disruption to HIV Services in Tanzania and Uganda*](https://phr.org/wp-content/uploads/2025/09/On-the-Brink-of-Catastrophe-U.S.-Foreign-Aid-Disruption-to-HIV-Services-in-Tanzania-and-Uganda_PHR_September-2025.pdf#page=18). Research brief, pp. 16, 18, 23.
 - [**A29**](REFERENCES.md#A29) Godbole, R. (2025, September 17). [*Analyzing USAID Program Disruptions: Implications for PEPFAR Programming and Beneficiaries*](https://www.cgdev.org/publication/analyzing-usaid-program-disruptions-implications-pepfar-programming-and-beneficiaries). CGD Note, Center for Global Development.
 - [**A30**](REFERENCES.md#A30) Kates, J., Rouw, A., & Nandakumar, A. (2026, April 23, updated September 21). [What We Know from the Latest PEPFAR Data: Analysis of FY 2025 Quarter 4 Results](https://www.kff.org/global-health-policy/what-we-know-from-the-latest-pepfar-data-analysis-of-fy-2025-quarter-4-results/). KFF.
+- [**A31**](REFERENCES.md#A31) amfAR, The Foundation for AIDS Research. (n.d.). [PEPFAR Program Status](https://mer.amfar.org/impact_2025). *PEPFAR Monitoring, Evaluation, and Reporting Database*. [Data sources](https://mer.amfar.org/about/sources). Accessed 18 December 2026.
+- [**A32**](REFERENCES.md#A32) amfAR, Andelson Office of Public Policy. (n.d.). [*Mozambique: PEPFAR 2025 Data Release*](https://mer.amfar.org/factsheets/MOZ_2025_factsheet.pdf#page=2). Country factsheet, pp. 1–2, 4. Accessed 18 December 2026. Chapter 5 uses aggregate values from two provincial rows of the treatment table on p. 2.
+- [**A33**](REFERENCES.md#A33) Honermann, B., Grimsrud, A., Lankiewicz, E., Sherwood, J., & Millett, G. (2026). [The impact of the United States foreign aid freeze on HIV service delivery in PEPFAR-supported countries: A facility-level analysis of 2024–2025 programme data](https://pmc.ncbi.nlm.nih.gov/articles/PMC13405359/). *Journal of the International AIDS Society, 29*(8), e70182. [DOI](https://doi.org/10.1002/jia2.70182) · [Earlier preprint linked by amfAR](https://doi.org/10.64898/2026.04.17.26351143).
 
 </details>
 
