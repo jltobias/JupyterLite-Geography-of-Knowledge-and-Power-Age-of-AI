@@ -1,5 +1,6 @@
 [
   {
+    "key": "M43",
     "file": "clips/paris-sunset.webm",
     "title": "Sunset on Eiffel Tower in Paris (2015)",
     "creator": "Mythomen",
@@ -13,6 +14,7 @@
     "rights": "https://commons.wikimedia.org/wiki/File:Sunset_on_Eiffel_Tower_in_Paris_-_Vimeo.webm#Licensing"
   },
   {
+    "key": "M44",
     "file": "clips/zahna-railway.webm",
     "title": "ICE-Vorüberfahrt bei Zahna im September 2017",
     "creator": "Cmuelle8",
@@ -25,6 +27,7 @@
     "rights": "https://commons.wikimedia.org/wiki/File:ICE-Vor%C3%BCberfahrt_bei_Zahna_im_September_2017.webm#Licensing"
   },
   {
+    "key": "M45",
     "file": "clips/learning-network.webm",
     "title": "MachineLearningLinearAssociativeNetwork (2022)",
     "creator": "Jacopo Bertolotti",

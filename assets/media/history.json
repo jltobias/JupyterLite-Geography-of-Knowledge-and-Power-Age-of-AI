@@ -1,5 +1,6 @@
 [
   {
+    "key": "M01",
     "file": "history/rations.jpg",
     "title": "Sealed clay tablet in Achaemenid Elamite, about 500 BCE",
     "creator": "Achaemenid scribe, The Metropolitan Museum of Art, Rogers Fund, 1936",
@@ -12,6 +13,7 @@
     "caption": "Found near Shiraz, this tablet resembles records from the Persepolis archive. A seal helped officials connect an allocation to the people handling it."
   },
   {
+    "key": "M02",
     "file": "history/palermo.jpg",
     "title": "Roger II of Sicily at the Royal Palace of Naples, 2007",
     "creator": "Louis de Lauban, Wikimedia Commons",
@@ -24,6 +26,7 @@
     "caption": "A later statue in Naples depicts Roger II, the king who commissioned al-Idrisi’s geography in Sicily. Whose knowledge is absent from a portrait of the patron?"
   },
   {
+    "key": "M03",
     "file": "history/oaxaca.jpg",
     "title": "Mixtec carved stone, photographed in 2012",
     "creator": "Gary Todd, National Museum of Anthropology, Mexico City, via Wikimedia Commons",
@@ -36,6 +39,7 @@
     "caption": "Compare this relief in the museum’s Oaxaca gallery with signs on the Teozacoalco map. What evidence would you need to interpret a mark as a place name?"
   },
   {
+    "key": "M04",
     "file": "history/goa.jpg",
     "title": "Basilica of Bom Jesus, Old Goa, 2024",
     "creator": "Blazing Fiery, Wikimedia Commons",
@@ -48,6 +52,7 @@
     "caption": "A nearby church offers a comparison with Santa Mónica. How might walls, seating and sightlines shape collective worship in each building?"
   },
   {
+    "key": "M05",
     "file": "history/goa-street.jpg",
     "title": "Rua Direita in Goa, published in 1596",
     "creator": "Jan Huygen van Linschoten, via Wikimedia Commons",
@@ -60,6 +65,7 @@
     "caption": "This earlier depiction of urban life in Goa predates the sisters’ departure by more than a century. Their route through the city remains unknown."
   },
   {
+    "key": "M06",
     "file": "history/prison.jpg",
     "title": "La Petite Roquette prison, Paris, about 1890",
     "creator": "Hippolyte Blancard, Paris Musées, Musée Carnavalet, PH78008, via Wikimedia Commons",
@@ -73,6 +79,7 @@
     "caption": "This Paris prison offers a comparison with Bentham’s proposal. Which questions about surveillance would require an interior plan?"
   },
   {
+    "key": "M07",
     "file": "history/soho.png",
     "title": "John Snow’s cholera map, modern rendering, 2014",
     "creator": "Netcorredor, Wikimedia Commons",
@@ -85,6 +92,7 @@
     "caption": "Trace the clusters along the streets in this modern redrawing. The map alone cannot establish when investigators acted."
   },
   {
+    "key": "M08",
     "file": "history/exhibit.jpg",
     "title": "Paris Exposition, Champ de Mars, 1900",
     "creator": "Société Industrielle de Photographie, Paris Musées, Musée Carnavalet, PH24640, via Wikimedia Commons",
@@ -98,6 +106,7 @@
     "caption": "This stereograph shows the Paris fairgrounds where audiences encountered exhibitions from around the world. Du Bois’s Georgia data traveled to this fair."
   },
   {
+    "key": "M09",
     "file": "history/poitiers.jpg",
     "title": "West façade of Saint-Pierre Cathedral in Poitiers, 2025",
     "creator": "Patremomni, Wikimedia Commons",
@@ -110,6 +119,7 @@
     "caption": "A contemporary view of a landmark in Foucault’s birthplace. How would you distinguish places in a biography from the places an author studies?"
   },
   {
+    "key": "M10",
     "file": "history/rights.jpg",
     "title": "Palais de Chaillot, Paris, 2016",
     "creator": "Gary Todd, Wikimedia Commons",
@@ -122,6 +132,7 @@
     "caption": "The UN General Assembly adopted the Universal Declaration of Human Rights here in 1948. This photograph shows the site decades later."
   },
   {
+    "key": "M11",
     "file": "history/clinic.jpg",
     "title": "Hôpital Saint-Louis, Paris, 1930–1940",
     "creator": "Unknown photographer, Paris Musées, Musée Carnavalet, PH14002, via Wikimedia Commons",
@@ -134,6 +145,7 @@
     "caption": "Consider the distance between this hospital entrance and a patient’s home. Where in that journey would a clinical record begin?"
   },
   {
+    "key": "M12",
     "file": "history/tunis.jpg",
     "title": "Street in Tunis, 1984",
     "creator": "Ricercastorica, Wikimedia Commons",
@@ -146,6 +158,7 @@
     "caption": "This street scene was photographed eighteen years after Foucault began teaching in Tunis. It provides city context for the appointment."
   },
   {
+    "key": "M13",
     "file": "history/geography.jpg",
     "title": "Paris at the end of the Middle Ages, reconstructed in the late twentieth century",
     "creator": "Unknown artist, Paris Musées, Musée Carnavalet, D.17223, via Wikimedia Commons",
@@ -159,6 +172,7 @@
     "caption": "This later reconstruction of medieval Paris layers different moments in the city’s history. Which boundaries did the mapmaker choose to emphasize?"
   },
   {
+    "key": "M14",
     "file": "history/government.jpg",
     "title": "Courtyard clock at the Collège de France, Paris, 2012",
     "creator": "Jebulon, Wikimedia Commons",
@@ -171,6 +185,7 @@
     "caption": "Foucault lectured at the Collège de France. Consider how timetables and reporting periods organize the activities that institutions can compare."
   },
   {
+    "key": "M15",
     "file": "history/railways.jpg",
     "title": "Paris–Lyon railway tracks, about 1860",
     "creator": "Unknown photographer, The Metropolitan Museum of Art, David Hunter McAlpin Fund, 1997",
@@ -183,6 +198,7 @@
     "caption": "This stereograph shows a different French line from the Bordeaux example. Who could travel along the same tracks under civilian and military control?"
   },
   {
+    "key": "M16",
     "file": "history/los-angeles.jpg",
     "title": "Civic Center and Union Station, Los Angeles, 2014",
     "creator": "Alfred Twu, Wikimedia Commons",
@@ -195,6 +211,7 @@
     "caption": "This aerial view postdates Soja’s book by 25 years. Compare where transport lines meet with the neighborhoods they pass through."
   },
   {
+    "key": "M17",
     "file": "history/survey.jpg",
     "title": "General Karte von Vorderindien, 1836",
     "creator": "Heinrich Berghaus, Atlas von Asia, plate 7. Leibniz-Institut für Länderkunde, Leipzig, via Wikimedia Commons",
@@ -207,6 +224,7 @@
     "caption": "This map published in Gotha honors British surveyor James Rennell. How would a ruler put a border drawn on this atlas sheet into effect?"
   },
   {
+    "key": "M18",
     "file": "history/lesotho.jpg",
     "title": "Rural Maseru District, Lesotho, undated",
     "creator": "Marduk, Wikimedia Commons",
@@ -219,6 +237,7 @@
     "caption": "A view from Thaba Bosiu, shared in 2011. When considering village projects in 1960–75, what other evidence would you need to know which settlements had road access then?"
   },
   {
+    "key": "M19",
     "file": "history/dialogue.jpg",
     "title": "Santiago, Chile, 2015",
     "creator": "Pablo García Saldaña, via Wikimedia Commons",
@@ -231,6 +250,7 @@
     "caption": "Santiago decades after Freire worked on his manuscript. Ask how a resident and a visitor might choose different features to map in this view."
   },
   {
+    "key": "M20",
     "file": "history/rosling.jpg",
     "title": "Campus Solna, Stockholm area, 1996",
     "creator": "Stadsingenjörskontoret, Stadsmuseet i Stockholm, via Wikimedia Commons",
@@ -243,6 +263,7 @@
     "caption": "This map locates Rosling’s research institution. Compare where researchers produce a health estimate with the places and populations the estimate describes."
   },
   {
+    "key": "M21",
     "file": "history/xolobeni.jpg",
     "title": "Port St Johns, Eastern Cape, 2024",
     "creator": "Colanao Khod, Wikimedia Commons",

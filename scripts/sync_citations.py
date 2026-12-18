@@ -27,8 +27,11 @@ def credit_media(references):
     intro, rest = references.split(start)
     _, tail = rest.split(end)
     lines = []
-    for i, item in enumerate(collections(), 1):
-        key = f"M{i:02}"
+    # Keep published links stable when another image joins an earlier collection.
+    for item in sorted(collections(), key=lambda x: x["key"]):
+        key = item["key"]
+        if not re.fullmatch(r"M\d\d", key):
+            raise ValueError(f"Invalid media reference {key}")
         kind = "video" if item["file"].endswith(".webm") else "image"
         lines.append(f'- <a id="{key}"></a>**[{key}]** {item["creator"]}. '
                      f'[{item["title"]}]({item["source"]}) [{kind}]. '

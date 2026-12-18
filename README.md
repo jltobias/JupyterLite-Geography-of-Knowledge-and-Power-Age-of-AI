@@ -37,7 +37,7 @@ Two fictional districts have equal need. One loses half its delivery records. A 
 
 **Whose access can a total hide?** [The Aid Report](https://www.theaidreport.us/as-a-result-of-us-foreign-aid-funding-cuts-pepfar-has-stopped-collecting) highlights a change in PEPFAR reporting. For October 2024 through March 2025, [PEPFAR’s guidance](REFERENCES.md#A27) retained HIV testing and treatment totals while dropping breakdowns by key population. A district could maintain its total even as fewer people in one community received care. An AI system assigning outreach staff from totals alone could miss that loss. Compare [field accounts](REFERENCES.md#A28) with [what the public could see](REFERENCES.md#A30) before drawing conclusions about access.
 
-**[Read the literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html)** · **[Citations and credits](#citations-and-resource-credits)** · **[Browse all 57 stops](content/stops.json)** · **[Run the atlas locally](#run-the-atlas-locally)**
+**[Read the literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html)** · **[Citations and credits](#citations-and-resource-credits)** · **[Browse all 62 stops](content/stops.json)** · **[Run the atlas locally](#run-the-atlas-locally)**
 
 ## Explore the atlas
 
@@ -50,12 +50,12 @@ Read the six chapters in the **Jupyter Book** or run their Python notebooks in *
 Switch tabs to compare the same evidence across stops. Use the left and right arrow keys on the tab bar or select a tab by name. **Next** keeps that tab open. Copy the address to share your place.
 
 - **Maps** lets you rotate the globe or pan the 2D map. **Data** gives three observations, a limit on interpretation, a downloadable CSV and a related lesson. Historical records and scenarios include qualitative evidence.
-- **Video** includes a silent 18-second map explanation and transcript for each stop. Six stops also include a CC0 clip. The CNN field report opens on CNN’s site.
+- **Video** includes a silent 18-second map explanation and transcript for each stop. Six stops also include a CC0 clip. The CNN field report opens on CNN’s site. Four stops link to [Harvard’s foreign aid discussions](https://www.hks.harvard.edu/centers/cid/events/foreign-aid) on YouTube.
 - **Images** includes a credited CC0 image and an illustrated guide at every stop. Select an image to see it at full size. **References** links the stop’s publications, collection records and reuse terms.
 
 Where a stop has multiple images or videos, use the buttons at the top of the panel to switch between them. A collection image may show a related place or period. Check the caption before using it as evidence.
 
-- **Full history** visits 55 stops from about 500 BCE through Eurostat’s [17 December 2026 release](REFERENCES.md#I13). Use the tour menu to follow space and power, aid and power, or AI and inequality. Select a date to center the view. Drag the globe, use the arrow keys or switch to the flat map. The address preserves the tour, stop and view.
+- **Full history** visits 60 stops from about 500 BCE through Eurostat’s [17 December 2026 release](REFERENCES.md#I13). Use the tour menu to follow space and power, aid and power, or AI and inequality. Select a date to center the view. Drag the globe, use the arrow keys or switch to the flat map. The address preserves the tour, stop and view.
 - **Future scenarios** opens separately. Imagine an appeals desk in Togo in 2030 or competing arrangements for control of a relief register in northern Mozambique in 2040. Both are classroom thought experiments. Their citations supply background only.
 - **[3D data map](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/relief.html)** compares life expectancy at birth across 12 countries at 13 dates. Column height represents years of life expectancy. The companion chart gives the values without perspective distortion.
 
@@ -70,7 +70,7 @@ Each chapter is the same notebook in the book and the lab. In the lab, open a nu
 | [1 · A record has an address](content/01-archive.ipynb) | Follow Du Bois’s 1890 Georgia population data to the 1900 Paris exhibition. Decide where each pin belongs. |
 | [2 · Who can reach the clinic?](content/02-clinic.ipynb) | Compare district boundaries, travel times and app-only appointments for six fictional journeys. |
 | [3 · How a starting year changes a gap](content/03-gaps.ipynb) | Use Gapminder to test how much a historical comparison depends on the baseline. |
-| [4 · Who becomes eligible?](content/04-targeting.ipynb) | Study evidence from Togo, then change the denominator in a fictional comparison of two aid rules. |
+| [4 · Who becomes eligible?](content/04-targeting.ipynb) | Test aid rules in Togo and compare national AI use with the benefits a clinic can deliver. |
 | [5 · Aid, interruption and public authority](content/05-aid.ipynb) | Compare spending with local accounts in Mozambique. Test how the same register can conceal changes in food access and authority. |
 | [6 · When would you change your mind?](content/06-futures.ipynb) | Test how an apparent gain in appeals completed could coexist with a fall in coverage. |
 
@@ -92,7 +92,29 @@ In [Gapminder v14](REFERENCES.md#G03), the estimated difference in life expectan
 
 [Hans Rosling’s work](REFERENCES.md#G01) suggests an exercise for the AI age. Compare the geography of [internet use](REFERENCES.md#G05), [local language resources](REFERENCES.md#I04), [paid data work](REFERENCES.md#I14), [cloud services](REFERENCES.md#I16) and [surveyed AI use](REFERENCES.md#I13). Who can obtain a service, who helps produce it and who controls its infrastructure? The historical health series cannot answer those questions on its own.
 
+**[Who gains when AI use spreads?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=AI&stop=ai-winners)** [Rebecca Patterson](https://www.cfr.org/articles/ais-economic-winners) asks how building AI models, using them and earning income from them differ. In the second half of 2025, [Microsoft estimates](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf#page=4) put generative AI use among working-age people at 64.0% in the UAE, 60.9% in Singapore and 28.3% in the US. [Run the comparison in JupyterLite](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/lite/lab/index.html?path=04-targeting.ipynb) and ask who benefits if a clinic saves an hour a day.
+
 **[Who controls health records after a handover?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=pepfar)** In their [analysis of PEPFAR](https://www.brookings.edu/articles/the-new-america-first-global-health-strategy-could-erode-years-of-progress-under-pepfar/), Belinda Archibong and Louise Fox ask what happens to community outreach and data rights when national governments assume more responsibility for HIV services. If a partner sought to train an AI model on those records, who could refuse, and who would benefit?
+
+### Who gets to change the rule?
+
+[Visit the Lagos stop](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=country-voice) · [Read the Johns Hopkins summary](https://publichealth.jhu.edu/2023/johns-hopkins-researchers-identify-two-distinct-perspectives-on-power-imbalances-in-the-field-of-global-health) · [Compare the studies](REFERENCES.md#A35)
+
+A donor hands a clinic budget to a ministry but keeps control of the AI model that ranks clinics. Has power shifted? [Shawar and colleagues](REFERENCES.md#A35) describe two perspectives on global health. A **reformist** response could give local reviewers a way to correct the model’s inputs. A **transformational** response could give affected communities authority to choose the funding criteria and reject the model.
+
+This is a classroom example. In a real handover, look for whose proposed change actually took effect. [Who represents patients?](REFERENCES.md#A36) [Does taking on the costs bring control over spending?](REFERENCES.md#A37)
+
+[Follow the debate to New Delhi](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=health-regionalism). In a [2025 commentary on regional cooperation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645613/), Rao and colleagues ask how countries could share expertise and finance health services together. Suppose a regional fund replaces a donor’s support for an AI system. Could the smallest member change the data rules? Could patients challenge a decision? Check the voting agreement and an actual appeal before concluding that authority shifted.
+
+### What happens to a donor’s influence?
+
+[Visit Gaborone, Botswana](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=soft-power). [Stephanie Psaki](https://www.thinkglobalhealth.org/article/us-soft-power-next-steps-after-foreign-aid-withdrawal) asks when support for HIV care makes the US a more attractive partner. A [study of 45 countries](https://pmc.ncbi.nlm.nih.gov/articles/PMC6603455/) found that very favorable views of the US rose more in PEPFAR focus countries when the programme began. That finding tells us little about how people in Botswana responded to the 2025 cuts. To investigate withdrawal, track three outcomes separately. Who still receives care? Who can change the rules? Whom would people choose to work with next?
+
+### Who benefits from a new aid agreement?
+
+[Visit Kampala](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=uganda-prevention). In Uganda, [Frontline AIDS and civil society partners](https://frontlineaids.org/wp-content/uploads/2025/11/UGANDA-Accountability-report-2025_FINAL_DIGITAL.pdf) reported a halt to the DREAMS prevention programme. They also warned that about 260,000 people could lose tailored HIV prevention services. The estimate describes a wider population at risk. Counting patients already receiving treatment would miss that risk.
+
+[Nyirandutiye and McManus](https://democracyjournal.org/magazine/83/shared-prosperity-and-the-future-of-foreign-aid/) propose agreements that give civil society a role in decisions about grants, investment and trade. Compare [Harvard’s humanitarian discussion](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=uganda-prevention&tab=video) with [its foreign policy panel](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=soft-power&tab=video). Which agreement would protect outreach if a donor left, and who could enforce it?
 
 ### Mozambique, aid and human rights
 
@@ -143,7 +165,7 @@ Reviewed 18 December 2026. The project favors public-domain and CC0 inputs. **Th
 | Health projections | The [PEPFAR Impact Counter](REFERENCES.md#A24) supplies the HIV scenario and time period. Chapter 5 reproduces the three one-year TB estimates and bounds from the [TB Impact Counter methods](REFERENCES.md#A25) for comparison. Both counters model outcomes. |
 | Power and rights | The atlas adapts Table 2 (p. 7) of [Eshete et al.](REFERENCES.md#A21) into questions about a relief list. Figure 4 (p. 8) informs a fictional exercise. © 2026 The Author(s), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [Universal Declaration of Human Rights](REFERENCES.md#G04), Articles 19, 25 and 27, frames the discussion of rights. |
 | Teaching examples | The clinic journeys, eligibility exercise, relief registers, allocation experiment and future assumptions are original fictional examples. No individual records, article figures or book covers are bundled. |
-| Collection media | [42 CC0 images and three CC0 clips](REFERENCES.md#cc0-images-and-videos) from Wikimedia Commons and The Metropolitan Museum of Art. The [historical images](assets/media/history.json), [modern images](assets/media/modern.json) and [clips](assets/media/clips.json) include source links and captions. Some images show a related place or period. |
+| Collection media | [47 CC0 images and three CC0 clips](REFERENCES.md#cc0-images-and-videos) from Wikimedia Commons and The Metropolitan Museum of Art. The [historical images](assets/media/history.json), [modern images](assets/media/modern.json) and [clips](assets/media/clips.json) include source links and captions. Some images show a related place or period. |
 | Original graphics and videos | [Each illustrated guide and map video](REFERENCES.md#R13) uses Natural Earth land, [CC0 Maki symbols](https://github.com/mapbox/maki) and [the stop’s evidence](storymap/evidence.json). The guides use modern geographic context. Readers can check the facts against the sources in each stop’s References tab. |
 | [Splash illustration](assets/atlas-of-power.png) | Created for this project with OpenAI’s built-in image generator, 18 December 2026, without reference images. It is conceptual artwork. [Prompt and provenance](assets/SPLASH_PROMPT.md). |
 
@@ -197,7 +219,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 </details>
 
 <details>
-<summary>AI, information and inequality (17)</summary>
+<summary>AI, information and inequality (19)</summary>
 
 - [**I01**](REFERENCES.md#I01) Sen, S. W., Ford, H., Musicant, D. R., Graham, M., Keyes, O. S. B., & Hecht, B. (2015). [Barriers to the localness of volunteered geographic information](https://doi.org/10.1145/2702123.2702170). *Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems*, 197–206.
 - [**I02**](REFERENCES.md#I02) Buolamwini, J., & Gebru, T. (2018). [Gender Shades: Intersectional accuracy disparities in commercial gender classification](https://proceedings.mlr.press/v81/buolamwini18a.html). *Proceedings of Machine Learning Research, 81*, 77–91.
@@ -216,11 +238,13 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**I15**](REFERENCES.md#I15) Schmallenbach, L., Bärnighausen, T. W., & Lerchenmueller, M. J. (2024). [The global geography of artificial intelligence in life science research](https://doi.org/10.1038/s41467-024-51714-x). *Nature Communications, 15*(1), 7527.
 - [**I16**](REFERENCES.md#I16) Lehdonvirta, V., Wu, B., Hawkins, Z. J., Caira, C., & Russo, L. (2025). [Measuring domestic public cloud compute availability for artificial intelligence](https://doi.org/10.1787/8602a322-en). *OECD Artificial Intelligence Papers, 49*.
 - [**I17**](REFERENCES.md#I17) Xiao, T., Nerini, F. F., Matthews, H. D., Tavoni, M., & You, F. (2025). [Environmental impact and net-zero pathways for sustainable artificial intelligence servers in the USA](https://doi.org/10.1038/s41893-025-01681-y). *Nature Sustainability, 8*(12), 1541–1553.
+- [**I18**](REFERENCES.md#I18) Patterson, R. (2026, July 29). [AI’s Economic Winners](https://www.cfr.org/articles/ais-economic-winners). Council on Foreign Relations.
+- [**I19**](REFERENCES.md#I19) Microsoft AI Economy Institute. (2026, January). [Global AI Adoption in 2025: A Widening Digital Divide](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf#page=4) [report, pp. 2–4]. Microsoft.
 
 </details>
 
 <details>
-<summary>Aid, health and public authority (33)</summary>
+<summary>Aid, health and public authority (46)</summary>
 
 - [**A01**](REFERENCES.md#A01) Forquilha, S., & Pereira, J. (2020). [Face ao conflito no Norte, o que pode Moçambique aprender com a sua própria guerra civil (1976–1992)? Uma análise das dinâmicas da insurgência em Cabo Delgado](https://www.iese.ac.mz/wp-content/uploads/2020/12/SForquilhaJPereira-Desafios-2020.pdf). In *Desafios para Moçambique 2020* (pp. 47–55). Instituto de Estudos Sociais e Económicos.
 - [**A02**](REFERENCES.md#A02) Morier-Genoud, E. (2020). [The jihadi insurgency in Mozambique: origins, nature and beginning](https://doi.org/10.1080/17531055.2020.1789271). *Journal of Eastern African Studies, 14*(3), 396–412.
@@ -255,6 +279,19 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**A31**](REFERENCES.md#A31) amfAR, The Foundation for AIDS Research. (n.d.). [PEPFAR Program Status](https://mer.amfar.org/impact_2025). *PEPFAR Monitoring, Evaluation, and Reporting Database*. [Data sources](https://mer.amfar.org/about/sources). Accessed 18 December 2026.
 - [**A32**](REFERENCES.md#A32) amfAR, Andelson Office of Public Policy. (n.d.). [*Mozambique: PEPFAR 2025 Data Release*](https://mer.amfar.org/factsheets/MOZ_2025_factsheet.pdf#page=2). Country factsheet, pp. 1–2, 4. Accessed 18 December 2026. Chapter 5 uses aggregate values from two provincial rows of the treatment table on p. 2.
 - [**A33**](REFERENCES.md#A33) Honermann, B., Grimsrud, A., Lankiewicz, E., Sherwood, J., & Millett, G. (2026). [The impact of the United States foreign aid freeze on HIV service delivery in PEPFAR-supported countries: A facility-level analysis of 2024–2025 programme data](https://pmc.ncbi.nlm.nih.gov/articles/PMC13405359/). *Journal of the International AIDS Society, 29*(8), e70182. [DOI](https://doi.org/10.1002/jia2.70182) · [Earlier preprint linked by amfAR](https://doi.org/10.64898/2026.04.17.26351143).
+- [**A34**](REFERENCES.md#A34) Johns Hopkins Bloomberg School of Public Health, Department of International Health. (2023, May 8). [Johns Hopkins Researchers Identify Two Distinct Perspectives on Power Imbalances in the Field of Global Health](https://publichealth.jhu.edu/2023/johns-hopkins-researchers-identify-two-distinct-perspectives-on-power-imbalances-in-the-field-of-global-health).
+- [**A35**](REFERENCES.md#A35) Shawar, Y. R., Neill, R., Kunnuji, M., Manoj, M., & Shiffman, J. (2023). [Understanding resilience, self-reliance and increasing country voice: a clash of ideologies in global health](https://pmc.ncbi.nlm.nih.gov/articles/PMC9843176/). *BMJ Global Health, 8*(1), e010895. [DOI](https://doi.org/10.1136/bmjgh-2022-010895).
+- [**A36**](REFERENCES.md#A36) Kunnuji, M., Shawar, Y. R., Neill, R., Manoj, M., & Shiffman, J. (2023). [Why ‘elevating country voice’ is not decolonizing global health: A frame analysis of in-depth interviews](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0001365). *PLOS Global Public Health, 3*(2), e0001365. [DOI](https://doi.org/10.1371/journal.pgph.0001365).
+- [**A37**](REFERENCES.md#A37) Neill, R., Shawar, Y. R., Kunnuji, M., Manoj, M., & Shiffman, J. (2023). [Frames of self-reliance: an analysis of evolving international development discourse](https://doi.org/10.1080/01436597.2022.2149484). *Third World Quarterly, 44*(3), 532–553. [Abstract and bibliographic record](https://ideas.repec.org/a/taf/ctwqxx/v44y2023i3p532-553.html).
+- [**A38**](REFERENCES.md#A38) Rao, N. V., Tomar, P., Kickbusch, I., Clark, H., Reddy, K. S., Basu, P., Bhushan, I., Kim, J. K., Venkateswaran, S., & Monteiro, N. (2025, November 23). [Shifting power dynamics in global health governance: a challenge and an opportunity for Asia and the Global South](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645613/). *BMJ Global Health, 10*(11), e021565. [DOI](https://doi.org/10.1136/bmjgh-2025-021565).
+- [**A39**](REFERENCES.md#A39) Psaki, S. (2025, June 9). [U.S. Soft Power: Next Steps After the Foreign Aid Withdrawal](https://www.thinkglobalhealth.org/article/us-soft-power-next-steps-after-foreign-aid-withdrawal). *Think Global Health*, Council on Foreign Relations.
+- [**A40**](REFERENCES.md#A40) Jakubowski, A., Mai, D., Asch, S. M., & Bendavid, E. (2019). [Impact of Health Aid Investments on Public Opinion of the United States: Analysis of Global Attitude Surveys From 45 Countries, 2002–2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC6603455/). *American Journal of Public Health, 109*(7), 1034–1041. [DOI](https://doi.org/10.2105/AJPH.2019.305084).
+- [**A41**](REFERENCES.md#A41) Harvard Center for International Development. (2025, February 28). [The Link Between Foreign Aid and Foreign Policy](https://www.youtube.com/watch?v=9Zp-ZwbWFBI) [video]. [The Future of U.S. Foreign Aid](https://www.hks.harvard.edu/centers/cid/events/foreign-aid), Harvard Kennedy School, CID Spotlight Series. YouTube.
+- [**A42**](REFERENCES.md#A42) Harvard Center for International Development. (2025, March 6). [Foreign Aid Effectiveness](https://www.youtube.com/watch?v=jU3a_HgdY1U) [video]. [The Future of U.S. Foreign Aid](https://www.hks.harvard.edu/centers/cid/events/foreign-aid), Harvard Kennedy School, CID Spotlight Series. YouTube.
+- [**A43**](REFERENCES.md#A43) Harvard Center for International Development. (2025, March 11). [Humanitarian Responses with Foreign Aid and USAID](https://www.youtube.com/watch?v=ktcesTOVpCI) [video]. [The Future of U.S. Foreign Aid](https://www.hks.harvard.edu/centers/cid/events/foreign-aid), Harvard Kennedy School, CID Spotlight Series. YouTube.
+- [**A44**](REFERENCES.md#A44) Harvard Center for International Development. (2025, March 20). [Development Economics in a Changing World](https://www.youtube.com/watch?v=vXoQcdO8-WA) [video]. [The Future of U.S. Foreign Aid](https://www.hks.harvard.edu/centers/cid/events/foreign-aid), Harvard Kennedy School, CID Spotlight Series. YouTube.
+- [**A45**](REFERENCES.md#A45) Nyirandutiye, D., & McManus, A. (2026, December 15). [Shared Prosperity and the Future of Foreign Aid](https://democracyjournal.org/magazine/83/shared-prosperity-and-the-future-of-foreign-aid/). *Democracy: A Journal of Ideas*, 83 (Winter 2027).
+- [**A46**](REFERENCES.md#A46) Frontline AIDS & Ugandan civil society partners. (2025, November 25). [At a crossroads: Responding to a new AIDS emergency in Uganda](https://frontlineaids.org/wp-content/uploads/2025/11/UGANDA-Accountability-report-2025_FINAL_DIGITAL.pdf) [country report, pp. 1, 3, 6–8]. [Series release and methodology](https://frontlineaids.org/resources/at-a-crossroads-responding-to-a-new-aids-emergency/).
 
 </details>
 
@@ -293,7 +330,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 </details>
 
 <details>
-<summary>CC0 images and videos (45)</summary>
+<summary>CC0 images and videos (50)</summary>
 
 - [**M01**](REFERENCES.md#M01) Achaemenid scribe, The Metropolitan Museum of Art, Rogers Fund, 1936. [Sealed clay tablet in Achaemenid Elamite, about 500 BCE](https://www.metmuseum.org/art/collection/search/323243) [image]. [CC0 rights record](https://www.metmuseum.org/policies/image-resources) · [Atlas copy](assets/media/history/rations.jpg).
 - [**M02**](REFERENCES.md#M02) Louis de Lauban, Wikimedia Commons. [Roger II of Sicily at the Royal Palace of Naples, 2007](https://commons.wikimedia.org/wiki/File:Statue_de_Roger_II_de_Sicile%2C_fa%C3%A7ade_du_Palais_Royal_de_Naples.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Statue_de_Roger_II_de_Sicile%2C_fa%C3%A7ade_du_Palais_Royal_de_Naples.jpg#Licensing) · [Atlas copy](assets/media/history/palermo.jpg).
@@ -340,6 +377,11 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**M43**](REFERENCES.md#M43) Mythomen. [Sunset on Eiffel Tower in Paris (2015)](https://commons.wikimedia.org/wiki/File:Sunset_on_Eiffel_Tower_in_Paris_-_Vimeo.webm) [video]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Sunset_on_Eiffel_Tower_in_Paris_-_Vimeo.webm#Licensing) · [Atlas copy](assets/media/clips/paris-sunset.webm).
 - [**M44**](REFERENCES.md#M44) Cmuelle8. [ICE-Vorüberfahrt bei Zahna im September 2017](https://commons.wikimedia.org/wiki/File:ICE-Vor%C3%BCberfahrt_bei_Zahna_im_September_2017.webm) [video]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:ICE-Vor%C3%BCberfahrt_bei_Zahna_im_September_2017.webm#Licensing) · [Atlas copy](assets/media/clips/zahna-railway.webm).
 - [**M45**](REFERENCES.md#M45) Jacopo Bertolotti. [MachineLearningLinearAssociativeNetwork (2022)](https://commons.wikimedia.org/wiki/File:MachineLearningLinearAssociativeNetwork.webm) [video]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:MachineLearningLinearAssociativeNetwork.webm#Licensing) · [Atlas copy](assets/media/clips/learning-network.webm).
+- [**M46**](REFERENCES.md#M46) Derickco101. [University of Lagos Main Entrance](https://commons.wikimedia.org/wiki/File:University_of_Lagos_Main_Entrance.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:University_of_Lagos_Main_Entrance.jpg#Licensing) · [Atlas copy](assets/media/modern/lagos-campus.jpg).
+- [**M47**](REFERENCES.md#M47) Jais006. [India Gate in New Delhi, India](https://commons.wikimedia.org/wiki/File:India_Gate_in_New_Delhi%2C_India.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:India_Gate_in_New_Delhi%2C_India.jpg#Licensing) · [Atlas copy](assets/media/modern/india-gate.jpg).
+- [**M48**](REFERENCES.md#M48) Davincentro. [Botswana Parliamentary Building](https://commons.wikimedia.org/wiki/File:Botswana_Parliamentary_Building.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Botswana_Parliamentary_Building.jpg#Licensing) · [Atlas copy](assets/media/modern/gaborone-parliament.jpg).
+- [**M49**](REFERENCES.md#M49) BMKME. [Rainy sunny Morning in Kampala](https://commons.wikimedia.org/wiki/File:Rainy_sunny_Morning_in_Kampala.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Rainy_sunny_Morning_in_Kampala.jpg#Licensing) · [Atlas copy](assets/media/modern/kampala-skyline.jpg).
+- [**M50**](REFERENCES.md#M50) EditQ. [Abu Dhabi seen from Qasr Al Watan 3](https://commons.wikimedia.org/wiki/File:Abu_Dhabi_seen_from_Qasr_Al_Watan_3.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Abu_Dhabi_seen_from_Qasr_Al_Watan_3.jpg#Licensing) · [Atlas copy](assets/media/modern/abu-dhabi-skyline.jpg).
 
 </details>
 

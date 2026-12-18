@@ -26,6 +26,7 @@ class LocalSite(SimpleHTTPRequestHandler):
 def run(page, root):
     url = root + "storymap/"
     stops = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
+    evidence = json.loads((ROOT / "storymap/evidence.json").read_text(encoding="utf-8"))
     problems = []
     page.on("pageerror", lambda exc: problems.append(str(exc)))
     page.on("response", lambda r: problems.append(f"{r.status} {r.url}") if r.status >= 400 else None)
@@ -76,6 +77,11 @@ def run(page, root):
         page.locator("#tab-video").click()
         page.locator(f'#video video[src$="/{key}.webm"]').wait_for()
         assert page.locator("#video details").count() == 1
+        recording = evidence[key].get("recording")
+        if recording:
+            link = page.get_by_role("link", name=recording["title"] + " on YouTube")
+            assert link.get_attribute("href") == recording["url"], key
+            assert page.locator(f'#video a[href="../REFERENCES.html#{recording["key"]}"]').is_visible(), key
         for i, v in enumerate(page.locator("#video video").all()):
             if i:
                 page.locator("#video .item-nav button").nth(i).click()

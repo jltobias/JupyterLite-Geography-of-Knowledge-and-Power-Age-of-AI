@@ -271,6 +271,15 @@
     ],
     "limit": "Three workplaces cannot represent an entire industry or every worker in either city."
   },
+  "country-voice": {
+    "recording": {"key": "A42", "title": "Foreign Aid Effectiveness", "url": "https://www.youtube.com/watch?v=jU3a_HgdY1U"},
+    "rows": [
+      {"icon": "library", "label": "Study design", "value": "Researchers reviewed literature and interviewed 27 people."},
+      {"icon": "town-hall", "label": "Reformist", "value": "Give local actors a stronger say within existing institutions."},
+      {"icon": "residential-community", "label": "Transformational", "value": "Change who sets priorities and whose knowledge counts."}
+    ],
+    "limit": "These perspectives describe arguments. The interviews cannot tell us how common each view is in Lagos or elsewhere."
+  },
   "guyana": {
     "rows": [
       {"icon": "watch", "label": "Before exit", "value": "Researchers matched earlier vaccination trends."},
@@ -319,6 +328,15 @@
     ],
     "limit": "Violence and limited funding can both reduce access. Precise routes are withheld."
   },
+  "soft-power": {
+    "recording": {"key": "A41", "title": "The Link Between Foreign Aid and Foreign Policy", "url": "https://www.youtube.com/watch?v=9Zp-ZwbWFBI"},
+    "rows": [
+      {"icon": "hospital", "label": "Botswana", "value": "Psaki describes long-term US support for HIV care."},
+      {"icon": "globe", "label": "45 countries", "value": "Pew surveyed views of the US from 2002 to 2016."},
+      {"icon": "residential-community", "label": "PEPFAR rollout", "value": "Very favorable views rose 6.3 percentage points more in focus countries."}
+    ],
+    "limit": "The study compares groups of countries. It cannot tell us what happened in Botswana or after the 2025 cuts."
+  },
   "transfer": {
     "rows": [
       {"icon": "town-hall", "label": "Responsibility", "value": "Many USAID functions moved to State in July 2025."},
@@ -350,6 +368,24 @@
       {"icon": "town-hall", "label": "Authority", "value": "Who could enforce a decision about access to aid?"}
     ],
     "limit": "CNN’s interviews suggest an explanation. They cannot by themselves establish who took power."
+  },
+  "health-regionalism": {
+    "recording": {"key": "A44", "title": "Development Economics in a Changing World", "url": "https://www.youtube.com/watch?v=vXoQcdO8-WA"},
+    "rows": [
+      {"icon": "town-hall", "label": "Agenda", "value": "Bring health decisions into regional economic forums."},
+      {"icon": "library", "label": "Learning", "value": "Compare Thai health coverage and Indian digital systems."},
+      {"icon": "bank", "label": "Financing", "value": "Pool investment in shared services such as disease monitoring."}
+    ],
+    "limit": "These are proposals from a commentary. Test whether members gain a vote and whether care reaches more people."
+  },
+  "uganda-prevention": {
+    "recording": {"key": "A43", "title": "Humanitarian Responses with Foreign Aid and USAID", "url": "https://www.youtube.com/watch?v=ktcesTOVpCI"},
+    "rows": [
+      {"icon": "residential-community", "label": "Prevention", "value": "DREAMS offered HIV prevention to young people."},
+      {"icon": "roadblock", "label": "Reported halt", "value": "The coalition reported that DREAMS had stopped."},
+      {"icon": "caution", "label": "Wider risk", "value": "About 260,000 people could lose tailored prevention."}
+    ],
+    "limit": "The estimate covers wider prevention services. The number who lost access remains unknown."
   },
   "measuring": {
     "rows": [
@@ -398,6 +434,14 @@
       {"icon": "commercial", "label": "International", "value": "4 of 68 reported at least one site closure."}
     ],
     "limit": "The question counts organizations. It does not measure the share of patients who lost care."
+  },
+  "ai-winners": {
+    "rows": [
+      {"icon": "globe", "label": "UAE", "value": "64.0% of working-age people used generative AI."},
+      {"icon": "globe", "label": "Singapore", "value": "60.9% on the same measure."},
+      {"icon": "globe", "label": "United States", "value": "28.3% on the same measure."}
+    ],
+    "limit": "Microsoft’s national estimates for July–December 2025 measure use. Earnings and time saved require separate evidence."
   },
   "pepfar": {
     "rows": [

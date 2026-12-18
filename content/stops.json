@@ -566,6 +566,26 @@
     ]
   },
   {
+    "id": "country-voice",
+    "year": 2023,
+    "date": "8 May 2023",
+    "place": "Lagos, Nigeria · coauthor’s university",
+    "lat": 6.52,
+    "lon": 3.38,
+    "theme": "Aid",
+    "type": "Research summary published",
+    "title": "Who gets to change the rule?",
+    "story": "Researchers at Johns Hopkins and the University of Lagos found two ways to understand power in global health. Reformists seek changes within existing institutions. Transformationalists question the rules that give some groups lasting control.",
+    "question": "A donor invites residents to review an AI ranking for clinic funding. Can they change the ranking, reject the model or decide what gets funded?",
+    "refs": [
+      "A34",
+      "A35",
+      "A36",
+      "A37",
+      "A42"
+    ]
+  },
+  {
     "id": "guyana",
     "year": 2023,
     "date": "2023 · Guyana",
@@ -664,6 +684,25 @@
     ]
   },
   {
+    "id": "soft-power",
+    "year": 2025,
+    "date": "9 Jun 2025",
+    "place": "Gaborone · Botswana’s national HIV partnership",
+    "lat": -24.66,
+    "lon": 25.91,
+    "theme": "Aid",
+    "type": "Policy essay published",
+    "title": "Does a clinic build trust in a donor?",
+    "story": "Stephanie Psaki uses Botswana’s HIV partnership with the US to explore soft power, the ability to influence others through attraction. People may value the care they receive yet disagree with the donor’s priorities. How could we tell who gets credit?",
+    "question": "Suppose a ministry keeps using a donor’s AI tool after funding ends. How would you distinguish trust in the partner from the cost of switching?",
+    "refs": [
+      "A39",
+      "A40",
+      "A38",
+      "A41"
+    ]
+  },
+  {
     "id": "transfer",
     "year": 2025,
     "date": "1 Jul 2025",
@@ -731,6 +770,43 @@
       "A17",
       "A07",
       "A08"
+    ]
+  },
+  {
+    "id": "health-regionalism",
+    "year": 2025,
+    "date": "23 Nov 2025",
+    "place": "New Delhi, India · April 2025 summit",
+    "lat": 28.61,
+    "lon": 77.21,
+    "theme": "Aid",
+    "type": "Commentary published",
+    "title": "Who writes the regional rules?",
+    "story": "A New Delhi summit discussion asked how Asian countries could respond to shifts in aid. Rao and colleagues propose pooling resources, sharing health innovations and financing joint work. Smaller countries could gain access to services they cannot sustain alone.",
+    "question": "Imagine a regional fund buys an AI tool for clinics. Who sets its standards, and can a smaller member or patient group challenge them?",
+    "refs": [
+      "A38",
+      "A35",
+      "A36",
+      "A44"
+    ]
+  },
+  {
+    "id": "uganda-prevention",
+    "year": 2025,
+    "date": "25 Nov 2025",
+    "place": "Kampala · Uganda national report",
+    "lat": 0.32,
+    "lon": 32.58,
+    "theme": "Aid",
+    "type": "Civil society report released",
+    "title": "What disappears before treatment does?",
+    "story": "Ugandan advocates and Frontline AIDS reported that DREAMS, an HIV prevention programme for young people, had stopped. They warned that about 260,000 people could lose tailored prevention services. A count of patients already in treatment would miss this risk.",
+    "question": "If AI directs funding to clinics with the most recorded visits, who could make a case for restoring outreach to people who never reached a clinic?",
+    "refs": [
+      "A46",
+      "A45",
+      "A43"
     ]
   },
   {
@@ -833,6 +909,23 @@
     "refs": [
       "A23",
       "A15"
+    ]
+  },
+  {
+    "id": "ai-winners",
+    "year": 2026,
+    "date": "29 Jul 2026",
+    "place": "Abu Dhabi · United Arab Emirates",
+    "lat": 24.45,
+    "lon": 54.38,
+    "theme": "AI",
+    "type": "Economic analysis published",
+    "title": "Who gains when AI use spreads?",
+    "story": "Rebecca Patterson asks where the economic benefits of AI will land. The US develops leading models, yet Microsoft estimated a larger share of working-age people used generative AI in the UAE and Singapore in late 2025. Use alone cannot tell us whose income rose.",
+    "question": "A clinic keeps a donor’s AI tool. If staff save an hour each day, who decides whether to shorten queues, cut paid hours or expand outreach?",
+    "refs": [
+      "I18",
+      "I19"
     ]
   },
   {
@@ -956,7 +1049,8 @@
     "refs": [
       "H19",
       "A15",
-      "I04"
+      "I04",
+      "A45"
     ]
   }
 ]

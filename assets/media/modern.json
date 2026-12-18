@@ -1,5 +1,6 @@
 [
   {
+    "key": "M22",
     "file": "modern/kalimantan.jpg",
     "title": "Taman Hutan Hujan Tropis",
     "creator": "Mhmmdihsn",
@@ -12,6 +13,7 @@
     "caption": "South Kalimantan, 2022. The visible path says little about who can authorize access or draw a boundary. This park illustrates the question decades after the study."
   },
   {
+    "key": "M23",
     "file": "modern/kenscoff.jpg",
     "title": "Central Haiti landscape in Kenscoff",
     "creator": "Yinan Chen",
@@ -24,6 +26,7 @@
     "caption": "Hills near Kenscoff, Haiti. This 2016 Wikimedia banner uses a 2014 landscape photograph. What would a folded map hide about the journey to a clinic?"
   },
   {
+    "key": "M24",
     "file": "modern/stethoscope.jpg",
     "title": "Littmann Stethoscope",
     "creator": "Hanabishi",
@@ -38,6 +41,7 @@
     "caption": "A clinical instrument photographed in 2013. A record of examination can begin only once a patient reaches care. Who remains outside the count?"
   },
   {
+    "key": "M25",
     "file": "modern/vaccine.jpg",
     "title": "Influenza Vaccine",
     "creator": "Pete from Liverpool, UK",
@@ -52,6 +56,7 @@
     "caption": "An influenza vaccine in 2021 illustrates the difference between buying doses and reaching patients. Each Gavi study defines its own vaccination measures."
   },
   {
+    "key": "M26",
     "file": "modern/zanguera.jpg",
     "title": "Zanguera – Lomé",
     "creator": "Komavo",
@@ -65,6 +70,7 @@
     "caption": "Zanguera in Greater Lomé, 2023. Where would you draw an urban eligibility boundary across this landscape?"
   },
   {
+    "key": "M27",
     "file": "modern/handsets.jpg",
     "title": "4 x Nokia",
     "creator": "Bohdan Bazooka",
@@ -79,6 +85,7 @@
     "caption": "Handsets photographed in 2025 illustrate a counting problem. Four devices could belong to one person or serve several families."
   },
   {
+    "key": "M28",
     "file": "modern/classroom.jpg",
     "title": "Class room in developing countries",
     "creator": "Labeiorhuan",
@@ -91,6 +98,7 @@
     "caption": "Classroom photographed in 2025, after the tutoring trial. Which resources would this room need to offer the same sessions?"
   },
   {
+    "key": "M29",
     "file": "modern/washington.jpg",
     "title": "United States Capitol 2",
     "creator": "Kurt Kaiser",
@@ -104,6 +112,7 @@
     "caption": "Washington, DC, 2021. The Capitol houses Congress. The 2025 decisions described here came from the executive branch."
   },
   {
+    "key": "M30",
     "file": "modern/hiv-kit.jpg",
     "title": "HIV test tool",
     "creator": "Inspiringwiki 02",
@@ -117,6 +126,7 @@
     "caption": "An HIV self-test photographed in 2024. This example shows one way to test. The clinical services in the reports use a range of methods."
   },
   {
+    "key": "M31",
     "file": "modern/rice-storage.jpg",
     "title": "Bags of Abakaliki Rice",
     "creator": "JonahOgbonna",
@@ -132,6 +142,7 @@
     "caption": "Abakaliki rice awaiting transport to market in Nigeria, 2024. This commercial scene illustrates why stock on hand cannot establish which households ate."
   },
   {
+    "key": "M32",
     "file": "modern/hand-pump.jpg",
     "title": "Hand Water Pump",
     "creator": "TurkishTravels",
@@ -145,6 +156,7 @@
     "caption": "A village pump photographed in 2020 illustrates a point of access. To learn when water was available, whose records or testimony would you seek?"
   },
   {
+    "key": "M33",
     "file": "modern/freight.jpg",
     "title": "Single white truck in a Desert",
     "creator": "TheUltimateGrass",
@@ -157,6 +169,7 @@
     "caption": "A commercial truck on a desert road in 2025. The image illustrates transport only. What evidence would show where a shipment was delayed?"
   },
   {
+    "key": "M34",
     "file": "modern/cell-tower.jpg",
     "title": "CellTower",
     "creator": "Nikolai Twin",
@@ -170,6 +183,7 @@
     "caption": "A cellular mast photographed in 2025. Even within reach of a signal, some people lack a handset, credit or a private place to call."
   },
   {
+    "key": "M35",
     "file": "modern/server-racks.jpg",
     "title": "Front of server racks at NERSC",
     "creator": "Derrick Coetzee",
@@ -184,6 +198,7 @@
     "caption": "Computing infrastructure at NERSC in 2011. The machines are visible. Where would you look for the people who prepare data or decide how others can use it?"
   },
   {
+    "key": "M36",
     "file": "modern/busia-road.jpg",
     "title": "A gravel road",
     "creator": "Rodney Rwagi",
@@ -196,6 +211,7 @@
     "caption": "Road surface in Busia District, Uganda, 2026. What would travel time and transport costs add to a count of visits?"
   },
   {
+    "key": "M37",
     "file": "modern/iese-maputo.jpg",
     "title": "IESE Maputo",
     "creator": "Adérito Maundze",
@@ -208,6 +224,7 @@
     "caption": "Maputo, 2023. This institute published Forquilha and Pereira’s research on the Cabo Delgado insurgency. What changes when a timeline starts with their account of 2017?"
   },
   {
+    "key": "M38",
     "file": "modern/kigali.jpg",
     "title": "Buildings in Kigali CBD, Rwanda",
     "creator": "Schlawgclart",
@@ -220,6 +237,7 @@
     "caption": "Kigali, Rwanda, 2025. The 2018 audit drew on portraits of legislators from Rwanda and five other countries. Whose faces might be missing from a sample selected that way?"
   },
   {
+    "key": "M39",
     "file": "modern/massawa.jpg",
     "title": "Somali refugee camp Eritrea",
     "creator": "Reinhard Dietrich",
@@ -232,6 +250,7 @@
     "caption": "Comparison from Eritrea, 2011. These shelters housed refugees from Somalia. In Mozambique the report describes people displaced within their own country. Who can count families staying with relatives?"
   },
   {
+    "key": "M40",
     "file": "modern/filing-cabinets.jpg",
     "title": "Filing Cabinets",
     "creator": "MarkBuckawicki",
@@ -244,6 +263,7 @@
     "caption": "Office filing cabinets, 2016. Imagine a clinic keeps its own records after it stops submitting reports. How could a community verify treatment access while protecting patient privacy?"
   },
   {
+    "key": "M41",
     "file": "modern/national-assembly.jpg",
     "title": "Assemblée nationale de Côte d’Ivoire",
     "creator": "Miensah02",
@@ -256,6 +276,7 @@
     "caption": "Côte d’Ivoire, 2023. A legislature is one possible check on executive power. What records would show whether legislators can redirect funds after an aid cut?"
   },
   {
+    "key": "M42",
     "file": "modern/maputo-rail.jpg",
     "title": "Train timetable of Maputo",
     "creator": "Carmelobrianza",
@@ -266,5 +287,70 @@
     ],
     "alt": "A Portuguese-language timetable lists departures from Maputo and arrival times at other stations.",
     "caption": "Maputo, Mozambique, 2018. A timetable can help estimate travel time. To understand missed visits in rural communities, what would you need to know about fares and the journey to the station?"
+  },
+  {
+    "key": "M46",
+    "file": "modern/lagos-campus.jpg",
+    "title": "University of Lagos Main Entrance",
+    "creator": "Derickco101",
+    "source": "https://commons.wikimedia.org/wiki/File:University_of_Lagos_Main_Entrance.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:University_of_Lagos_Main_Entrance.jpg#Licensing",
+    "stops": [
+      "country-voice"
+    ],
+    "alt": "Cars pass the yellow and maroon entrance bearing the University of Lagos crest.",
+    "caption": "University of Lagos, Nigeria, photographed in 2025. Michael Kunnuji of this university worked with researchers at Johns Hopkins. Who decides which questions an international partnership will study?"
+  },
+  {
+    "key": "M47",
+    "file": "modern/india-gate.jpg",
+    "title": "India Gate in New Delhi, India",
+    "creator": "Jais006",
+    "source": "https://commons.wikimedia.org/wiki/File:India_Gate_in_New_Delhi%2C_India.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:India_Gate_in_New_Delhi%2C_India.jpg#Licensing",
+    "stops": [
+      "health-regionalism"
+    ],
+    "alt": "India Gate lit in gold above silhouetted visitors in New Delhi at night.",
+    "caption": "Jais006 photographed India Gate on 2 December 2011. This view of New Delhi predates the regional World Health Summit discussion in April 2025."
+  },
+  {
+    "key": "M48",
+    "file": "modern/gaborone-parliament.jpg",
+    "title": "Botswana Parliamentary Building",
+    "creator": "Davincentro",
+    "source": "https://commons.wikimedia.org/wiki/File:Botswana_Parliamentary_Building.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Botswana_Parliamentary_Building.jpg#Licensing",
+    "stops": [
+      "soft-power"
+    ],
+    "alt": "A clock tower rises behind the arched entrance to Botswana’s Parliament in Gaborone.",
+    "caption": "Davincentro photographed Botswana’s Parliament in Gaborone on 30 March 2026. The building illustrates the national political setting. The photograph shows no USAID or PEPFAR activities."
+  },
+  {
+    "key": "M49",
+    "file": "modern/kampala-skyline.jpg",
+    "title": "Rainy sunny Morning in Kampala",
+    "creator": "BMKME",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainy_sunny_Morning_in_Kampala.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Rainy_sunny_Morning_in_Kampala.jpg#Licensing",
+    "stops": [
+      "uganda-prevention"
+    ],
+    "alt": "Morning sun breaks through dark clouds above the hills and skyline of Kampala.",
+    "caption": "BMKME photographed Kampala from Kanjokya House on 4 July 2024. This view of Uganda’s capital provides geographic context for the national discussion."
+  },
+  {
+    "key": "M50",
+    "file": "modern/abu-dhabi-skyline.jpg",
+    "title": "Abu Dhabi seen from Qasr Al Watan 3",
+    "creator": "EditQ",
+    "source": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_seen_from_Qasr_Al_Watan_3.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_seen_from_Qasr_Al_Watan_3.jpg#Licensing",
+    "stops": [
+      "ai-winners"
+    ],
+    "alt": "Abu Dhabi’s skyline rises behind a row of palms and fountains in a blue pool.",
+    "caption": "EditQ photographed Abu Dhabi, capital of the United Arab Emirates, from Qasr Al Watan on 2 November 2023. Whose experiences might a national measure of AI use overlook?"
   }
 ]

@@ -30,12 +30,19 @@ class Page(HTMLParser):
             self.links.append(values.get("src") or values.get("href", ""))
 
 
-def check_resources(stops):
+def check_resources(stops, refs):
     root = SITE / "assets/media"
     ids = {s["id"] for s in stops}
     guides = json.loads((SITE / "storymap/evidence.json").read_text(encoding="utf-8"))
     symbols = json.loads((ROOT / "scripts/maki-paths.json").read_text(encoding="utf-8"))
     assert set(guides) == ids
+    for stop in stops:
+        recording = guides[stop["id"]].get("recording")
+        if recording:
+            key = recording["key"]
+            assert key in stop["refs"], stop["id"]
+            citation = refs.split(f'<a id="{key}"></a>', 1)[1].splitlines()[0]
+            assert f'[{recording["title"]}]({recording["url"]})' in citation, key
     illustrated = set()
     for item in collections():
         assert item["stops"] and set(item["stops"]) <= ids
@@ -65,7 +72,7 @@ def check():
     assert set(keys) <= Page(SITE / "REFERENCES.html").ids
     assert {f"REFERENCES.html#{key}" for key in keys} <= set(Page(SITE / "README.html").links)
     records = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
-    check_resources(records)
+    check_resources(records, refs)
     assert len({s["id"] for s in records}) == len(records)
     assert records == sorted(records, key=lambda s: s["year"])
     for stop in records:

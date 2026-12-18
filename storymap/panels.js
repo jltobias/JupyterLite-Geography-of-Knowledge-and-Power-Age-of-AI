@@ -70,6 +70,8 @@ function describe(panel,s,guide) {
   if (s.theme==="Aid" && s.place.includes("Mozambique")) files.append(
     link("Mozambique aid, FY2001–24 · CSV","../content/aid.csv","aid.csv"),source("G06","Series notes"));
   if (s.id==="moz-treatment") files.append(link("amfAR provincial table · PDF","https://mer.amfar.org/factsheets/MOZ_2025_factsheet.pdf#page=2"));
+  if (s.id==="uganda-prevention") files.append(link("Uganda report · PDF","https://frontlineaids.org/wp-content/uploads/2025/11/UGANDA-Accountability-report-2025_FINAL_DIGITAL.pdf#page=1"));
+  if (s.id==="ai-winners") files.append(link("AI adoption table · PDF","https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf#page=4"));
   const chapter = s.theme==="Aid" ? "05-aid" : s.theme==="AI" ? "04-targeting" :
     s.theme==="Futures" ? "06-futures" : s.id==="rosling" ? "03-gaps" :
     ["goa","departure","clinic","produced","discipline"].includes(s.id) ? "02-clinic" : "01-archive";
@@ -77,7 +79,7 @@ function describe(panel,s,guide) {
     link("Open in Python lab","../lite/lab/index.html?path="+chapter+".ipynb")));
 }
 function credit(item) {
-  return links(link("Collection record",item.source),link("CC0 1.0 · rights",item.rights));
+  return links(source(item.key,"Credit "+item.key),link("Collection record",item.source),link("CC0 1.0 · rights",item.rights));
 }
 function player(path,title) {
   const v = node("video");
@@ -222,6 +224,11 @@ export async function showPanel(name,s) {
       for (const item of related.filter(x=>x.file.endsWith(".webm"))) panel.append(itemCard(item,true));
       itemNavigation(panel);
       if (s.id==="cabo" || s.id==="onset") panel.append(links(link("CNN field report · external video, © CNN","https://www.cnn.com/videos/title-2573517")));
+      if (guide.recording) {
+        const {key,title,url} = guide.recording;
+        panel.append(node("h3","Harvard CID · external discussion"),
+          links(link(title+" on YouTube",url),source(key,"Credit "+key)));
+      }
     }
     if (name==="images") {
       for (const item of related.filter(x=>!x.file.endsWith(".webm"))) panel.append(itemCard(item,false));
