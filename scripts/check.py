@@ -3,10 +3,11 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
-from urllib.parse import urlsplit
+from urllib.parse import parse_qsl, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_build" / "site"
+PUBLIC_SITE = "https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/"
 
 
 class Page(HTMLParser):
@@ -46,16 +47,30 @@ def check():
             assert set(sources) <= set(keys), path
     assert (SITE / "lite/files/REFERENCES.md").read_text(encoding="utf-8") == refs
 
+    tours = {s["theme"] for s in records} | {"All"}
     for path in [SITE / "README.html", SITE / "REFERENCES.html", *SITE.glob("storymap/*.html")]:
         for href in Page(path).links:
-            url = urlsplit(href)
+            url = urlsplit(href.removeprefix(PUBLIC_SITE))
             if url.scheme or url.netloc:
                 continue
-            target = path.parent / url.path if url.path else path
+            base = SITE if href.startswith(PUBLIC_SITE) else path.parent
+            target = base / url.path if url.path else path
             if target.is_dir():
                 target /= "index.html"
             assert target.is_file(), (path, href)
-            if url.fragment:
+            if target.resolve() == SITE / "lite/lab/index.html" and url.query:
+                notebook = dict(parse_qsl(url.query))["path"]
+                assert (SITE / "lite/files" / notebook).is_file(), href
+            if target.resolve() == SITE / "storymap/index.html" and url.fragment:
+                params = dict(parse_qsl(url.fragment, strict_parsing=True, keep_blank_values=True))
+                assert params.keys() <= {"tour", "stop", "view"}, href
+                assert params.get("view", "globe") in {"map", "globe"}, href
+                tour = params.get("tour", "All")
+                assert tour in tours, href
+                if "stop" in params:
+                    assert any(s["id"] == params["stop"] and
+                               (tour == "All" or s["theme"] == tour) for s in records), href
+            elif url.fragment:
                 assert url.fragment in Page(target).ids, (path, href)
     print(f"Checked {len(keys)} reference keys, {len(records)} stops, lab inputs and local links.")
 

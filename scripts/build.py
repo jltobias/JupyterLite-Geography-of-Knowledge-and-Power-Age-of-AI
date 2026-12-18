@@ -23,10 +23,15 @@ def chapter_links(book):
         path = book / f"{name}.ipynb"
         chapter = json.loads(path.read_text(encoding="utf-8"))
         introduction = chapter["cells"][0]["source"]
+        route = f"stop={stop}"
+        exercise = ""
+        if name == "05-aid":
+            route = f"tour=Aid&amp;{route}"
+            exercise = '<a href="../storymap/power.html">Try the aid allocation experiment</a> · '
         introduction.insert(2, (
             f'<a href="../lite/lab/index.html?path={path.name}">Run this notebook in the lab</a> · '
-            f'<a href="../storymap/index.html#stop={stop}">Find this case on the map</a> · '
-            '<a href="../REFERENCES.html">Read the sources</a>\n\n'
+            f'<a href="../storymap/index.html#{route}">Find this case on the map</a> · '
+            f'{exercise}<a href="../REFERENCES.html">Read the sources</a>\n\n'
         ))
         path.write_text(json.dumps(chapter, ensure_ascii=False), encoding="utf-8")
 

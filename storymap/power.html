@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who disappears from the aid register? · Geography of Knowledge and Power</title>
+<style>
+  :root {
+    --paper:#f8f5ec; --ink:#122f40; --teal:#086963; --red:#b83c23;
+    --muted:#475d64; --rule:#b8c6be; --tint:#e5efea;
+    background:var(--paper); color:var(--ink); font:16px/1.5 system-ui,sans-serif;
+    font-variant-numeric:tabular-nums;
+  }
+  * {box-sizing:border-box}
+  body {max-width:1320px; margin:auto; padding:0 clamp(16px,4vw,64px) 30px}
+  h1,h2,p,figure {margin:0}
+  h1,h2,.number {font-family:Georgia,serif; font-weight:normal; line-height:1.12}
+  h1 {font-size:clamp(2.25rem,4.4vw,4.6rem); letter-spacing:-.035em; margin:18px 0 10px}
+  h2 {font-size:clamp(1.4rem,2vw,1.8rem); margin-bottom:12px}
+  a {color:var(--teal); text-underline-offset:3px; font-weight:650}
+  :focus-visible {outline:3px solid var(--ink); outline-offset:3px}
+  header,.pair,footer {display:flex; align-items:center; justify-content:space-between; gap:12px}
+  header {border-bottom:1px solid var(--ink); padding:18px 0 13px}
+  header a {white-space:nowrap}
+  .eyebrow {font-size:.72rem; font-weight:750; text-transform:uppercase; letter-spacing:.13em; color:var(--teal)}
+  .intro {max-width:82ch; color:var(--muted); font-size:1.07rem}
+  .experiment {display:grid; grid-template-columns:2fr 3fr; gap:clamp(24px,5vw,80px);
+    border-block:1px solid var(--rule); margin:24px 0; padding:24px 0}
+  .choices {display:grid; grid-template-columns:1fr 1fr; gap:8px}
+  button {cursor:pointer; background:transparent; color:inherit; font:inherit; font-size:.93rem;
+    font-weight:600; border:1px solid var(--rule); padding:9px 6px; min-height:44px; border-radius:4px}
+  button:hover {background:var(--tint); border-color:var(--teal)}
+  button[aria-pressed=true] {background:var(--ink); color:white; border-color:var(--ink)}
+  #story {margin:14px 0; min-height:4.5em}
+  .control {border-top:1px solid var(--rule); padding-top:12px}
+  label {font-weight:650}
+  .number {font-size:2.3rem; color:var(--red)}
+  input {width:100%; display:block; accent-color:var(--red); cursor:pointer; margin:0; height:34px}
+  .small,figcaption,footer {font-size:.88rem; color:var(--muted)}
+  .bar {height:32px; margin:6px 0; background:linear-gradient(to right,var(--red) var(--share),var(--teal) var(--share))}
+  .bar::after {display:block; content:""; height:100%;
+    background:repeating-linear-gradient(to right,transparent 0 calc(10% - 1px),var(--paper) calc(10% - 1px) 10%)}
+  .counts {font-weight:700; color:var(--red)}
+  .counts span:last-child {color:var(--teal)}
+  .counts b {font-size:1.2rem}
+  .chart + .chart {margin-top:20px}
+  #result {border-left:4px solid var(--red); padding:5px 0 5px 14px; font-weight:650; margin:18px 0 10px}
+  .notes {display:grid; grid-template-columns:1fr 1fr; gap:4vw; font-size:.96rem}
+  .notes h2 {font-size:1.35rem; margin-bottom:6px}
+  footer {flex-wrap:wrap; justify-content:flex-start; gap:12px 28px; border-top:1px solid var(--rule); padding-top:16px; margin-top:22px}
+  @media (max-width:850px) {
+    .experiment,.notes {grid-template-columns:1fr; gap:22px}
+    .experiment {padding:18px 0; margin:18px 0}
+    #story {min-height:0}
+    .eyebrow {font-size:.66rem}
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="eyebrow">Geography of Knowledge and Power</p>
+  <a href="./index.html#tour=Aid&amp;stop=onset">← Aid tour</a>
+</header>
+<main>
+  <h1>Who disappears from the aid register?</h1>
+  <p class="intro">In two fictional districts, an independent count finds <strong>100 households in each</strong> need food next month.
+    There are only <strong>100 deliveries</strong> to share. What happens if a donor leaves and one district’s records shrink?</p>
+  <noscript>This experiment requires JavaScript. <a href="../book/05-aid.html">Read the worked example in chapter 5.</a></noscript>
+  <div class="experiment">
+    <section aria-labelledby="scenario">
+      <h2 id="scenario">What changed in District A?</h2>
+      <div class="choices" role="group" aria-labelledby="scenario">
+        <button data-count="80" aria-pressed="false">No change</button>
+        <button data-count="40" aria-pressed="true">Service cuts</button>
+        <button data-count="40" aria-pressed="false">Reporting cuts</button>
+        <button data-count="40" aria-pressed="false">Local takeover</button>
+      </div>
+      <p id="story" aria-live="polite"></p>
+      <div class="control">
+        <div class="pair">
+          <label for="records">Recorded deliveries in A</label>
+          <span id="count" class="number" aria-hidden="true">40</span>
+        </div>
+        <input type="range" min="0" max="100" value="40" id="records" aria-describedby="hint">
+        <div class="pair small" aria-hidden="true"><span>0</span><span>100</span></div>
+        <p class="small" id="hint">Try your own count. District B always records 80 deliveries. Next month’s need stays the same in both places.</p>
+      </div>
+    </section>
+    <figure aria-labelledby="allocation">
+      <h2 id="allocation">Where do the 100 deliveries go?</h2>
+      <div class="chart">
+        <strong>Using this month’s records</strong>
+        <div class="bar" id="split" aria-hidden="true"></div>
+        <div class="pair counts" aria-live="polite" aria-atomic="true">
+          <span>District A · <b id="a"></b></span><span>District B · <b id="b"></b></span>
+        </div>
+      </div>
+      <div class="chart">
+        <strong>Using the independent count of need</strong>
+        <div class="bar" style="--share:50%" aria-hidden="true"></div>
+        <div class="pair counts"><span>District A · <b>50</b></span><span>District B · <b>50</b></span></div>
+      </div>
+      <p id="result" aria-live="polite"></p>
+      <figcaption>Each segment represents 10 deliveries. The first rule gives A its share of all recorded deliveries, rounded to the nearest whole delivery. B receives the rest. The second rule splits the supply equally because the needs are equal.</figcaption>
+    </figure>
+  </div>
+  <div class="notes">
+    <section>
+      <h2>What would an AI system learn?</h2>
+      <p>Compare service cuts, reporting cuts and local takeover. The register looks identical in all three. An AI model trained to predict recorded deliveries could learn where staff still work and file reports. Using its predictions to allocate food could deepen the gap next month. This exercise uses a simple rule and fictional counts.</p>
+    </section>
+    <section>
+      <h2>Who can correct the record?</h2>
+      <p>A donor can leave behind a list without leaving anyone responsible for updating it. Who can add households, verify a local group’s deliveries or hear an appeal? What independent check could residents request before the next allocation?</p>
+    </section>
+  </div>
+</main>
+<footer>
+  <a href="../book/05-aid.html">Read chapter 5</a>
+  <a href="../lite/lab/index.html?path=05-aid.ipynb">Run the aid notebook in JupyterLite</a>
+</footer>
+<script>
+  const byId = id => document.getElementById(id);
+  const records = byId("records");
+  const choices = [...document.querySelectorAll(".choices button")];
+  const stories = [
+    "Both districts deliver food to 80 households each and record every delivery.",
+    "After funding ends, deliveries in A fall from 80 to 40. Staff record all 40. The other 60 households go without assistance.",
+    "A still reaches 80 households. Funding for reporting staff ends, so the register shows only 40 deliveries.",
+    "The original provider reaches 40 households. A local group reaches another 40 but cannot enter them in the register."
+  ];
+  function update(choice) {
+    if (choice) records.value = choice.dataset.count;
+    choices.forEach(button => button.setAttribute("aria-pressed", button === choice));
+    byId("story").textContent = choice ? stories[choices.indexOf(choice)] :
+      "A register alone cannot tell us how many deliveries went unrecorded. Choose a scenario to compare possible explanations.";
+    const count = records.valueAsNumber;
+    const a = Math.round(100 * count / (count + 80));
+    byId("count").textContent = count;
+    byId("split").style.setProperty("--share", a + "%");
+    byId("a").textContent = a;
+    byId("b").textContent = 100 - a;
+    const difference = Math.abs(a - 50);
+    byId("result").textContent = difference === 0 ? "Both rules give each district 50 deliveries." :
+      "Using records gives District A " + difference + (a < 50 ? " fewer " : " more ") +
+      (difference === 1 ? "delivery" : "deliveries") + " than using the count of need.";
+  }
+  choices.forEach(button => button.addEventListener("click", () => update(button)));
+  records.addEventListener("input", () => update());
+  update(choices[1]);
+</script>
+</body>
+</html>

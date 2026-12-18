@@ -378,6 +378,24 @@
     ]
   },
   {
+    "id": "farmer",
+    "year": 2003,
+    "date": "2003",
+    "place": "Haiti · a case in Pathologies of Power",
+    "lat": 19,
+    "lon": -72.5,
+    "theme": "Aid",
+    "type": "Book published",
+    "title": "Who can afford free care?",
+    "story": "Paul Farmer’s work in Haiti shows how poverty and political decisions can put care out of reach. Free medicine can still cost a patient a day’s wages and a journey. Farmer calls attention to the structural violence behind such unequal risks.",
+    "question": "If travel support ends, whose visits disappear first? How would a model trained on clinic attendance interpret their absence?",
+    "refs": [
+      "H33",
+      "H34",
+      "G04"
+    ]
+  },
+  {
     "id": "rosling",
     "year": 2004,
     "date": "2004",
@@ -396,6 +414,22 @@
     ]
   },
   {
+    "id": "sri-lanka",
+    "year": 2016,
+    "date": "2016",
+    "place": "Sri Lanka · national programme",
+    "lat": 7.8,
+    "lon": 80.7,
+    "theme": "Aid",
+    "type": "Funding transition",
+    "title": "A handover that kept clinics supplied",
+    "story": "Sri Lanka took over financing vaccines previously supported by Gavi. The government had shared costs in advance. Existing purchasing systems and clinics helped sustain vaccination coverage.",
+    "question": "Who had the budget, staff and authority to keep supplies moving when the donor withdrew?",
+    "refs": [
+      "A19"
+    ]
+  },
+  {
     "id": "onset",
     "year": 2017,
     "date": "5 Oct 2017",
@@ -404,12 +438,14 @@
     "lon": 40.3,
     "theme": "Aid",
     "type": "Conflict history",
-    "title": "The conflict predates the cuts",
-    "story": "Attacks on state institutions in Mocímboa da Praia mark the onset of the insurgency in Cabo Delgado. Researchers trace its roots further back. This history belongs in any baseline for the 2025 funding changes.",
-    "question": "What could explain shifts in violence before the aid review?",
+    "title": "Who holds power in Cabo Delgado?",
+    "story": "Insurgents attacked state institutions in Mocímboa da Praia in 2017. Years later, CNN reported renewed ISIS violence as US aid programmes closed. Follow the timeline to see what changed for families who had already lived through years of conflict.",
+    "question": "If a programme closes, who can still provide food, settle disputes or protect families? What would show a power vacuum?",
     "refs": [
       "A01",
-      "A02"
+      "A02",
+      "A17",
+      "A21"
     ]
   },
   {
@@ -527,6 +563,38 @@
     ]
   },
   {
+    "id": "guyana",
+    "year": 2023,
+    "date": "2023 · Guyana",
+    "place": "Guyana · national comparison",
+    "lat": 5,
+    "lon": -59,
+    "theme": "Aid",
+    "type": "Study published",
+    "title": "Coverage above expectations",
+    "story": "After Gavi support ended, vaccination coverage in Guyana exceeded a benchmark researchers built from countries that still received support. They chose weights to match Guyana’s earlier experience.",
+    "question": "Could a national average hide places where children lost access? What would you check before crediting the withdrawal?",
+    "refs": [
+      "A20"
+    ]
+  },
+  {
+    "id": "bosnia",
+    "year": 2023,
+    "date": "2023 · Bosnia and Herzegovina",
+    "place": "Bosnia and Herzegovina · national comparison",
+    "lat": 44,
+    "lon": 17.8,
+    "theme": "Aid",
+    "type": "Study published",
+    "title": "A different outcome after Gavi",
+    "story": "The same study found vaccination coverage in Bosnia and Herzegovina fell well below its benchmark after Gavi support ended. The researchers compared national trajectories through 2020.",
+    "question": "How would you distinguish a funding gap from changes in demand, reporting or other disruptions?",
+    "refs": [
+      "A20"
+    ]
+  },
+  {
     "id": "tutoring",
     "year": 2024,
     "date": "Jun–Jul 2024",
@@ -617,12 +685,31 @@
     "lon": 39.5,
     "theme": "Aid",
     "type": "Rights report",
-    "title": "Who can still deliver?",
-    "story": "Human Rights Watch described fighting, abductions and barriers to relief. Armed violence can itself interrupt aid. A shift in control over services would require separate evidence.",
-    "question": "What independent accounts could distinguish coercion, service provision and a gap in coverage?",
+    "title": "When fighting blocks relief",
+    "story": "Human Rights Watch described fighting, abductions and barriers to relief. If a truck stops arriving, the reason matters. A donor may have cut funding, or violence may have kept a funded service from reaching people.",
+    "question": "Which records and independent accounts could distinguish those explanations?",
     "refs": [
       "A08",
       "A14"
+    ]
+  },
+  {
+    "id": "cabo",
+    "year": 2025,
+    "date": "21 Nov 2025",
+    "place": "Cabo Delgado · Mozambique",
+    "lat": -12.5,
+    "lon": 39.5,
+    "theme": "Aid",
+    "type": "Field reporting",
+    "title": "What changed when aid stopped?",
+    "story": "An aid worker told CNN that some water supplies and food distributions had stopped. Families fled renewed ISIS attacks. A former USAID official argued that the cuts gave insurgents more freedom to act.",
+    "question": "What would show that ISIS gained power over daily life? Could residents still turn to local officials for help?",
+    "refs": [
+      "A16",
+      "A17",
+      "A07",
+      "A08"
     ]
   },
   {
@@ -656,6 +743,23 @@
     "question": "Could a programme meet its goal while many people remain unserved?",
     "refs": [
       "A09"
+    ]
+  },
+  {
+    "id": "conflict-study",
+    "year": 2026,
+    "date": "14 May 2026",
+    "place": "Africa · study of 870 regions",
+    "lat": 3,
+    "lon": 18,
+    "theme": "Aid",
+    "type": "Study published",
+    "title": "Where did conflict rise most?",
+    "story": "After the sudden US cuts, conflict rose more in African regions that had received the most USAID support. The increase was smaller where institutions placed stronger checks on executive power. The study counted protests, riots and battles.",
+    "question": "Why might a place with accountable institutions fare better? What would you need to know about one town?",
+    "refs": [
+      "A18",
+      "A11"
     ]
   },
   {
@@ -721,7 +825,7 @@
     "type": "Civil society account",
     "title": "When monitoring is interrupted",
     "story": "A civil society submission compiled by UNAIDS describes travel costs for rural women in Mozambique during 2025. Across countries, the authors also describe gaps in the monitoring needed to measure service losses.",
-    "question": "Which changes could escape the official reporting system?",
+    "question": "If an AI system ranks need by recorded visits, what happens to a community that loses the people who count them?",
     "refs": [
       "A15",
       "A04"

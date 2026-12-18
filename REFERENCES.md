@@ -11,7 +11,7 @@ Three findings guide the lessons.
 
 1. **Power over a map can be contested.** Colonial surveys and community forest maps put different actors in charge of the boundaries [H21, H15]. In Xolobeni, residents used digital mapping to advance their own development priorities [H20]. The right to withhold a sensitive location matters alongside the ability to put it on a map [H19].
 2. **The geography of AI changes with the measure.** A model can improve targeting against one feasible alternative and still exclude people without phones [I06]. A map of published research, cloud capacity or paid annotation work answers a different question from a map of use [I14–I16, I11–I13]. Evidence of a benefit in one school programme [I08] leaves open how to distribute that benefit.
-3. **A disruption can change what gets counted.** Evidence from Mozambique includes reports of disrupted services and gaps in measurement [A04, A06, A15]. A study of NGOs elsewhere offers a stronger time comparison [A12], with limited geographical transferability. Testing who gained authority after a closure would require local evidence of changes in control, access and dispute resolution alongside service records.
+3. **An aid withdrawal can shift who holds power and who produces evidence.** In Cabo Delgado, aid workers reported service losses amid renewed violence [A16–A17]. Across Africa, places with greater prior exposure to USAID saw larger increases in conflict [A18]. Where a national programme took over financing, services could continue [A19]. A change in recorded activity alone tells us little about who gained authority or whose needs went unmet.
 
 ## How the literature was selected
 
@@ -126,6 +126,13 @@ In Goa, the convent’s design expressed a plan for religious life. Daily ritual
 - <a id="H32"></a>**[H32]** Freire, P. (2018). [*Pedagogy of the Oppressed*](https://www.bloomsbury.com/us/pedagogy-of-the-oppressed-9781501314148/) (M. B. Ramos, Trans., 50th anniversary ed.). Bloomsbury Academic. [Goodreads reading pointer](https://www.goodreads.com/en/book/show/72657.Pedagogy_of_the_Oppressed). See also Freire, P. (1968), [*Manuscritos da pedagogia do oprimido*](https://acervo.paulofreire.org/items/891643c9-01ab-4232-a7d8-44ce29f53357/full), Instituto Paulo Freire, FPF_OPF_09_084.<br>
   **1968 · Santiago, Chile, manuscript.** Chapters 2–3 of the book develop teaching through dialogue and problems learners help define. In the aid lab, ask students to propose a different definition of a fair decision. Test who would gain and who might be excluded. The archive dates manuscript fragments. The English edition cited here appeared later.
 
+### Structural violence and the right to care
+
+- <a id="H33"></a>**[H33]** Farmer, P. (2003). [*Pathologies of Power: Health, Human Rights, and the New War on the Poor*](https://www.ucpress.edu/book/9780520243262/pathologies-of-power). Foreword by Amartya Sen. University of California Press (link to the paperback edition).<br>
+  **Haiti, Chiapas, Peru, Russia and the United States.** Farmer connects individual suffering to social arrangements that expose some groups to preventable illness and restrict access to treatment. His idea of pragmatic solidarity asks what practical support would let people exercise a right to care. For a related case, see [Farmer on the costs of reaching tuberculosis care in rural Haiti](https://www.americamagazine.org/politics-society/1995/07/15/medicine-social-justice-149598/).
+- <a id="H34"></a>**[H34]** Farmer, P. (1999). [Pathologies of power: Rethinking health and human rights](https://pmc.ncbi.nlm.nih.gov/articles/PMC1508789/). *American Journal of Public Health, 89*(10), 1486–1496. [DOI](https://doi.org/10.2105/AJPH.89.10.1486).<br>
+  **Rights and scientific advances.** Farmer asks how the benefits of science reach people living in poverty. Applied to the atlas, an accurate forecast of attendance can still reproduce unequal access. Ask who gets transport, treatment or a right of appeal after a model is adopted.
+
 ## Who gets to classify, compute and benefit?
 
 A map of AI use can look very different from a map of who produces its training data, whose language it supports or who controls its infrastructure. A Foucauldian question connects these geographies. **Who can turn a description of a population into a decision about its members, and who can contest that decision?** In Togo, changing the benchmark changes the verdict on an aid eligibility model [I06]. Changing the method of follow-up changes which benefits an evaluator can detect [I07]. Both choices deserve a place on the timeline.
@@ -178,9 +185,24 @@ A map of AI use can look very different from a map of who produces its training 
 
 ## Foreign aid, public authority and rights in Mozambique
 
+**When does an aid gap become a power vacuum?** A programme can stop delivering water while a municipal authority still commands public trust. A community group can restore supply while a smaller group controls the list of recipients. Ask separately who provides a service, who sets the rules, who can enforce them and where a resident can appeal. A power vacuum concerns a breakdown in the ability to make and uphold decisions. A service gap alone cannot establish one.
+
+CNN’s reporting [A16–A17] links three kinds of evidence. Residents describe renewed ISIS violence and displacement. Relief staff describe interruptions to food and water provision. A former USAID official suggests the cuts made it easier for insurgents to operate. To test that explanation, look for independently documented changes in who could move freely, resolve disputes or obtain help in the same communities. Compare those changes with places that retained similar services. Other donors also cut funding, and earlier violence shaped access.
+
+**Trace one decision before and after the withdrawal.** Adapted from Eshete and colleagues [A21, Table 2, p. 7], these questions focus on a household asking to be put back on a relief list.
+
+| What to examine | What could be observed? |
+| --- | --- |
+| Resources and means of influence | Who holds the database or controls the budget? How can that actor get a distributor to change the list? |
+| Authority and reach | Who can authorize a correction? Does the decision apply to one family, a district or an entire country? |
+| Effect on decisions | Do otherwise similar requests succeed more often when a local council intervenes? Who never gets to submit a request? |
+| Cost of resistance | What does it cost a resident to contest an exclusion in lost travel time, wages or personal safety? Can the distributor refuse without penalty? |
+
 **Who can see a gap in care when the people counting visits lose funding too?** Mozambique’s health ministry and U.S. partners worked for years to reconcile their HIV records [A04]. Later, civil society groups reported interruptions to both services and community monitoring across several countries [A15]. A falling count can mean fewer visits, fewer reports or both. Compare this problem with the use of phone records to identify people eligible for assistance in Togo [I06]. Who remains invisible in each system, and who can challenge a decision?
 
 **The chronology matters.** Insurgents attacked Mocímboa da Praia in October 2017 [A01–A02]. USAID supported World Food Programme (WFP) relief operations in 2020 [A03]. The U.S. aid pause and transfer of responsibilities came in 2025 [A05]. Evidence of worsening violence and unmet needs [A06–A09] leaves open whether any armed group gained authority *because* a particular programme closed. Violence itself can block deliveries or influence where donors send aid [A08, A11].
+
+**Who gets counted after a handover?** Suppose a local group continues deliveries on paper after a donor closes its database. A model trained on the database could steer supplies away from that district. A resident’s ability to correct the record then depends on who controls the new list and whether the allocation system accepts local evidence. This is a teaching scenario. The sources below do not document such a model in Cabo Delgado.
 
 ### From a programme’s baseline to later changes
 
@@ -219,6 +241,22 @@ A map of AI use can look very different from a map of who produces its training 
   **January–November 2025 · Eight African countries including Mozambique.** Community groups describe unaffordable travel for rural Mozambican women and losses of community monitoring elsewhere. The submission identifies gaps that prevent reliable national counts of lost access. UNAIDS compiled these accounts without independently validating each claim.
 
 **Notebook question.** Did the loss of a particular service change who could obtain food, care or protection? Compare similar districts before delivery, during operations and after a verified interruption. Track disbursements, actual visits or deliveries, reporting completeness and replacement providers separately. Examine earlier trends, displacement, storms and barriers to access. To test a shift in authority, look for independent accounts of who began controlling access or resolving disputes. A change in recorded attacks alone cannot answer that question. Publish only aggregates that protect affected communities.
+
+### After aid ends, what changes and where?
+
+- <a id="A16"></a>**[A16]** CNN. (2025, November 20). [USAID left. ISIS followed](https://www.cnn.com/videos/title-2573517) [Video]. Reporting by Nick Paton Walsh.<br>
+  **Mozambique.** The video introduces the question of how an existing insurgency changed as aid contracted. It includes accounts of violence and displacement. A17 provides a written alternative from the same reporting team.
+- <a id="A17"></a>**[A17]** Paton Walsh, N., Wright, N., & Come, S. (2025, November 21). [In Mozambique, an ISIS insurgency is newly energized as US cuts impact aid programs](https://www.cnn.com/2025/11/21/africa/mozambique-isis-insurgency-us-aid-cuts-intl-cmd). *CNN*.<br>
+  **Cabo Delgado.** Interviews and programme documents connect relief operations, livelihoods and the presence of local government. Distinguish the reported interruptions from claims about their effects on ISIS. The article and video are related accounts, so counting both as independent confirmation would exaggerate the evidence.
+- <a id="A18"></a>**[A18]** Rohner, D., Sunde, U., Vanden Eynde, O., Wright, A. L., & Zeng, J.-R. (2026). [Aiding peace or conflict? The impact of USAID cuts on violence](https://doi.org/10.1126/science.aed6802). *Science, 392*(6799), eaed6802. [Study summary](https://harris.uchicago.edu/news-events/news/sudden-usaid-cuts-fueled-rising-conflict-across-africa-new-study-finds).<br>
+  **March 2024–November 2025 · 870 African regions.** The researchers compared changes in areas with different past levels of USAID support. Conflict rose more in highly exposed areas after the cuts. Stronger institutional checks appeared to cushion the shock. The outcome includes protests and riots as well as battles. It cannot identify who controlled a particular town.
+- <a id="A19"></a>**[A19]** Perera, P. N., Amarasinghe, S. N., Fonseka, S. H., Abeysinghe, N., & Rannan-Eliya, R. P. (2024). [Factors impacting sustained coverage in the context of donor transitions](https://doi.org/10.1093/heapol/czad099). *Health Policy and Planning, 39*(Suppl. 1), i33–i49. [Gavi’s transition timeline](https://www.gavi.org/vaccineswork/transition-twins-sri-lanka-and-timor-leste-team-sustainable-immunisation).<br>
+  **Sri Lanka · 2016 transition.** Domestic funding, established procurement and existing clinics helped sustain immunization coverage. Some malaria programme functions, including research and training, proved harder to maintain. A country can preserve frontline services while losing the ability to produce new knowledge.
+- <a id="A20"></a>**[A20]** Kolesar, R. J., Spruk, R., & Tsheten, T. (2023). [Evaluating country performance after transitioning from Gavi assistance](https://doi.org/10.9745/GHSP-D-22-00536). *Global Health: Science and Practice, 11*(4), e2200536.<br>
+  **2000–2020 · Cross-country study.** The authors estimated what vaccination coverage might have looked like with continued support by weighting other countries to match each country’s earlier trajectory. Guyana exceeded its benchmark. Bosnia and Herzegovina fell below its benchmark. The comparisons depend on how well those countries matched before the transition and on other shocks afterward. They concern vaccination coverage, a different outcome from security or political authority.
+
+- <a id="A21"></a>**[A21]** Eshete, M. T., Tomson, G., Ottersen, O. P., Tomson, T., Wanyenze, R. K., Meng, Q., & Engebretsen, E. (2026). [Power in global health: A narrative review, relational framework, and systems-based analysis](https://www.ijhpm.com/article_4907.html). *International Journal of Health Policy and Management, 15*, 9698. [DOI](https://doi.org/10.34172/ijhpm.9698).<br>
+  **Conceptual framework.** Table 2 (p. 7) distinguishes an actor’s resources from the ability to change another actor’s behaviour. Figure 4 (p. 8) proposes feedback between citizen influence, governance and spending. The atlas applies this reasoning to a hypothetical allocation rule. Testing its effects would require independent evidence of need, reporting and decisions over time.
 
 ## Health, inequality, connectivity and rights
 

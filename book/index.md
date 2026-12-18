@@ -2,7 +2,9 @@
 
 ![An open atlas connects an inspection tower, a globe and a data center.](atlas-of-power.png)
 
-An ancient traveler receives food on the strength of a sealed order. A modern household qualifies for cash through a mobile phone. What can we learn from the records each system leaves behind? Who can question a decision? Who can go missing from the evidence?
+**When foreign aid leaves, who holds power?** Start with [chapter 5](05-aid.ipynb) in Cabo Delgado, Mozambique. Compare the loss of a service with the loss of authority to decide who receives it. A local group may keep delivering food while the official register goes silent. What would an AI system trained on that register learn about hunger?
+
+An ancient traveler receives food on the strength of a sealed order. A modern household qualifies for cash through a mobile phone. Across the chapters, ask whose records count and who can question a decision.
 
 Read these six short chapters as worked examples. Each is also a Python notebook. Open the **Python lab** below, select the matching numbered file and choose **Run → Run All Cells**. Change one assumption at a time and write down what would change your interpretation.
 
@@ -10,7 +12,7 @@ Read these six short chapters as worked examples. Each is also a Python notebook
 2. **Who can reach the clinic?** Compare a service district with journeys and booking rules.
 3. **How a starting year changes a gap.** Test a prediction against historical life expectancy estimates.
 4. **Who becomes eligible?** Compare exclusions under two fictional payment rules.
-5. **Aid, interruption and public authority.** Distinguish national financial records from local evidence in Mozambique.
+5. **Aid, interruption and public authority.** Investigate a possible power vacuum and test how missing records affect the next food allocation.
 6. **When would you change your mind?** Challenge assumptions about two possible futures.
 
 ## A question for the class
