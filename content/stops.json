@@ -392,6 +392,7 @@
     "refs": [
       "H33",
       "H34",
+      "H35",
       "G04"
     ]
   },
@@ -824,10 +825,12 @@
     "theme": "Aid",
     "type": "Policy analysis published",
     "title": "Who controls the records after a handover?",
-    "story": "Brookings describes gaps in HIV outreach in rural Uganda. Its wider review of the US global health strategy asks whether governments taking on more of the cost of care can also set limits on how health data are reused.",
+    "story": "Brookings describes gaps in rural HIV outreach in Uganda. An earlier change to PEPFAR reporting kept testing totals but dropped breakdowns by key population for two quarters. A steady total could hide a loss of access.",
     "question": "If a partner wanted to train an AI model on health records, who could refuse? Who would benefit from its use?",
     "refs": [
       "A22",
+      "A26",
+      "A27",
       "A12",
       "A21"
     ]

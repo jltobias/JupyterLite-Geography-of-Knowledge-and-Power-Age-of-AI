@@ -15,6 +15,25 @@ SITE = WORK / "site"
 NOTEBOOKS = ROOT / "content"
 
 
+def package_notices():
+    """Publish the actual license files for the pinned tools and book components."""
+    packages = [line.split("==")[0] for line in (ROOT / "requirements.txt").read_text().splitlines()
+                if "==" in line]
+    packages += ["sphinx", "myst-nb", "myst-parser", "pygments", "sphinx-book-theme",
+                 "pydata-sphinx-theme", "sphinx-thebe", "sphinx-design", "sphinx-togglebutton",
+                 "sphinx-copybutton", "sphinx-external-toc", "sphinx-comments"]
+    notices = ["Atlas build tools and book components\nSee REFERENCES.html#software-artwork-and-design for browser assets."]
+    for name in packages:
+        dist = distribution(name)
+        files = [f for f in dist.files if ".dist-info/" in str(f)
+                 and f.name.upper().startswith(("LICENSE", "COPYING", "NOTICE"))]
+        if not files:
+            raise RuntimeError(f"Check license files for {name} {dist.version}")
+        for file in files:
+            notices.append(f"=== {name} {dist.version} / {file.name} ===\n\n{file.read_text(encoding='utf-8')}")
+    (SITE / "THIRD_PARTY_NOTICES.txt").write_text("\n\n".join(notices), encoding="utf-8")
+
+
 def chapter_links(book):
     """Add navigation to staged markdown only. The code in both editions stays identical."""
     stops = {"01-archive": "georgia", "02-clinic": "goa", "03-gaps": "rosling",
@@ -66,6 +85,7 @@ nav{{border-bottom:2px solid;padding-bottom:1rem}}a{{color:#086963;text-underlin
 h1,h2,h3{{font-family:Georgia,serif;line-height:1.2}}h2{{margin-top:2em}}
 img{{width:100%}}li{{margin:1em 0}}li:has(:target){{background:#ffedc8}}:target{{scroll-margin:3em}}
 table{{border-collapse:collapse;font-size:.92rem}}td,th{{padding:.6rem;text-align:left;vertical-align:top;border:1px solid #b5c9c6}}
+summary{{padding:.65rem 0;cursor:pointer;font-weight:650;color:#086963}}details{{border-top:1px solid #b5c9c6}}
 pre{{padding:1rem;background:#fffdf7;overflow:auto}}code{{white-space:pre-wrap}}
 </style>
 <nav><a href="storymap/index.html">Atlas</a> · <a href="book/index.html">Book</a> ·
@@ -76,6 +96,7 @@ pre{{padding:1rem;background:#fffdf7;overflow:auto}}code{{white-space:pre-wrap}}
 
 def build():
     SITE.mkdir(parents=True, exist_ok=True)
+    package_notices()
     for folder in ("storymap", "assets", "content", "scripts", "book"):
         shutil.copytree(ROOT / folder, SITE / folder, dirs_exist_ok=True,
                         ignore=shutil.ignore_patterns("__pycache__", ".ipynb_checkpoints"))

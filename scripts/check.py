@@ -5,6 +5,11 @@ from pathlib import Path
 import re
 from urllib.parse import parse_qsl, urlsplit
 
+if __package__:
+    from .sync_citations import synchronize
+else:
+    from sync_citations import synchronize
+
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_build" / "site"
 PUBLIC_SITE = "https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/"
@@ -27,9 +32,12 @@ class Page(HTMLParser):
 
 def check():
     refs = (ROOT / "REFERENCES.md").read_text(encoding="utf-8")
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert readme == synchronize(readme, refs), "Run python scripts/sync_citations.py before building"
     keys = re.findall(r'<a id="([A-Z]\d\d)">', refs)
     assert len(keys) == len(set(keys)) and keys
     assert set(keys) <= Page(SITE / "REFERENCES.html").ids
+    assert {f"REFERENCES.html#{key}" for key in keys} <= set(Page(SITE / "README.html").links)
     records = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
     assert len({s["id"] for s in records}) == len(records)
     assert records == sorted(records, key=lambda s: s["year"])
@@ -43,7 +51,7 @@ def check():
         if path.suffix == ".ipynb":
             chapter = SITE / "book" / path.with_suffix(".html").name
             assert f"../lite/lab/index.html?path={path.name}" in Page(chapter).links
-            sources = re.findall(r"\b[HAIG]\d\d\b", path.read_text(encoding="utf-8"))
+            sources = re.findall(r"\b[HAIGR]\d\d\b", path.read_text(encoding="utf-8"))
             assert set(sources) <= set(keys), path
     assert (SITE / "lite/files/REFERENCES.md").read_text(encoding="utf-8") == refs
 
