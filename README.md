@@ -56,7 +56,7 @@ Two fictional districts have equal need. One loses half its delivery records. A 
 
 ## Explore the atlas
 
-**[Follow the references](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#second-generation-readings)** · [Review of the 184 original entries](content/source-review.csv) · [184 additional readings and their origins](content/reading-paths.json)
+**[Follow the references](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#second-generation-readings)** · [Review of the 184 original entries](content/source-review.csv) · [185 additional readings and their origins](content/reading-paths.json)
 
 Each stop now pairs its story with a second paragraph and a linked reading. In **References**, the highlighted entry explains how the original source led to it. Try three comparisons across the expanded tour.
 
@@ -111,6 +111,21 @@ Each chapter is the same notebook in the book and the lab. In the lab, open a nu
 | [6 · When would you change your mind?](content/06-futures.ipynb) | Test how an apparent gain in appeals completed could coexist with a fall in coverage. |
 
 ## Three ways to read the evidence
+
+### Critical geography in practice
+
+[Read the essays](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#critical-geography-in-practice) or start with a place. Each question connects a geographical argument to a decision about aid, health or AI.
+
+| Scholar | In the literature review | StoryMap case |
+| --- | --- | --- |
+| J. B. Harley | [How does a map exercise power?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#how-does-a-map-exercise-power) | [Kalimantan](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=forests) |
+| David Harvey | [Who pays for distance?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#who-pays-for-distance) | [Paris](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=produced) |
+| Gearóid Ó Tuathail | [Who names a crisis?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#who-names-a-crisis) | [Cabo Delgado](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=onset) |
+| Katherine McKittrick | [What can a ledger leave out?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#what-can-a-ledger-leave-out) | [Georgia](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=georgia) |
+| Linda Tuhiwai Smith | [Who can authorize a second use of data?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#who-can-authorize-a-second-use-of-data) | [Gaborone](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=care) |
+| Gillian Rose | [Whose day does a travel model assume?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#whose-day-does-a-travel-model-assume) | [New Delhi](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=delhi-tb) |
+
+[Read Harley’s original article](https://disp.web.uniroma1.it/sites/default/files/Harley%20-%20deconstructing%20the%20map.pdf) · [Try the clinic exercise](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/lite/lab/index.html?path=02-clinic.ipynb) · [Compare aid allocations](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/power.html)
 
 ### Space and power
 
@@ -217,7 +232,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 <!-- BEGIN CITATIONS -->
 
 <details>
-<summary>History, geography and power (36)</summary>
+<summary>History, geography and power (48)</summary>
 
 - [**H01**](REFERENCES.md#H01) Hallock, R. T. (1969). [*Persepolis Fortification Tablets*](https://doi.org/10.83354/9b6c-t494). Oriental Institute Publications 92, University of Chicago. The [institute’s collection notes](https://isac.uchicago.edu/publications/persepolis-fortification-tablets) excerpt pp. 2–6 of D. M. Lewis (1990), “The Persepolis Fortification Texts,” in H. Sancisi-Weerdenburg & A. Kuhrt (Eds.), *Achaemenid History IV: Centre and Periphery*.
 - [**H02**](REFERENCES.md#H02) Mahendra, S. (2021, August 25). [The Islamic world map of 1154](https://blogs.loc.gov/loc/2021/08/the-islamic-world-map-of-1154/). *Timeless*, Library of Congress. See also Pastuch, C. (2022, January 13), [Al-Idrisi’s masterpiece of medieval geography](https://blogs.loc.gov/maps/2022/01/al-idrisis-masterpiece-of-medieval-geography/), *Worlds Revealed*, Library of Congress.
@@ -232,7 +247,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**H11**](REFERENCES.md#H11) Foucault, M. (1978, January 11–April 5). [Sécurité, territoire et population](https://www.college-de-france.fr/fr/agenda/cours/securite-territoire-et-population) [lecture series]. Collège de France. English edition, [*Security, Territory, Population: Lectures at the Collège de France, 1977–78*](https://doi.org/10.1057/9780230245075) (M. Senellart, Ed., G. Burchell, Trans.). Palgrave Macmillan, 2007.
 - [**H12**](REFERENCES.md#H12) Foucault, M. (1982, March). [Space, knowledge, and power](https://foucault.info/documents/foucault.spaceKnowledgePower/) (P. Rabinow, Interviewer, C. Hubert, Trans.). *Skyline*. Reprinted in P. Rabinow (Ed.), *The Foucault Reader* (pp. 239–256). Pantheon, 1984.
 - [**H13**](REFERENCES.md#H13) Crampton, J. W., & Elden, S. (Eds.). (2007). [*Space, Knowledge and Power: Foucault and Geography*](https://www.routledge.com/Space-Knowledge-and-Power-Foucault-and-Geography-1st-Edition/Elden-Crampton/p/book/9780754646556). Ashgate.
-- [**H14**](REFERENCES.md#H14) Harley, J. B. (1989). [Deconstructing the map](https://doi.org/10.3138/E635-7827-1757-9T53). *Cartographica, 26*(2), 1–20.
+- [**H14**](REFERENCES.md#H14) Harley, J. B. (1989). [Deconstructing the map](https://doi.org/10.3138/E635-7827-1757-9T53). *Cartographica, 26*(2), 1–20. [Full text at Sapienza University of Rome](https://disp.web.uniroma1.it/sites/default/files/Harley%20-%20deconstructing%20the%20map.pdf).
 - [**H15**](REFERENCES.md#H15) Peluso, N. L. (1995). [Whose woods are these? Counter-mapping forest territories in Kalimantan, Indonesia](https://doi.org/10.1111/j.1467-8330.1995.tb00286.x). *Antipode, 27*(4), 383–406.
 - [**H16**](REFERENCES.md#H16) Rose, G. (1997). [Situating knowledges: Positionality, reflexivities and other tactics](https://doi.org/10.1191/030913297673302122). *Progress in Human Geography, 21*(3), 305–320.
 - [**H17**](REFERENCES.md#H17) Quijano, A. (2000). [Coloniality of power and Eurocentrism in Latin America](https://doi.org/10.1177/0268580900015002005). *International Sociology, 15*(2), 215–232.
@@ -255,6 +270,18 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**H34**](REFERENCES.md#H34) Farmer, P. (1999). [Pathologies of power: Rethinking health and human rights](https://pmc.ncbi.nlm.nih.gov/articles/PMC1508789/). *American Journal of Public Health, 89*(10), 1486–1496. [DOI](https://doi.org/10.2105/AJPH.89.10.1486).
 - [**H35**](REFERENCES.md#H35) Farmer, P. (1995, July 15). [Dr. Paul Farmer: Medicine and liberation theology](https://www.americamagazine.org/politics-society/1995/07/15/medicine-social-justice-149598/). *America*.
 - [**H36**](REFERENCES.md#H36) Massey, D. (1991, June). [A global sense of place](https://banmarchive.org.uk/marxism-today/june-1991/a-global-sense-of-place/). *Marxism Today*, 24–29. Amiel and Melburn Trust archive.
+- [**H37**](REFERENCES.md#H37) Harvey, D. (2009). [*Social justice and the city*](https://www.ugapress.org/9780820334035/social-justice-and-the-city/). University of Georgia Press. First published in 1973. See chapters 2–3 on real income and territorial justice. [Publisher’s author page](https://www.ugapress.org/author/david-harvey/).
+- [**H38**](REFERENCES.md#H38) Harvey, D. (2019). [*Spaces of global capitalism: A theory of uneven geographical development*](https://www.versobooks.com/products/1967-spaces-of-global-capitalism). Verso. ISBN 9781788734653.
+- [**H39**](REFERENCES.md#H39) Ó Tuathail, G. (1996). [*Critical geopolitics: The politics of writing global space*](https://www.upress.umn.edu/9780816626038/critical-geopolitics/). University of Minnesota Press. [Publisher’s author page](https://www.upress.umn.edu/author/gearoid-otuathail/).
+- [**H40**](REFERENCES.md#H40) Ó Tuathail, G., & Agnew, J. (1992). [Geopolitics and discourse: Practical geopolitical reasoning in American foreign policy](https://www.sciencedirect.com/science/article/pii/096262989290048X). *Political Geography, 11*(2), 190–204. [DOI](https://doi.org/10.1016/0962-6298%2892%2990048-X).
+- [**H41**](REFERENCES.md#H41) Ó Tuathail, G. (2010). [Localizing geopolitics: Disaggregating violence and return in conflict regions](https://doi.org/10.1016/j.polgeo.2010.01.011). *Political Geography, 29*(5), 256–265. [Author’s copy](https://gerardtoal.files.wordpress.com/2011/01/localizinggeopolitics2010.pdf).
+- [**H42**](REFERENCES.md#H42) McKittrick, K. (2006). [*Demonic grounds: Black women and the cartographies of struggle*](https://doi.org/10.5749/9780816697946). University of Minnesota Press. [Chapter 5, pp. 121–123, reprinted in 2020](https://escholarship.org/uc/item/2bz2s32r). [Twentieth anniversary edition with a foreword by Simone Browne](https://www.upress.umn.edu/9781517921415/demonic-grounds/).
+- [**H43**](REFERENCES.md#H43) McKittrick, K. (2014). [Mathematics Black Life](https://doi.org/10.1080/00064246.2014.11413684). *The Black Scholar, 44*(2), 16–28. See pp. 17–20 and note 11.
+- [**H44**](REFERENCES.md#H44) McKittrick, K. (2026). [*Heartbreak and other geographies: Collected writings of Katherine McKittrick*](https://www.upress.umn.edu/9781517917067/heartbreak-and-other-geographies/) (B. Meché & C. Hawthorne, Eds.). University of Minnesota Press. [Publisher’s author page](https://www.upress.umn.edu/author/katherine-mckittrick/).
+- [**H45**](REFERENCES.md#H45) Smith, L. T. (2021). [*Decolonizing methodologies: Research and Indigenous peoples*](https://www.bloomsbury.com/us/decolonizing-methodologies-9781786998125/) (3rd ed.). Zed Books, Bloomsbury. See chapters 6–10. [Publisher’s author page](https://www.bloomsbury.com/uk/author/linda-tuhiwai-smith/).
+- [**H46**](REFERENCES.md#H46) Smith, L. T. (2015). [Kaupapa Māori research: Some Kaupapa Māori principles](https://hdl.handle.net/10289/12026). In L. Pihama & K. Southey (Eds.), *Kaupapa rangahau: A reader* (pp. 46–52). Te Kotahi Research Institute. [Research questions, p. 48](https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/c3eb833e-73ff-4239-a595-f64b4a00a36b/content#page=3).
+- [**H47**](REFERENCES.md#H47) Huria, T., Palmer, S. C., Pitama, S., Beckert, L., Lacey, C., Ewen, S., & Smith, L. T. (2019). [Consolidated criteria for strengthening reporting of health research involving Indigenous peoples: The CONSIDER statement](https://doi.org/10.1186/s12874-019-0815-8). *BMC Medical Research Methodology, 19*, Article 173. [Domains 1–2, items 1–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6688310/).
+- [**H48**](REFERENCES.md#H48) Rose, G. (1993). [*Feminism and geography: The limits of geographical knowledge*](https://www.wiley-vch.de/en/areas-interest/humanities-social-sciences/sociology-12so/social-identity-12so5/gender-sexuality-12so53/feminism-and-geography-978-0-7456-0818-1). Polity. [Publisher’s description](https://www.wiley.com/en-sg/shop/general-sociology/feminism-and-geography-the-limits-of-geographical-knowledge-p-9780745608181). ISBN 9780745608181.
 
 </details>
 
@@ -465,7 +492,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 </details>
 
 <details>
-<summary>Places, archives and political geography (49)</summary>
+<summary>Places, archives and political geography (50)</summary>
 
 - [**P01**](REFERENCES.md#P01) Cameron, G. G. (1948). Persepolis Treasury Tablets. Oriental Institute Publications 65, University of Chicago. [Source](https://isac.uchicago.edu/publications/persepolis-treasury-tablets)
 - [**P02**](REFERENCES.md#P02) Schmidt, E. F. (1957). Persepolis II: Contents of the Treasury and Other Discoveries. Oriental Institute Publications 69, University of Chicago. [Source](https://isac.uchicago.edu/publications/persepolis-ii-treasury-and-other-discoveries)
@@ -486,7 +513,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**P17**](REFERENCES.md#P17) Gregory, D. (1987). Postmodernism and the politics of social theory. Environment and Planning D: Society and Space, 5(3), 245–248. [Source](https://doi.org/10.1068/d050245)
 - [**P18**](REFERENCES.md#P18) Kain, R. J. P., &amp; Baigent, E. (1992). The Cadastral Map in the Service of the State: A History of Property Mapping. University of Chicago Press. [Source](https://doi.org/10.7208/chicago/9780226764634.001.0001)
 - [**P19**](REFERENCES.md#P19) Peluso, N. L. (1992). Rich Forests, Poor People: Resource Control and Resistance in Java. University of California Press. [Source](https://doi.org/10.1525/9780520915534)
-- [**P20**](REFERENCES.md#P20) Smith, N. (1984). Uneven Development: Nature, Capital, and the Production of Space. Basil Blackwell. Third edition, University of Georgia Press, 2008. [Source](https://www.ugapress.org/9780820330990/uneven-development/)
+- [**P20**](REFERENCES.md#P20) Smith, N. (1984). Uneven Development: Nature, Capital, and the Production of Space. Basil Blackwell. Third edition with a foreword by David Harvey, University of Georgia Press, 2008. [Source](https://www.ugapress.org/9780820330990/uneven-development/)
 - [**P21**](REFERENCES.md#P21) England, K. V. L. (1994). Getting Personal: Reflexivity, Positionality, and Feminist Research. The Professional Geographer, 46(1), 80–89. [Source](https://doi.org/10.1111/j.0033-0124.1994.00080.x)
 - [**P22**](REFERENCES.md#P22) González Casanova, P. (1965). Internal colonialism and national development. Studies in Comparative International Development, 1(4), 27–37. [Source](https://doi.org/10.1007/BF02800542)
 - [**P23**](REFERENCES.md#P23) Graham, M., &amp; Zook, M. (2013). Augmented Realities and Uneven Geographies: Exploring the Geolinguistic Contours of the Web. Environment and Planning A: Economy and Space, 45(1), 77–99. [Source](https://doi.org/10.1068/a44674)
@@ -516,6 +543,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**P47**](REFERENCES.md#P47) Whitehead, M., Scott-Samuel, A., &amp; Dahlgren, G. (1998). Setting targets to address inequalities in health. The Lancet, 351(9111), 1279–1282. [Source](https://doi.org/10.1016/S0140-6736%2898%2903302-9)
 - [**P48**](REFERENCES.md#P48) Farmer, P. (1992). AIDS and Accusation: Haiti and the Geography of Blame. University of California Press. [Source](https://www.ucpress.edu/books/aids-and-accusation/paper)
 - [**P49**](REFERENCES.md#P49) Farmer, P. (1999). Infections and Inequalities: The Modern Plagues. University of California Press. [Source](https://www.ucpress.edu/books/infections-and-inequalities/paper)
+- [**P50**](REFERENCES.md#P50) Wood, D., &amp; Fels, J. (1986). Designs on Signs / Myth and Meaning in Maps. Cartographica, 23(3), 54–103. [Source](https://doi.org/10.3138/R831-50R3-7247-2124)
 
 </details>
 

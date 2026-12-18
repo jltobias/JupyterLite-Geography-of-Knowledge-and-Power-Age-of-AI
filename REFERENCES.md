@@ -1,7 +1,7 @@
 # Geography of knowledge and power in the age of AI
 
 **An annotated narrative review · 18 December 2026**<br>
-[Six thinkers](#six-thinkers-on-power-and-health) · [Project and data credits](README.md) · [Timeline records](content/stops.json) · [Space and power](#who-gets-to-describe-a-place) · [AI and inequality](#who-gets-to-classify-compute-and-benefit) · [Foreign aid](#foreign-aid-public-authority-and-rights-in-mozambique) · [Data and rights](#health-inequality-connectivity-and-rights) · [Software, artwork and design](#software-artwork-and-design) · [CC0 images and videos](#cc0-images-and-videos)
+[Six thinkers](#six-thinkers-on-power-and-health) · [Critical geography](#critical-geography-in-practice) · [Project and data credits](README.md) · [Timeline records](content/stops.json) · [Space and power](#who-gets-to-describe-a-place) · [AI and inequality](#who-gets-to-classify-compute-and-benefit) · [Foreign aid](#foreign-aid-public-authority-and-rights-in-mozambique) · [Data and rights](#health-inequality-connectivity-and-rights) · [Software, artwork and design](#software-artwork-and-design) · [CC0 images and videos](#cc0-images-and-videos)
 
 ## An argument for the atlas
 
@@ -33,9 +33,9 @@ Publisher pages, DOI metadata, archives, libraries, national research institutes
 
 The [review log](content/source-review.csv) accounts for all 184 entries in the starting collection at [590b589](https://github.com/jltobias/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/commit/590b58951e0f06eb240d0f839932fe18bfc4e088). It separates the 115 entries in the history, AI, aid and data groups from 69 credits for software, design and media. Some records are maps, interviews or press releases. Some book pages expose only part of the notes. The log records the limits of each search.
 
-We selected [184 second-generation readings](#second-generation-readings) from the bibliographies, cited documents, archive records and links in the original collection. Each entry gives a route back to one source. A Crossref key identifies a reference deposited by a publisher. It can differ from the printed number. Selection favoured evidence from affected communities, comparisons across settings and work that tests the limits of a claim. An entry may be useful at more than one stop. Its presence indicates a connection for further reading, without implying agreement between the authors.
+We selected [185 second-generation readings](#second-generation-readings) from the bibliographies, cited documents, archive records and links in the original collection. Each entry gives a route back to one source. A Crossref key identifies a reference deposited by a publisher. It can differ from the printed number. Selection favoured evidence from affected communities, comparisons across settings and work that tests the limits of a claim. An entry may be useful at more than one stop. Its presence indicates a connection for further reading, without implying agreement between the authors.
 
-The [twelve primary works in the portrait review](#six-thinkers-on-power-and-health) were selected separately to examine each figure’s own arguments. The portrait, Kilburn essay, UN drafting history and collection images are outside this count.
+The [critical geography essays](#critical-geography-in-practice) draw on the original journal scan, university press catalogues and primary texts. Only the Wood and Fels study traced through Harley adds to the citation count in the preceding paragraph. The [twelve primary works in the portrait review](#six-thinkers-on-power-and-health) were selected separately to examine each figure’s own arguments. The portrait, Kilburn essay, UN drafting history and collection images are outside this count.
 
 ## Who gets to describe a place?
 
@@ -77,8 +77,8 @@ Foucault offers two useful scales of inquiry. A prison can organize what an insp
 
 ### Contesting categories and control of data
 
-- <a id="H14"></a>**[H14]** Harley, J. B. (1989). [Deconstructing the map](https://doi.org/10.3138/E635-7827-1757-9T53). *Cartographica, 26*(2), 1–20.<br>
-  **Method · Any map in this collection.** Treat the legend, hierarchy of symbols and omissions as choices. Try removing the modern border layer from an early historical map and describe what the original overlay implied.
+- <a id="H14"></a>**[H14]** Harley, J. B. (1989). [Deconstructing the map](https://doi.org/10.3138/E635-7827-1757-9T53). *Cartographica, 26*(2), 1–20. [Full text at Sapienza University of Rome](https://disp.web.uniroma1.it/sites/default/files/Harley%20-%20deconstructing%20the%20map.pdf).<br>
+  **Method · Any map in this collection.** Compare the discussion of a highway map on pp. 9–10 with the distinction between external and internal power on pp. 12–14. What could a change of symbol or scale persuade a reader to believe?
 - <a id="H15"></a>**[H15]** Peluso, N. L. (1995). [Whose woods are these? Counter-mapping forest territories in Kalimantan, Indonesia](https://doi.org/10.1111/j.1467-8330.1995.tb00286.x). *Antipode, 27*(4), 383–406.<br>
   **1995 study · Kalimantan, Indonesia.** Compare official forest boundaries with community claims to land and resources. Which forms of use become harder to express when a map demands one fixed boundary?
 - <a id="H16"></a>**[H16]** Rose, G. (1997). [Situating knowledges: Positionality, reflexivities and other tactics](https://doi.org/10.1191/030913297673302122). *Progress in Human Geography, 21*(3), 305–320.<br>
@@ -145,6 +145,84 @@ In Goa, the convent’s design expressed a plan for religious life. Daily ritual
 
 - <a id="H36"></a>**[H36]** Massey, D. (1991, June). [A global sense of place](https://banmarchive.org.uk/marxism-today/june-1991/a-global-sense-of-place/). *Marxism Today*, 24–29. Amiel and Melburn Trust archive.<br>
   Massey’s walk through Kilburn connects everyday life to relationships across borders. The clinic exercise adapts that idea to a question about service areas.
+
+## Critical geography in practice
+
+A health ministry is considering a map of missed appointments to decide where to send mobile teams. Before anyone trains a model, six questions could change what gets mapped, who makes the decision and where the teams go. The examples below apply the readings to the atlas. The authors wrote about different places and problems.
+
+[J. B. Harley](#how-does-a-map-exercise-power) · [David Harvey](#who-pays-for-distance) · [Gearóid Ó Tuathail](#who-names-a-crisis) · [Katherine McKittrick](#what-can-a-ledger-leave-out) · [Linda Tuhiwai Smith](#who-can-authorize-a-second-use-of-data) · [Gillian Rose](#whose-day-does-a-travel-model-assume)
+
+### How does a map exercise power?
+
+On a North Carolina highway map, where would you look for the state’s idea of a good journey? **J. B. Harley** turns the map over. Following Denis Wood and John Fels [P50](#P50), he reads the attractions, photographs and official welcome alongside the road network [H14, pp. 9–10](https://disp.web.uniroma1.it/sites/default/files/Harley%20-%20deconstructing%20the%20map.pdf#page=9). The same object directs traffic and offers visitors a particular image of the state.
+
+Drawing on [Foucault](#H12), Harley distinguishes two ways power enters cartography [H14, pp. 12–14](https://disp.web.uniroma1.it/sites/default/files/Harley%20-%20deconstructing%20the%20map.pdf#page=12). A patron can commission a survey or keep a map secret. Mapmakers also exercise power whenever they select categories, simplify a coastline or decide which features deserve the largest symbols. Those decisions can shape readers’ judgments without a deliberate plan to mislead.
+
+**Turn the question on this atlas.** In [Kalimantan](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=forests) a single marker locates a study of competing claims [H15](#H15). It tells you nothing about where a family may gather forest products in a particular season. In [Togo](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=novissi), a map of cantons helped decide where an aid programme would operate, while phone records informed individual rankings [I06](#I06). Which people can disappear between the two decisions?
+
+### Who pays for distance?
+
+**David Harvey** treats a change in the location of services as a redistribution of resources [H37](#H37). Moving a clinic can leave a family’s wages unchanged while increasing the money and time it takes to see a nurse. His account of territorial justice also asks how much more it costs to meet comparable needs in different places. That matters when a donor rewards clinics for a low cost per recorded visit.
+
+In [chapter 2](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/book/02-clinic.html), the fictional Station journey takes ten minutes but crosses the district boundary. River is inside and takes seventy. If River cannot make the journey, an average calculated from visitors alone makes the clinic look easier to reach. Compare that incentive with Harvey’s argument for collective control over urban change [H26](#H26). Who could move the boundary, fund the bus or insist that the calculation include both households?
+
+Follow investment across [Los Angeles](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=los-angeles) with Harvey [H38](#H38) and Neil Smith [P20](#P20). Smith wrote *Uneven Development*. Harvey contributed the foreword to its third edition. A comparison of two districts should ask whether the same investment decision connects gains in one to losses in the other.
+
+- <a id="H37"></a>**[H37]** Harvey, D. (2009). [*Social justice and the city*](https://www.ugapress.org/9780820334035/social-justice-and-the-city/). University of Georgia Press. First published in 1973. See chapters 2–3 on real income and territorial justice. [Publisher’s author page](https://www.ugapress.org/author/david-harvey/).
+
+- <a id="H38"></a>**[H38]** Harvey, D. (2019). [*Spaces of global capitalism: A theory of uneven geographical development*](https://www.versobooks.com/products/1967-spaces-of-global-capitalism). Verso. ISBN 9781788734653.
+
+### Who names a crisis?
+
+**Gearóid Ó Tuathail** studies how officials turn places into a geography of threats, allies and possible interventions [H39](#H39). With John Agnew, he examines how George Kennan represented the Soviet Union to US policymakers [H40](#H40). In later work on Bosnia and Herzegovina, Ó Tuathail asks what broad regional descriptions conceal about violence, displacement and return in particular localities [H41](#H41).
+
+Read the [Cabo Delgado reporting](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=cabo) [A16](#A16) [A17](#A17) beside [Chichava’s earlier account](#E01). The phrase *power vacuum* invites a search for someone who took control. A nurse may instead describe a missing salary and a family may describe an unsafe route. Those accounts call for different evidence. For one district and month, identify who paid staff, who delivered care and who could enforce a decision. Each answer could name a different actor.
+
+**Test an AI summary.** Ask which speaker described a transfer of authority and what evidence supports the date. If a summary turns the sequence of an aid cut and an attack into a causal claim, check it against [comparative evidence on conflict](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=conflict-study) and the local chronology. The historical comparisons above suggest a method of inquiry. They cannot establish what caused a particular attack.
+
+- <a id="H39"></a>**[H39]** Ó Tuathail, G. (1996). [*Critical geopolitics: The politics of writing global space*](https://www.upress.umn.edu/9780816626038/critical-geopolitics/). University of Minnesota Press. [Publisher’s author page](https://www.upress.umn.edu/author/gearoid-otuathail/).
+
+- <a id="H40"></a>**[H40]** Ó Tuathail, G., & Agnew, J. (1992). [Geopolitics and discourse: Practical geopolitical reasoning in American foreign policy](https://www.sciencedirect.com/science/article/pii/096262989290048X). *Political Geography, 11*(2), 190–204. [DOI](https://doi.org/10.1016/0962-6298%2892%2990048-X).
+
+- <a id="H41"></a>**[H41]** Ó Tuathail, G. (2010). [Localizing geopolitics: Disaggregating violence and return in conflict regions](https://doi.org/10.1016/j.polgeo.2010.01.011). *Political Geography, 29*(5), 256–265. [Author’s copy](https://gerardtoal.files.wordpress.com/2011/01/localizinggeopolitics2010.pdf).
+
+### What can a ledger leave out?
+
+In *Demonic Grounds*, **Katherine McKittrick** examines how Black women make and interpret places under conditions that constrain their movement and discount their geographic knowledge [H42](#H42). Her essay *Mathematics Black Life* offers a close reading of an archival entry about Betty Rapelje. A record organized around claims to human property also preserves Rapelje’s assertion that she was born free [H43](#H43). What would survive if a researcher converted only the standardized fields into a spreadsheet?
+
+McKittrick explicitly discusses Du Bois’s use of statistics to investigate the social conditions that shape racial categories. Return to his [map of Georgia](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=georgia) [H06](#H06). A county count can challenge a claim about where people lived while telling us little about how they sustained one another. Alongside a contemporary [health risk score](#I03), ask whose account of a care network would challenge the categories used to train the model. For other ways of reading place, follow the essays and editorial conversations in [H44](#H44).
+
+- <a id="H42"></a>**[H42]** McKittrick, K. (2006). [*Demonic grounds: Black women and the cartographies of struggle*](https://doi.org/10.5749/9780816697946). University of Minnesota Press. [Chapter 5, pp. 121–123, reprinted in 2020](https://escholarship.org/uc/item/2bz2s32r). [Twentieth anniversary edition with a foreword by Simone Browne](https://www.upress.umn.edu/9781517921415/demonic-grounds/).
+
+- <a id="H43"></a>**[H43]** McKittrick, K. (2014). [Mathematics Black Life](https://doi.org/10.1080/00064246.2014.11413684). *The Black Scholar, 44*(2), 16–28. See pp. 17–20 and note 11.
+
+- <a id="H44"></a>**[H44]** McKittrick, K. (2026). [*Heartbreak and other geographies: Collected writings of Katherine McKittrick*](https://www.upress.umn.edu/9781517917067/heartbreak-and-other-geographies/) (B. Meché & C. Hawthorne, Eds.). University of Minnesota Press. [Publisher’s author page](https://www.upress.umn.edu/author/katherine-mckittrick/).
+
+### Who can authorize a second use of data?
+
+**Linda Tuhiwai Smith** starts with a decision that precedes data collection. Who decides which research is worth doing? In *Decolonizing Methodologies* she traces how imperial institutions claimed knowledge and examines Indigenous research agendas [H45](#H45). In her discussion of Kaupapa Māori research, she connects the choice of question to who undertakes the work, who owns it and who benefits [H46](#H46). Her argument comes from Māori experience. Other communities have their own institutions and protocols.
+
+Compare the [CARE principles](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=care) [H19](#H19) with the CONSIDER statement coauthored by Smith [H47](#H47). CARE sets out principles for Indigenous data governance. CONSIDER asks health researchers to report the agreements and safeguards they used. A published description of an agreement gives readers something to scrutinize. Only the relevant rights holders can say what they approved.
+
+**Try a change of purpose.** Imagine that a community authorized a vaccination access map. A vendor now proposes to train a prediction model on the same records. Identify who can decline, who would hold the resulting model and what happens to copies if the agreement ends. Compare the fictional [relief register](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=commons) with residents’ choices about what to publish in [Xolobeni](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=xolobeni).
+
+- <a id="H45"></a>**[H45]** Smith, L. T. (2021). [*Decolonizing methodologies: Research and Indigenous peoples*](https://www.bloomsbury.com/us/decolonizing-methodologies-9781786998125/) (3rd ed.). Zed Books, Bloomsbury. See chapters 6–10. [Publisher’s author page](https://www.bloomsbury.com/uk/author/linda-tuhiwai-smith/).
+
+- <a id="H46"></a>**[H46]** Smith, L. T. (2015). [Kaupapa Māori research: Some Kaupapa Māori principles](https://hdl.handle.net/10289/12026). In L. Pihama & K. Southey (Eds.), *Kaupapa rangahau: A reader* (pp. 46–52). Te Kotahi Research Institute. [Research questions, p. 48](https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/c3eb833e-73ff-4239-a595-f64b4a00a36b/content#page=3).
+
+- <a id="H47"></a>**[H47]** Huria, T., Palmer, S. C., Pitama, S., Beckert, L., Lacey, C., Ewen, S., & Smith, L. T. (2019). [Consolidated criteria for strengthening reporting of health research involving Indigenous peoples: The CONSIDER statement](https://doi.org/10.1186/s12874-019-0815-8). *BMC Medical Research Methodology, 19*, Article 173. [Domains 1–2, items 1–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6688310/).
+
+### Whose day does a travel model assume?
+
+**Gillian Rose** asks how a discipline shaped by men came to treat particular experiences of daily movement, landscape and belonging as universal [H48](#H48). She later questions how completely researchers can explain their own position and the power relations of a study [H16](#H16). An account of who built a model is useful. The people whose journeys it predicts may still identify assumptions the designers missed.
+
+Take the [New Delhi account](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=delhi-tb) of lost earnings during TB care [A47](#A47). Now return to the fictional [clinic exercise](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/book/02-clinic.html). Imagine that the Market traveller leaves from work and must collect a relative on the way home. Which part of that day fits into a one-way travel time? Ask the traveller to redraw the route and show which booking rule would have to change. The imagined journey tests the model without assigning those circumstances to the person in the report.
+
+- <a id="H48"></a>**[H48]** Rose, G. (1993). [*Feminism and geography: The limits of geographical knowledge*](https://www.wiley-vch.de/en/areas-interest/humanities-social-sciences/sociology-12so/social-identity-12so5/gender-sexuality-12so53/feminism-and-geography-978-0-7456-0818-1). Polity. [Publisher’s description](https://www.wiley.com/en-sg/shop/general-sociology/feminism-and-geography-the-limits-of-geographical-knowledge-p-9780745608181). ISBN 9780745608181.
+
+### Before allocating a mobile team
+
+Use the [aid exercise](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/power.html) to compare allocations based on recorded deliveries with allocations based on independently assessed need. Then imagine that outreach in one district requires an extra day on the road. A count of need, the cost of meeting it and the authority to approve a route are three different pieces of evidence. Write down which of them the model has, which it lacks and who should review the recommendation.
 
 ## Six thinkers on power and health
 
@@ -620,10 +698,10 @@ Follow each **Source** link to the selected work. The **From** line identifies t
   <span class="reading-note">From <a href="#H12">H12</a> · Interview footnote 2, Bodin, Paris 1577. Compare the authority to govern a territory with the means of moving people through it.</span>
 
 - <a id="P16"></a>**[P16]** Harley, J. B. (1988). Silences and secrecy: The hidden agenda of cartography in early modern Europe. Imago Mundi, 40(1), 57–76. [Source](https://doi.org/10.1080/03085698808592639)<br>
-  <span class="reading-note">From <a href="#H14">H14</a> · Wiley reprint 10.1002/9780470979587.ch8 bibliography, Harley 1988c. Identify what a mapmaker could deliberately withhold and what a later viewer can recover.</span>
+  <span class="reading-note">From <a href="#H14">H14</a> · Original article, p. 18, note 50. Identify what a mapmaker could deliberately withhold and what a later viewer can recover.</span>
 
 - <a id="P17"></a>**[P17]** Gregory, D. (1987). Postmodernism and the politics of social theory. Environment and Planning D: Society and Space, 5(3), 245–248. [Source](https://doi.org/10.1068/d050245)<br>
-  <span class="reading-note">From <a href="#H14">H14</a> · Wiley reprint 10.1002/9780470979587.ch8 bibliography, Gregory 1987. Consider the political consequences of choosing one spatial explanation of a city over another.</span>
+  <span class="reading-note">From <a href="#H14">H14</a> · Original article, p. 16, note 7. Consider the political consequences of choosing one spatial explanation of a city over another.</span>
 
 - <a id="P18"></a>**[P18]** Kain, R. J. P., &amp; Baigent, E. (1992). The Cadastral Map in the Service of the State: A History of Property Mapping. University of Chicago Press. [Source](https://doi.org/10.7208/chicago/9780226764634.001.0001)<br>
   <span class="reading-note">From <a href="#H15">H15</a> · Crossref e_1_2_1_23_1. Compare the state’s need to identify taxable property with the surveyor’s choice of boundaries.</span>
@@ -631,7 +709,7 @@ Follow each **Source** link to the selected work. The **From** line identifies t
 - <a id="P19"></a>**[P19]** Peluso, N. L. (1992). Rich Forests, Poor People: Resource Control and Resistance in Java. University of California Press. [Source](https://doi.org/10.1525/9780520915534)<br>
   <span class="reading-note">From <a href="#H15">H15</a> · Crossref e_1_2_1_35_1. Compare forest access and local resistance in Java with the competing maps of Kalimantan.</span>
 
-- <a id="P20"></a>**[P20]** Smith, N. (1984). Uneven Development: Nature, Capital, and the Production of Space. Basil Blackwell. Third edition, University of Georgia Press, 2008. [Source](https://www.ugapress.org/9780820330990/uneven-development/)<br>
+- <a id="P20"></a>**[P20]** Smith, N. (1984). Uneven Development: Nature, Capital, and the Production of Space. Basil Blackwell. Third edition with a foreword by David Harvey, University of Georgia Press, 2008. [Source](https://www.ugapress.org/9780820330990/uneven-development/)<br>
   <span class="reading-note">From <a href="#H15">H15</a> · Crossref e_1_2_1_46_1. Ask how investment changes the value of particular urban districts or forest lands.</span>
 
 - <a id="P21"></a>**[P21]** England, K. V. L. (1994). Getting Personal: Reflexivity, Positionality, and Feminist Research. The Professional Geographer, 46(1), 80–89. [Source](https://doi.org/10.1111/j.0033-0124.1994.00080.x)<br>
@@ -720,6 +798,9 @@ Follow each **Source** link to the selected work. The **From** line identifies t
 
 - <a id="P49"></a>**[P49]** Farmer, P. (1999). Infections and Inequalities: The Modern Plagues. University of California Press. [Source](https://www.ucpress.edu/books/infections-and-inequalities/paper)<br>
   <span class="reading-note">From <a href="#H34">H34</a> · Crossref p_19. Trace how the availability of a treatment can diverge from a household’s ability to obtain it.</span>
+
+- <a id="P50"></a>**[P50]** Wood, D., &amp; Fels, J. (1986). Designs on Signs / Myth and Meaning in Maps. Cartographica, 23(3), 54–103. [Source](https://doi.org/10.3138/R831-50R3-7247-2124)<br>
+  <span class="reading-note">From <a href="#H14">H14</a> · Original article, p. 9 and notes 4, 53 and 55 on pp. 15 and 18. Read the photographs and messages on the reverse of North Carolina’s highway map. Which journeys do they invite a traveller to imagine?</span>
 
 ### Digital systems, data and work
 

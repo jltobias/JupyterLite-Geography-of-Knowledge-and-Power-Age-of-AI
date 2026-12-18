@@ -106,14 +106,14 @@
   },
   "P16": {
     "parent": "H14",
-    "locator": "Wiley reprint 10.1002/9780470979587.ch8 bibliography, Harley 1988c",
+    "locator": "Original article, p. 18, note 50",
     "citation": "Harley, J. B. (1988). Silences and secrecy: The hidden agenda of cartography in early modern Europe. Imago Mundi, 40(1), 57–76.",
     "url": "https://doi.org/10.1080/03085698808592639",
     "reason": "Identify what a mapmaker could deliberately withhold and what a later viewer can recover."
   },
   "P17": {
     "parent": "H14",
-    "locator": "Wiley reprint 10.1002/9780470979587.ch8 bibliography, Gregory 1987",
+    "locator": "Original article, p. 16, note 7",
     "citation": "Gregory, D. (1987). Postmodernism and the politics of social theory. Environment and Planning D: Society and Space, 5(3), 245–248.",
     "url": "https://doi.org/10.1068/d050245",
     "reason": "Consider the political consequences of choosing one spatial explanation of a city over another."
@@ -135,7 +135,7 @@
   "P20": {
     "parent": "H15",
     "locator": "Crossref e_1_2_1_46_1",
-    "citation": "Smith, N. (1984). Uneven Development: Nature, Capital, and the Production of Space. Basil Blackwell. Third edition, University of Georgia Press, 2008.",
+    "citation": "Smith, N. (1984). Uneven Development: Nature, Capital, and the Production of Space. Basil Blackwell. Third edition with a foreword by David Harvey, University of Georgia Press, 2008.",
     "url": "https://www.ugapress.org/9780820330990/uneven-development/",
     "reason": "Ask how investment changes the value of particular urban districts or forest lands."
   },
@@ -341,6 +341,13 @@
     "citation": "Farmer, P. (1999). Infections and Inequalities: The Modern Plagues. University of California Press.",
     "url": "https://www.ucpress.edu/books/infections-and-inequalities/paper",
     "reason": "Trace how the availability of a treatment can diverge from a household’s ability to obtain it."
+  },
+  "P50": {
+    "parent": "H14",
+    "locator": "Original article, p. 9 and notes 4, 53 and 55 on pp. 15 and 18",
+    "citation": "Wood, D., & Fels, J. (1986). Designs on Signs / Myth and Meaning in Maps. Cartographica, 23(3), 54–103.",
+    "url": "https://doi.org/10.3138/R831-50R3-7247-2124",
+    "reason": "Read the photographs and messages on the reverse of North Carolina’s highway map. Which journeys do they invite a traveller to imagine?"
   },
   "D01": {
     "parent": "I01",

@@ -123,10 +123,12 @@
       "P05",
       "P16",
       "P22",
-      "D09"
+      "D09",
+      "H14"
     ],
     "context": "Kain and Baigent trace how cadastral maps linked individual parcels to state administration. Compare that task with surveying a coastline. In a village where several households share grazing rights, whose name should appear beside a parcel?",
-    "reading": "P18"
+    "reading": "P18",
+    "review": "how-does-a-map-exercise-power"
   },
   {
     "id": "inspection",
@@ -183,16 +185,20 @@
     "type": "Data year",
     "title": "Who appears in a county count?",
     "story": "Population counts for Black Georgians became the basis for a map that W. E. B. Du Bois exhibited a decade later. Counties do not all have the same population.",
-    "question": "How would changing counts to shares alter the image?",
+    "question": "McKittrick asks us to read beyond the count. Whose account of work, care or migration would you put beside this county map?",
     "refs": [
       "H06",
       "P37",
       "P11",
       "P36",
-      "D25"
+      "D25",
+      "H42",
+      "H43",
+      "H44"
     ],
     "context": "Fotheringham and Wong explore how the grouping of observations into areas can change statistical relationships. Try combining two neighbouring Georgia counties while keeping every resident in place. Which differences disappear when the map shows a single figure for both?",
-    "reading": "P37"
+    "reading": "P37",
+    "review": "what-can-a-ledger-leave-out"
   },
   {
     "id": "exhibit",
@@ -216,7 +222,8 @@
       "P37",
       "D25",
       "T01",
-      "T02"
+      "T02",
+      "P50"
     ],
     "context": "Du Bois’s title chart marks Georgia with a star on a map of slave trade routes. Seen before the county chart, it places the population of a single state within a history of forced movement across the Atlantic.",
     "reading": "P11",
@@ -380,7 +387,8 @@
       "B04",
       "B12",
       "T09",
-      "T10"
+      "T10",
+      "H46"
     ],
     "context": "Kim England asks how a researcher’s position shapes fieldwork. Imagine conducting the same interview twice, first as a donor’s evaluator and then as a neighbour. Which criticism might a household feel able to voice in each setting?",
     "reading": "P21",
@@ -397,7 +405,7 @@
     "type": "Publication",
     "title": "A service area on paper",
     "story": "Henri Lefebvre’s account of the production of space invites a comparison. Picture a planning office drawing a clinic catchment and a patient navigating roads, fares and opening hours.",
-    "question": "Which of those distances can an administrative polygon express?",
+    "question": "Harvey asks who bears the cost of distance. If the clinic moves, whose travel time and fares would rise?",
     "refs": [
       "H23",
       "P35",
@@ -405,10 +413,14 @@
       "P25",
       "P38",
       "P44",
-      "B07"
+      "B07",
+      "H37",
+      "H26",
+      "H48"
     ],
     "context": "Basta and colleagues compare neighbourhoods with the places people visit in daily life. Sketch a day’s journeys between home, work and a relative’s house. A clinic outside the official neighbourhood could be the easiest stop on that route.",
-    "reading": "P35"
+    "reading": "P35",
+    "review": "who-pays-for-distance"
   },
   {
     "id": "discipline",
@@ -522,10 +534,14 @@
       "H23",
       "P20",
       "P17",
-      "B07"
+      "B07",
+      "H37",
+      "H38",
+      "H26"
     ],
     "context": "Neil Smith links uneven development to the movement of capital. Try plotting the opening and closure of workplaces on the same map. A neighbourhood gaining investment and another losing jobs may be part of a single company’s decision.",
-    "reading": "P20"
+    "reading": "P20",
+    "review": "who-pays-for-distance"
   },
   {
     "id": "budget",
@@ -538,15 +554,18 @@
     "type": "Municipal comparison",
     "title": "A vote on the budget",
     "story": "Imagine deciding between a new road and a sewer line. In some Brazilian municipalities residents could help set priorities for public spending. Sónia Gonçalves compared budgets and infant mortality across municipalities over time.",
-    "question": "An AI model ranks projects by recorded demand. Can residents add an urgent need the model missed?",
+    "question": "Harvey asks which places cost more to serve. How could residents change a model that ranks projects by recorded demand alone?",
     "refs": [
       "A21",
       "B12",
       "B03",
-      "B11"
+      "B11",
+      "H37",
+      "H26"
     ],
     "context": "Municipalities using participatory budgeting devoted a larger share of spending to health and sanitation. Infant mortality also fell. To judge whether participation made the difference, examine earlier trends and what led each town to adopt the process.",
-    "reading": "B12"
+    "reading": "B12",
+    "review": "who-pays-for-distance"
   },
   {
     "id": "kilburn",
@@ -583,17 +602,20 @@
     "type": "Study area",
     "title": "A competing forest map",
     "story": "In Peluso’s study, communities used maps to assert claims to forest territory. The tools of official surveys can also serve people contesting state boundaries.",
-    "question": "What uses of a forest become hard to show with fixed lines?",
+    "question": "Harley asks what mapmakers leave out. How could a community show seasonal access without revealing where it gathers a scarce resource?",
     "refs": [
       "H15",
       "P19",
       "P16",
       "P20",
       "D01",
-      "D29"
+      "D29",
+      "H14",
+      "P50"
     ],
     "context": "Peluso’s earlier study of Java examines struggles over who could use forest resources. Compare Java with Kalimantan by drawing two maps of one woodland. One records ownership and the other shows who may gather particular products during each season.",
-    "reading": "P19"
+    "reading": "P19",
+    "review": "how-does-a-map-exercise-power"
   },
   {
     "id": "abuja",
@@ -775,10 +797,13 @@
       "E01",
       "P30",
       "E03",
-      "E19"
+      "E19",
+      "H39",
+      "H40"
     ],
-    "context": "Sérgio Chichava traces earlier encounters in Macomia and Ancuabe from late 2015 to mid-2017. His account includes responses by local Muslim communities. Starting the map in those districts gives residents a place in the history before the first major attack.",
-    "reading": "E01"
+    "context": "Sérgio Chichava traces earlier encounters in Macomia and Ancuabe from late 2015 to mid-2017. His account includes responses by local Muslim communities. Read with Ó Tuathail, this local chronology lets us test what a label like “power vacuum” might leave out.",
+    "reading": "E01",
+    "review": "who-names-a-crisis"
   },
   {
     "id": "audit",
@@ -791,17 +816,21 @@
     "type": "Model audit",
     "title": "Who appears in a benchmark?",
     "story": "Gender Shades evaluated three commercial gender classification systems using parliamentary portraits from six countries. Error rates were highest for darker-skinned women in the audit. Rwanda locates one source of portraits.",
-    "question": "What limits arise from using politicians and binary labels to evaluate these systems?",
+    "question": "What would a person in the audit want to question about the categories themselves, even if a classifier made fewer errors?",
     "refs": [
       "I02",
       "D27",
       "P34",
       "D02",
       "D03",
-      "D36"
+      "D36",
+      "H42",
+      "H43",
+      "H48"
     ],
     "context": "Keyes examined how researchers define gender when they ask a computer to infer it from a face. A system could match every label in a two-category benchmark and still misrepresent people whose identities those labels exclude.",
-    "reading": "D27"
+    "reading": "D27",
+    "review": "what-can-a-ledger-leave-out"
   },
   {
     "id": "care",
@@ -814,16 +843,20 @@
     "type": "Workshop",
     "title": "Authority over data",
     "story": "A workshop helped develop the CARE principles for Indigenous data governance. They ask how communities can exercise authority over data use and share in its benefits.",
-    "question": "Who should decide whether sensitive geography belongs in a training set?",
+    "question": "If a community approves a map of access to care, who may authorize a second use of the data to train an AI model?",
     "refs": [
       "H19",
       "D15",
       "P26",
       "P27",
-      "B09"
+      "B09",
+      "H45",
+      "H46",
+      "H47"
     ],
     "context": "Abebe and colleagues interviewed African data experts and turned their accounts into fictional characters. Try telling the story of a request for community data twice, once from the researcher’s perspective and once from a resident’s.",
-    "reading": "D15"
+    "reading": "D15",
+    "review": "who-can-authorize-a-second-use-of-data"
   },
   {
     "id": "cost",
@@ -843,7 +876,8 @@
       "D05",
       "D30",
       "D38",
-      "T02"
+      "T02",
+      "H43"
     ],
     "context": "In an Oakland experiment, Black men selected more preventive services after meeting a Black doctor than after meeting a doctor of another race. A spending record could reflect the circumstances of the consultation as well as the patient’s health.",
     "reading": "D04",
@@ -928,17 +962,19 @@
     "type": "Expansion",
     "title": "A phone becomes part of the test",
     "story": "For rural expansion, satellite estimates helped prioritize cantons and phone records helped rank subscribers. The model compared favorably with some geographic rules. A comprehensive registry would have done better in simulations.",
-    "question": "How would someone without phone access reach the payment system?",
+    "question": "If a map shows a canton as covered, what would show whether households without phone access received assistance?",
     "refs": [
       "I05",
       "I06",
       "D16",
       "D09",
       "D10",
-      "D13"
+      "D13",
+      "H14"
     ],
     "context": "In Afghanistan, researchers compared household surveys and phone records against the people an aid programme had selected. Combining the sources improved accuracy. For Togo, ask which households would appear in a survey yet leave no phone record.",
-    "reading": "D16"
+    "reading": "D16",
+    "review": "how-does-a-map-exercise-power"
   },
   {
     "id": "water",
@@ -956,10 +992,12 @@
       "I17",
       "D40",
       "D39",
-      "D41"
+      "D41",
+      "H38"
     ],
     "context": "A national electricity estimate can hide the burden on a particular water supply. Compare the site of the equipment, the source of power and the season of peak demand. Those boundaries change who has a stake in a computing contract.",
-    "reading": "D40"
+    "reading": "D40",
+    "review": "who-pays-for-distance"
   },
   {
     "id": "labour",
@@ -972,16 +1010,19 @@
     "type": "Fieldwork",
     "title": "The people who label data",
     "story": "Interviews in Nairobi and Gulu documented low pay and insecure work in parts of the AI supply chain. The experiences come from three offices, far from many applications of the resulting models.",
-    "question": "Would a map of corporate headquarters reveal these jobs?",
+    "question": "Rose asks whose work counts as geographical knowledge. Who should be able to challenge a label or the conditions under which it was assigned?",
     "refs": [
       "I14",
       "D35",
       "D33",
       "D36",
-      "D37"
+      "D37",
+      "H16",
+      "H48"
     ],
     "context": "Anwar and Graham traced African workers’ contributions to technologies ranging from search engines to self-driving vehicles. Pick one product and mark three places on a map where people might label its data, commission the work and use the result.",
-    "reading": "D35"
+    "reading": "D35",
+    "review": "whose-day-does-a-travel-model-assume"
   },
   {
     "id": "country-voice",
@@ -1164,10 +1205,12 @@
       "B31",
       "E11",
       "B33",
-      "B36"
+      "B36",
+      "H40"
     ],
     "context": "Pew asked people in the United States which kinds of foreign assistance they supported. The surveys in the PEPFAR study asked people in recipient countries how they viewed the US. Those two audiences can judge the same programme differently.",
-    "reading": "B31"
+    "reading": "B31",
+    "review": "who-names-a-crisis"
   },
   {
     "id": "transfer",
@@ -1253,7 +1296,7 @@
     "type": "Field reporting",
     "title": "What changed when aid stopped?",
     "story": "An aid worker told CNN that some water supplies and food distributions had stopped. Families fled renewed ISIS attacks. A former USAID official argued that the cuts gave insurgents more freedom to act.",
-    "question": "What would show that ISIS gained power over daily life? Could residents still turn to local officials for help?",
+    "question": "What evidence would distinguish a loss of services from a transfer of authority? Whose description of the district would you check first?",
     "refs": [
       "A16",
       "A17",
@@ -1262,10 +1305,13 @@
       "E07",
       "P30",
       "E02",
-      "B17"
+      "B17",
+      "H39",
+      "H41"
     ],
     "context": "In Macomia, an attack in May 2024 forced Médecins Sans Frontières to suspend work. Its teams began returning in April 2025. By July, the organization described a single functioning health centre struggling to serve displaced families.",
-    "reading": "E07"
+    "reading": "E07",
+    "review": "who-names-a-crisis"
   },
   {
     "id": "health-regionalism",
@@ -1376,7 +1422,7 @@
     "type": "Photo report published",
     "title": "What does free care cost a family?",
     "story": "Rishabh Jain photographed a garment worker outside a New Delhi hospital. India’s national TB programme offers free tests and medicines. The worker described losing work after his diagnosis and borrowing money to support his family.",
-    "question": "A register shows a clinic visit. What would you need to ask the family to understand the cost of getting there and the cost of lost work?",
+    "question": "Whose schedule does a model of travel to care assume? Which fares, hours of work and family obligations could a visit count miss?",
     "refs": [
       "A47",
       "G09",
@@ -1386,10 +1432,13 @@
       "P41",
       "P48",
       "D04",
-      "B39"
+      "B39",
+      "H16",
+      "H48"
     ],
     "context": "Mandal and colleagues model the possible worldwide effects of reductions in TB funding. The family’s account adds a cost that a projection of deaths cannot express. A wage lost this week can change which household member can afford the next trip.",
-    "reading": "B40"
+    "reading": "B40",
+    "review": "whose-day-does-a-travel-model-assume"
   },
   {
     "id": "bihar-visits",
@@ -1458,10 +1507,12 @@
       "E26",
       "E21",
       "E22",
-      "B34"
+      "B34",
+      "H41"
     ],
     "context": "Althaus and colleagues distinguish 19 ways that event data can go wrong. Consider a district where local reporting stops. A fall in recorded incidents might reflect the loss of observers, a possibility worth checking before drawing conclusions about peace.",
-    "reading": "E26"
+    "reading": "E26",
+    "review": "who-names-a-crisis"
   },
   {
     "id": "xolobeni",
@@ -1481,10 +1532,13 @@
       "P28",
       "P42",
       "D01",
-      "D31"
+      "D31",
+      "H45",
+      "H14"
     ],
     "context": "William Beinart examines land disputes in the Eastern Cape. Read a map of customary use beside a legal claim. A route to a fishing ground may show shared access even when no one holds a separate title to the path.",
-    "reading": "P28"
+    "reading": "P28",
+    "review": "who-can-authorize-a-second-use-of-data"
   },
   {
     "id": "ward-alert",
@@ -1509,7 +1563,8 @@
       "B16",
       "B19",
       "B30",
-      "T06"
+      "T06",
+      "H48"
     ],
     "context": "Smith and colleagues reviewed maternal death reporting in ten countries. They identified the importance of teams being able to discuss mistakes without fear of blame. In Cambodia, how could a midwife report an unanswered alert safely?",
     "reading": "D46",
@@ -1805,9 +1860,12 @@
       "D14",
       "D06",
       "D15",
-      "B03"
+      "B03",
+      "H47",
+      "H45"
     ],
     "context": "In a separate study of mobile phone records, four observations of place and time uniquely distinguished 95% of people in the sample. Before sharing the fictional relief register, ask which location details staff actually need to resolve a claim.",
-    "reading": "D14"
+    "reading": "D14",
+    "review": "who-can-authorize-a-second-use-of-data"
   }
 ]

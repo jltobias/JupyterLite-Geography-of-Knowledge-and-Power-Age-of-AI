@@ -108,9 +108,10 @@ def check():
     assert len({s["id"] for s in records}) == len(records)
     assert records == sorted(records, key=lambda s: s["year"])
     for stop in records:
+        if set(stop["refs"]) & primary:
+            assert "review" in stop, stop["id"]
         if "review" in stop:
             assert stop["review"] in page(SITE / "REFERENCES.html").ids, stop["id"]
-            assert set(stop["refs"]) & primary, stop["id"]
         assert stop["context"].strip() and stop["reading"] in readings, stop["id"]
         assert stop["reading"] in stop["refs"] and len(set(stop["refs"]) & readings.keys()) >= 2, stop["id"]
         assert len(set(stop["refs"])) == len(stop["refs"]), stop["id"]
