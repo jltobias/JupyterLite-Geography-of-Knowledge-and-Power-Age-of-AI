@@ -10,16 +10,16 @@
 
 ## Standing on the shoulders of giants
 
-From left to right in the [illustrated tribute](assets/portrait-provenance.md), six thinkers and advocates offer six ways to read this atlas. Each name opens a place in the StoryMap.
+From left to right in the [illustrated tribute](assets/portrait-provenance.md), six thinkers and advocates offer six ways to read this atlas. Each name opens a StoryMap stop. The [literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#six-thinkers-on-power-and-health) pairs two primary texts by each figure with a contemporary case.
 
-| Follow their work | A question for the age of AI |
-| --- | --- |
-| [W. E. B. Du Bois](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=exhibit) · [Paris exhibition](REFERENCES.md#H06) | Who gets to tell a community’s story with data? |
-| [Doreen Massey](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=kilburn) · [A global sense of place](REFERENCES.md#H36) | Which relationships extend beyond the boundary on a map? |
-| [Michel Foucault](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=clinic) · [The Birth of the Clinic](REFERENCES.md#H08) | Who decides what a medical record makes visible? |
-| [Paul Farmer](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=farmer) · [Pathologies of Power](REFERENCES.md#H33) | Who still cannot afford to reach a clinic when treatment is free? |
-| [Paulo Freire](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=dialogue) · [Pedagogy of the Oppressed](REFERENCES.md#H32) | Can people affected by a model help decide which problem it should solve? |
-| [Eleanor Roosevelt](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=rights) · [Drafting the declaration](REFERENCES.md#G10) | Who can claim the benefits of science and challenge exclusion from care? |
+| Follow their work | In the review | A question for the age of AI |
+| --- | --- | --- |
+| [W. E. B. Du Bois](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=exhibit) · [Paris exhibition](REFERENCES.md#H06) | [Who counts as evidence?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#w-e-b-du-bois-and-the-politics-of-evidence) | Who gets to tell a community’s story with data? |
+| [Doreen Massey](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=kilburn) · [A global sense of place](REFERENCES.md#H36) | [Where does responsibility travel?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#doreen-massey-and-responsibilities-across-distance) | Which relationships extend beyond the boundary on a map? |
+| [Michel Foucault](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=clinic) · [The Birth of the Clinic](REFERENCES.md#H08) | [Who can change a decision?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#michel-foucault-and-the-power-to-act) | Who decides what a medical record makes visible? |
+| [Paul Farmer](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=farmer) · [Pathologies of Power](REFERENCES.md#H33) | [Whose work sustains care?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#paul-farmer-and-the-costs-of-care) | Who still cannot afford to reach a clinic when treatment is free? |
+| [Paulo Freire](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=dialogue) · [Pedagogy of the Oppressed](REFERENCES.md#H32) | [Who names the problem?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#paulo-freire-and-who-defines-the-problem) | Can people affected by a model help decide which problem it should solve? |
+| [Eleanor Roosevelt](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=rights) · [Drafting the declaration](REFERENCES.md#G10) | [Who answers for a right?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#eleanor-roosevelt-and-the-work-of-making-rights-real) | Who can claim the benefits of science and challenge exclusion from care? |
 
 We build on their work to advance global health, human rights and equity. Start with a decision about a real place. Follow the evidence to the people who produced it, ask whose experience is missing and identify who has the power to change the decision.
 
@@ -255,6 +255,24 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**H34**](REFERENCES.md#H34) Farmer, P. (1999). [Pathologies of power: Rethinking health and human rights](https://pmc.ncbi.nlm.nih.gov/articles/PMC1508789/). *American Journal of Public Health, 89*(10), 1486–1496. [DOI](https://doi.org/10.2105/AJPH.89.10.1486).
 - [**H35**](REFERENCES.md#H35) Farmer, P. (1995, July 15). [Dr. Paul Farmer: Medicine and liberation theology](https://www.americamagazine.org/politics-society/1995/07/15/medicine-social-justice-149598/). *America*.
 - [**H36**](REFERENCES.md#H36) Massey, D. (1991, June). [A global sense of place](https://banmarchive.org.uk/marxism-today/june-1991/a-global-sense-of-place/). *Marxism Today*, 24–29. Amiel and Melburn Trust archive.
+
+</details>
+
+<details>
+<summary>Works by the six figures in the portrait (12)</summary>
+
+- [**T01**](REFERENCES.md#T01) Du Bois, W. E. B. (1898). [The study of the Negro problems](https://doi.org/10.1177/000271629801100101). *The Annals of the American Academy of Political and Social Science, 11*(1), 1–23. [Modernized selection edited by Allison Hurst](https://socialsci.libretexts.org/Bookshelves/Sociology/Introduction_to_Sociology/Classical_Sociological_Theory_and_Foundations_of_American_Sociology_%28Hurst%29/04%3A_Early_American_Sociology/4.05%3A_Du_Bois_onThe_Study_of_Social_Problems%281898%29).
+- [**T02**](REFERENCES.md#T02) Du Bois, W. E. B. (Ed.). (1906). *The health and physique of the Negro American*. Atlanta University Press. [Excerpts including the conference recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC1449799/), *American Journal of Public Health, 93*(2), 272–276 (2003). [DOI](https://doi.org/10.2105/AJPH.93.2.272).
+- [**T03**](REFERENCES.md#T03) Massey, D. (2004). [Geographies of responsibility](https://doi.org/10.1111/j.0435-3684.2004.00150.x). *Geografiska Annaler, Series B, Human Geography, 86*(1), 5–18. [Author manuscript, “Identity and responsibility,” pp. 11–12](https://oro.open.ac.uk/7224/1/Geographies_of_responsibility_Sept03.pdf#page=11).
+- [**T04**](REFERENCES.md#T04) Massey, D. (2013). [Vocabularies of the economy](https://journals.lwbooks.co.uk/soundings/vol-2013-issue-54/article-7391/#page=9). *Soundings, 54*, 9–22. See pp. 15 and 17 on the value of care and the classification of public spending.
+- [**T05**](REFERENCES.md#T05) Foucault, M. (1990). [*The history of sexuality, volume 1: An introduction*](https://www.penguinrandomhouse.com/books/55036/the-history-of-sexuality-by-michel-foucault/) (R. Hurley, Trans.). Vintage. French original published in 1976. See part five, “Right of Death and Power over Life,” pp. 139–140.
+- [**T06**](REFERENCES.md#T06) Foucault, M. (1982). [The subject and power](https://doi.org/10.1086/448181). *Critical Inquiry, 8*(4), 777–795. See pp. 789–790 on the actions available to others.
+- [**T07**](REFERENCES.md#T07) Farmer, P. (2004). [An anthropology of structural violence](https://doi.org/10.1086/382250). *Current Anthropology, 45*(3), 305–325. See pp. 307–308 on historical evidence and the limits of survivors’ accounts.
+- [**T08**](REFERENCES.md#T08) Farmer, P. (2008). [Challenging orthodoxies: The road ahead for health and human rights](https://www.hhrjournal.org/2013/09/11/challenging-orthodoxies-the-road-ahead-for-health-and-human-rights/). *Health and Human Rights, 10*(1), 5–19. See p. 12 on unpaid work. [Publication record](https://pubmed.ncbi.nlm.nih.gov/20845827/).
+- [**T09**](REFERENCES.md#T09) Freire, P. (1985). [*Extensão ou comunicação?*](https://www.dhnet.org.br/direitos/militantes/paulofreire/paulo_freire_extensao_ou_comunicacao.pdf#page=44) (R. D. de Oliveira, Trans., 8th ed.). Paz e Terra. Portuguese edition, chapter III(a), pp. 44–47.
+- [**T10**](REFERENCES.md#T10) Freire, P. (1989). [*A importância do ato de ler: Em três artigos que se completam*](https://www.gepec.ufscar.br/publicacoes/livros-e-colecoes/paulo-freire/a-importancia-do-ato-de-ler.pdf#page=13) (23rd ed.). Autores Associados and Cortez. Portuguese edition, first essay, PDF pp. 13–14.
+- [**T11**](REFERENCES.md#T11) Roosevelt, E. (1948, September 28). [The struggle for human rights](https://erpapers.columbian.gwu.edu/struggle-human-rights-1948). Address at the Sorbonne, Paris. Eleanor Roosevelt Papers Project, George Washington University. See the two proposed instruments and the discussion of public debate.
+- [**T12**](REFERENCES.md#T12) Roosevelt, E. (1948, December 9). [Remarks on the draft Universal Declaration of Human Rights](https://www.americanrhetoric.com/speeches/PDFFiles/Eleanor%20Roosvelt%20-%20Human%20Rights%20Declaration%20Adoption.pdf). UN General Assembly, third session, 180th plenary meeting, Paris, [official summary record A/PV.180, pp. 860–863](https://digitallibrary.un.org/nanna/record/617875/files/A_PV.180-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=9).
 
 </details>
 

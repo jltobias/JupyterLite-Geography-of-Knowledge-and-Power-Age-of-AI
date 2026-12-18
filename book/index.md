@@ -17,6 +17,8 @@ Read these six short chapters as worked examples. Each is also a Python notebook
 
 ## A question for the class
 
+Read [Six thinkers on power and health](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html#six-thinkers-on-power-and-health) alongside chapter 5. Du Bois asks who enters a comparison. Farmer draws attention to the people whose experiences never reach a register. If a clinic stops reporting, what would each approach lead you to check before allocating staff?
+
 Drawing on Paulo Freire’s *Pedagogy of the Oppressed* [H32], begin by asking each other which problem a map should help solve. One group might want a shorter journey to care. Another might want a way to contest a denied appointment. Compare how your choices change the evidence you would collect. Return to that question after running the notebook.
 
 Use the **Storymap** to locate the cases. The **References** page explains source keys and the limits of each claim. The cover is a conceptual illustration created with OpenAI image generation for this project.

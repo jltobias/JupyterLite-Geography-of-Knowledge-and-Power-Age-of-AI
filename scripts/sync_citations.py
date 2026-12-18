@@ -9,6 +9,7 @@ START = "<!-- BEGIN CITATIONS -->"
 END = "<!-- END CITATIONS -->"
 GROUPS = {
     "H": "History, geography and power",
+    "T": "Works by the six figures in the portrait",
     "I": "AI, information and inequality",
     "A": "Aid, health and public authority",
     "G": "Data, maps and human rights",

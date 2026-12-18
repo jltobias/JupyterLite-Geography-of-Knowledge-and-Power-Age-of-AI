@@ -1,7 +1,7 @@
 # Geography of knowledge and power in the age of AI
 
 **An annotated narrative review · 18 December 2026**<br>
-[Project and data credits](README.md) · [Timeline records](content/stops.json) · [Space and power](#who-gets-to-describe-a-place) · [AI and inequality](#who-gets-to-classify-compute-and-benefit) · [Foreign aid](#foreign-aid-public-authority-and-rights-in-mozambique) · [Data and rights](#health-inequality-connectivity-and-rights) · [Software, artwork and design](#software-artwork-and-design) · [CC0 images and videos](#cc0-images-and-videos)
+[Six thinkers](#six-thinkers-on-power-and-health) · [Project and data credits](README.md) · [Timeline records](content/stops.json) · [Space and power](#who-gets-to-describe-a-place) · [AI and inequality](#who-gets-to-classify-compute-and-benefit) · [Foreign aid](#foreign-aid-public-authority-and-rights-in-mozambique) · [Data and rights](#health-inequality-connectivity-and-rights) · [Software, artwork and design](#software-artwork-and-design) · [CC0 images and videos](#cc0-images-and-videos)
 
 ## An argument for the atlas
 
@@ -27,7 +27,7 @@ This is a purposive, multilingual starting bibliography. Searches on 18 December
 
 Publisher pages, DOI metadata, archives, libraries, national research institutes, inspectors’ reports and humanitarian agencies supplement discovery. The supplied [Goodreads collection entry](https://www.goodreads.com/en/book/show/289595.Space_Knowledge_and_Power) points to H13. Library and publisher records support the book citations. Links identify sources for reading. Individual articles, translated texts, maps and figures retain their own terms. This review makes no claim of comprehensive retrieval, systematic screening or pooled effects.
 
-**Reading the keys.** H identifies historical and theoretical sources, I identifies digital and AI studies, A identifies aid evidence, G identifies supporting data and rights documents, R credits software, artwork and design, and M identifies collection images and clips. The [storymap](storymap/index.html) uses the same keys. Its two future exercises are original hypotheticals informed by the cited material.
+**Reading the keys.** H identifies historical and theoretical sources, T identifies primary works by the six figures in the portrait, I identifies digital and AI studies, A identifies aid evidence, G identifies supporting data and rights documents, R credits software, artwork and design, and M identifies collection images and clips. The [storymap](storymap/index.html) uses the same keys. Its two future exercises are original hypotheticals informed by the cited material.
 
 ### Following citations from the original collection
 
@@ -35,7 +35,7 @@ The [review log](content/source-review.csv) accounts for all 184 entries in the 
 
 We selected [184 second-generation readings](#second-generation-readings) from the bibliographies, cited documents, archive records and links in the original collection. Each entry gives a route back to one source. A Crossref key identifies a reference deposited by a publisher. It can differ from the printed number. Selection favoured evidence from affected communities, comparisons across settings and work that tests the limits of a claim. An entry may be useful at more than one stop. Its presence indicates a connection for further reading, without implying agreement between the authors.
 
-Separate additions for the portrait, Kilburn essay, UN drafting history and collection images are outside this count.
+The [twelve primary works in the portrait review](#six-thinkers-on-power-and-health) were selected separately to examine each figure’s own arguments. The portrait, Kilburn essay, UN drafting history and collection images are outside this count.
 
 ## Who gets to describe a place?
 
@@ -145,6 +145,78 @@ In Goa, the convent’s design expressed a plan for religious life. Daily ritual
 
 - <a id="H36"></a>**[H36]** Massey, D. (1991, June). [A global sense of place](https://banmarchive.org.uk/marxism-today/june-1991/a-global-sense-of-place/). *Marxism Today*, 24–29. Amiel and Melburn Trust archive.<br>
   Massey’s walk through Kilburn connects everyday life to relationships across borders. The clinic exercise adapts that idea to a question about service areas.
+
+## Six thinkers on power and health
+
+Suppose a district loses its outreach grant. Its register shows fewer visits. An AI system trained on that register recommends sending fewer staff next year. Who could show why the visits fell, and who could change the decision?
+
+The [six figures in the portrait](README.md#standing-on-the-shoulders-of-giants) approach different parts of this problem. Each section pairs two primary texts with a case in the atlas. We use these arguments to interpret contemporary AI and aid decisions. The original titles retain the language of their time.
+
+[Du Bois](#w-e-b-du-bois-and-the-politics-of-evidence) · [Massey](#doreen-massey-and-responsibilities-across-distance) · [Foucault](#michel-foucault-and-the-power-to-act) · [Farmer](#paul-farmer-and-the-costs-of-care) · [Freire](#paulo-freire-and-who-defines-the-problem) · [Roosevelt](#eleanor-roosevelt-and-the-work-of-making-rights-real) · [Compare their approaches](#when-a-register-falls-silent)
+
+### W. E. B. Du Bois and the politics of evidence
+
+In 1898, Du Bois described two visitors to the American South. One admired a school. Another saw poverty. Each took a brief encounter as a reliable picture of millions of people [T01](#T01). His alternative required sustained inquiry into Black communities, their histories and the institutions shaping their lives. Read his [Georgia charts](#P11) in that light. What could a county map show the [audience in Paris](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=exhibit), and what would require a visit to the households it represented?
+
+The 1906 Atlanta University study he edited went further. Comparing death rates required asking how many young children lived in each population. The conference also proposed local health leagues so that Black communities could act on the findings [T02](#T02). A century later, a [US health algorithm](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=cost) used spending to estimate need. Black patients at a given score were sicker than White patients [I03](#I03). The common methodological question is who gets to test a convenient measure against the lives it claims to describe.
+
+- <a id="T01"></a>**[T01]** Du Bois, W. E. B. (1898). [The study of the Negro problems](https://doi.org/10.1177/000271629801100101). *The Annals of the American Academy of Political and Social Science, 11*(1), 1–23. [Modernized selection edited by Allison Hurst](https://socialsci.libretexts.org/Bookshelves/Sociology/Introduction_to_Sociology/Classical_Sociological_Theory_and_Foundations_of_American_Sociology_%28Hurst%29/04%3A_Early_American_Sociology/4.05%3A_Du_Bois_onThe_Study_of_Social_Problems%281898%29).
+- <a id="T02"></a>**[T02]** Du Bois, W. E. B. (Ed.). (1906). *The health and physique of the Negro American*. Atlanta University Press. [Excerpts including the conference recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC1449799/), *American Journal of Public Health, 93*(2), 272–276 (2003). [DOI](https://doi.org/10.2105/AJPH.93.2.272).
+
+### Doreen Massey and responsibilities across distance
+
+A walk through [Kilburn](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=kilburn) takes Massey from a London street into histories of migration and trade [H36](#H36). In *Geographies of Responsibility* she asks what follows politically when relationships with distant people help make a place what it is [T03](#T03). Her account of space as overlapping histories [H25](#H25) changes where we look for the cause of a local service gap. A map of the clinic’s catchment can leave out the office that sets its reporting rules.
+
+Massey also asks why building a school counts as investment while paying its teachers counts as current expenditure [T04](#T04). Apply that distinction to [reports of interrupted monitoring](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=monitoring) [A15](#A15). For a clinic in Mozambique, trace the budget for a digital register beside the fares, salaries and phone bills of those who keep it current. If a donor leaves and the equipment stays, which institution can still authorize those payments?
+
+- <a id="T03"></a>**[T03]** Massey, D. (2004). [Geographies of responsibility](https://doi.org/10.1111/j.0435-3684.2004.00150.x). *Geografiska Annaler, Series B, Human Geography, 86*(1), 5–18. [Author manuscript, “Identity and responsibility,” pp. 11–12](https://oro.open.ac.uk/7224/1/Geographies_of_responsibility_Sept03.pdf#page=11).
+- <a id="T04"></a>**[T04]** Massey, D. (2013). [Vocabularies of the economy](https://journals.lwbooks.co.uk/soundings/vol-2013-issue-54/article-7391/#page=9). *Soundings, 54*, 9–22. See pp. 15 and 17 on the value of care and the classification of public spending.
+
+### Michel Foucault and the power to act
+
+In [*The Birth of the Clinic*](#H08), Foucault asks how medical training and institutions shape what clinicians can recognize and describe. In the first volume of *The History of Sexuality* he calls the exercise of power over life *biopower* and brings two scales together. Institutions train individual bodies, while public authorities track such patterns as birth rates, mortality and longevity across populations [T05](#T05). A [clinic register](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=clinic) connects the two. One worker’s choice of a code can travel into a district target that later organizes the worker’s day.
+
+In *The Subject and Power*, Foucault asks how one person’s actions alter the choices open to someone else [T06](#T06). Consider the [maternity ward in Cambodia](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=ward-alert) [I21](#I21). Follow an alert across a shift change. Who can summon a clinician, override the software or arrange transport? Who must explain a delay? An audit of predictions alone cannot show how a hospital distributes those powers.
+
+- <a id="T05"></a>**[T05]** Foucault, M. (1990). [*The history of sexuality, volume 1: An introduction*](https://www.penguinrandomhouse.com/books/55036/the-history-of-sexuality-by-michel-foucault/) (R. Hurley, Trans.). Vintage. French original published in 1976. See part five, “Right of Death and Power over Life,” pp. 139–140.
+- <a id="T06"></a>**[T06]** Foucault, M. (1982). [The subject and power](https://doi.org/10.1086/448181). *Critical Inquiry, 8*(4), 777–795. See pp. 789–790 on the actions available to others.
+
+### Paul Farmer and the costs of care
+
+In [*Pathologies of Power*](#H33), Farmer traces the path from political and economic decisions to a person’s chances of getting treatment. His account of [rural Haiti](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=farmer) makes a clinical puzzle concrete. A patient can receive medicine free and still lose the wages needed to make the journey [H35](#H35). In *An Anthropology of Structural Violence*, Farmer asks whose experiences survive in interviews and archives. People who died before the researcher arrived cannot tell their stories [T07](#T07).
+
+Farmer also challenges aid programmes that count on neighbours to provide unpaid labour when they have families to support [T08](#T08). In [Bihar](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=bihar-visits), TB counsellors described paying their own fares and phone bills after funding fell [A47](#A47). Put two measures beside a programme’s visit count. How much did each visit cost the worker, and which households could the worker still reach? Farmer’s idea of pragmatic solidarity makes reimbursement a practical question for a funder deciding how to restore access.
+
+- <a id="T07"></a>**[T07]** Farmer, P. (2004). [An anthropology of structural violence](https://doi.org/10.1086/382250). *Current Anthropology, 45*(3), 305–325. See pp. 307–308 on historical evidence and the limits of survivors’ accounts.
+- <a id="T08"></a>**[T08]** Farmer, P. (2008). [Challenging orthodoxies: The road ahead for health and human rights](https://www.hhrjournal.org/2013/09/11/challenging-orthodoxies-the-road-ahead-for-health-and-human-rights/). *Health and Human Rights, 10*(1), 5–19. See p. 12 on unpaid work. [Publication record](https://pubmed.ncbi.nlm.nih.gov/20845827/).
+
+### Paulo Freire and who defines the problem
+
+Freire’s [*Pedagogy of the Oppressed*](#H32) uses *problem-posing education* to give [learners](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=dialogue) a role in choosing what to investigate. In *Extensão ou comunicação?* he considers an agronomist and a farmer. A specialist can transmit a technical term while the two still understand the problem differently [T09](#T09). In an essay on reading, Freire connects the word *tijolo* (brick) with an image of people building a house. Their work gives the word a history learners can interpret [T10](#T10).
+
+In [Ogun State, Nigeria](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=ogun-view), fishers and other residents helped researchers interpret the landscape around a drone mapping project [I20](#I20). Freire gives us a way to test how far participation extends. Imagine that residents say a mapped crossing is impassable in the rainy season. Who can change its label, revise the survey and decide where the next team goes? Those are three distinct decisions. Asking for local knowledge can leave all three in outside hands.
+
+- <a id="T09"></a>**[T09]** Freire, P. (1985). [*Extensão ou comunicação?*](https://www.dhnet.org.br/direitos/militantes/paulofreire/paulo_freire_extensao_ou_comunicacao.pdf#page=44) (R. D. de Oliveira, Trans., 8th ed.). Paz e Terra. Portuguese edition, chapter III(a), pp. 44–47.
+- <a id="T10"></a>**[T10]** Freire, P. (1989). [*A importância do ato de ler: Em três artigos que se completam*](https://www.gepec.ufscar.br/publicacoes/livros-e-colecoes/paulo-freire/a-importancia-do-ato-de-ler.pdf#page=13) (23rd ed.). Autores Associados and Cortez. Portuguese edition, first essay, PDF pp. 13–14.
+
+### Eleanor Roosevelt and the work of making rights real
+
+At the Sorbonne in September 1948, Roosevelt distinguished the moral authority of a declaration from the obligations governments would assume by ratifying a covenant [T11](#T11). On 9 December, speaking for the United States, she described a compromise among delegations and urged further work on implementation [T12](#T12). The [UN drafting history](#G10) identifies several people who shaped the document. The General Assembly adopted it on [10 December 1948](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=rights).
+
+Read articles 25 and 27 together [G04](#G04). One addresses living conditions and medical care. The other includes sharing in scientific advances. In the atlas’s [fictional appeals desk](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=appeal), an applicant without a personal phone challenges an automated exclusion. How would that person learn the reason, reach someone with authority to reverse it and obtain care in time? An office budget, an accessible procedure and a record of outcomes provide different evidence about whether a community enjoys the promised benefit.
+
+- <a id="T11"></a>**[T11]** Roosevelt, E. (1948, September 28). [The struggle for human rights](https://erpapers.columbian.gwu.edu/struggle-human-rights-1948). Address at the Sorbonne, Paris. Eleanor Roosevelt Papers Project, George Washington University. See the two proposed instruments and the discussion of public debate.
+- <a id="T12"></a>**[T12]** Roosevelt, E. (1948, December 9). [Remarks on the draft Universal Declaration of Human Rights](https://www.americanrhetoric.com/speeches/PDFFiles/Eleanor%20Roosvelt%20-%20Human%20Rights%20Declaration%20Adoption.pdf). UN General Assembly, third session, 180th plenary meeting, Paris, [official summary record A/PV.180, pp. 860–863](https://digitallibrary.un.org/nanna/record/617875/files/A_PV.180-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=9).
+
+### When a register falls silent
+
+In [Cabo Delgado](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=moz-treatment), reported enrolment in HIV treatment rose while five sites stopped reporting. The earlier returns from those sites counted 930 people receiving treatment [A32](#A32). What happened to their care remains unknown. The district in this section’s opening example is hypothetical. These figures give us a real test of the reasoning behind it.
+
+Begin with Du Bois’s question about who enters the comparison. Compare sites reporting in both periods with the full provincial totals. Then use Farmer’s account of missing testimony to ask what even a perfectly matched set of sites leaves out. A cleaner comparison could still exclude everyone served by a closed clinic.
+
+Massey and Foucault direct attention to different decisions. Trace the contracts that kept the reporting system running across borders, then identify who can change the allocation when a flag appears on a local screen. Freire and Roosevelt bring a further tension into view. People should be able to contest the definition of a successful visit. A person who needs treatment today also needs someone empowered to resolve a denial before the next round of consultations.
+
+**Try it in [chapter 5](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/book/05-aid.html).** Compare Cabo Delgado with Manica. Calculate how much of each province’s change came from sites that reported in both years and how much came from changes in which sites reported. Propose one way to check continuity of care with patients’ consent and one reason to pause a model’s recommendation. A case for a power vacuum would also need evidence of who stopped making decisions and who, if anyone, assumed that authority.
 
 ## Who gets to classify, compute and benefit?
 

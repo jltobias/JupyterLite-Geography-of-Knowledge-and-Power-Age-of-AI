@@ -214,10 +214,13 @@
       "P16",
       "P24",
       "P37",
-      "D25"
+      "D25",
+      "T01",
+      "T02"
     ],
     "context": "Du Bois’s title chart marks Georgia with a star on a map of slave trade routes. Seen before the county chart, it places the population of a single state within a history of forced movement across the Atlantic.",
-    "reading": "P11"
+    "reading": "P11",
+    "review": "w-e-b-du-bois-and-the-politics-of-evidence"
   },
   {
     "id": "poitiers",
@@ -258,10 +261,13 @@
       "P46",
       "D23",
       "B02",
-      "B13"
+      "B13",
+      "T11",
+      "T12"
     ],
     "context": "Philip Alston asks how institutions should evaluate proposals for new human rights. Try distinguishing two demands a community might make after a clinic closes. One calls for recognition of a new entitlement. The other demands enforcement of an existing one.",
-    "reading": "P46"
+    "reading": "P46",
+    "review": "eleanor-roosevelt-and-the-work-of-making-rights-real"
   },
   {
     "id": "lesotho",
@@ -303,10 +309,13 @@
       "P08",
       "P12",
       "D38",
-      "B24"
+      "B24",
+      "T05",
+      "T06"
     ],
     "context": "Dorn and Laws bring the politics of the body into medical geography. Imagine comparing a patient’s description of pain with the categories available to a receptionist. Which details would a researcher lose by relying on the coded record alone?",
-    "reading": "P08"
+    "reading": "P08",
+    "review": "michel-foucault-and-the-power-to-act"
   },
   {
     "id": "tunis",
@@ -369,10 +378,13 @@
       "D05",
       "D21",
       "B04",
-      "B12"
+      "B12",
+      "T09",
+      "T10"
     ],
     "context": "Kim England asks how a researcher’s position shapes fieldwork. Imagine conducting the same interview twice, first as a donor’s evaluator and then as a neighbour. Which criticism might a household feel able to voice in each setting?",
-    "reading": "P21"
+    "reading": "P21",
+    "review": "paulo-freire-and-who-defines-the-problem"
   },
   {
     "id": "produced",
@@ -552,10 +564,13 @@
       "H25",
       "H36",
       "P38",
-      "P23"
+      "P23",
+      "T03",
+      "T04"
     ],
     "context": "Try a map that follows people through a day. A patient might sleep in one borough, work in another and collect medicine on the way home. A map based only on residence assigns that entire journey to the first borough.",
-    "reading": "P38"
+    "reading": "P38",
+    "review": "doreen-massey-and-responsibilities-across-distance"
   },
   {
     "id": "forests",
@@ -621,10 +636,13 @@
       "P48",
       "P41",
       "P49",
-      "B02"
+      "B02",
+      "T07",
+      "T08"
     ],
     "context": "In AIDS and Accusation, Farmer traces how Haitians came to be blamed for the spread of HIV. Consider what happens when a place of origin becomes a label for risk. Who gets to contest that label once it enters official records?",
-    "reading": "P48"
+    "reading": "P48",
+    "review": "paul-farmer-and-the-costs-of-care"
   },
   {
     "id": "rosling",
@@ -824,10 +842,12 @@
       "D04",
       "D05",
       "D30",
-      "D38"
+      "D38",
+      "T02"
     ],
     "context": "In an Oakland experiment, Black men selected more preventive services after meeting a Black doctor than after meeting a doctor of another race. A spending record could reflect the circumstances of the consultation as well as the patient’s health.",
-    "reading": "D04"
+    "reading": "D04",
+    "review": "w-e-b-du-bois-and-the-politics-of-evidence"
   },
   {
     "id": "food",
@@ -1214,10 +1234,13 @@
       "E05",
       "E04",
       "E23",
-      "B33"
+      "B33",
+      "T02",
+      "T07"
     ],
     "context": "In South Africa, Phillips and colleagues linked clinic, pharmacy and laboratory records for 617 women. Depending on how researchers defined continuous care, estimates ranged from 41% to 72%. The same people can appear to have very different histories across registers.",
-    "reading": "E05"
+    "reading": "E05",
+    "review": "when-a-register-falls-silent"
   },
   {
     "id": "cabo",
@@ -1388,10 +1411,12 @@
       "B39",
       "P49",
       "B14",
-      "B19"
+      "B19",
+      "T08"
     ],
     "context": "A separate Bihar study followed people enrolled in a private-sector support programme during the first year of COVID-19. The enrolment list gives that study a denominator. Families who never reached the programme remain outside it.",
-    "reading": "B39"
+    "reading": "B39",
+    "review": "paul-farmer-and-the-costs-of-care"
   },
   {
     "id": "deliveries",
@@ -1483,10 +1508,12 @@
       "B04",
       "B16",
       "B19",
-      "B30"
+      "B30",
+      "T06"
     ],
     "context": "Smith and colleagues reviewed maternal death reporting in ten countries. They identified the importance of teams being able to discuss mistakes without fear of blame. In Cambodia, how could a midwife report an unanswered alert safely?",
-    "reading": "D46"
+    "reading": "D46",
+    "review": "michel-foucault-and-the-power-to-act"
   },
   {
     "id": "ogun-view",
@@ -1508,10 +1535,12 @@
       "P23",
       "P42",
       "B04",
-      "B22"
+      "B22",
+      "T09"
     ],
     "context": "A separate study at Oyan Dam examined how people use water for farming and domestic needs. Akinyemi and colleagues collected water quality data in December 2020. Which everyday uses might a single photograph taken in July miss?",
-    "reading": "D44"
+    "reading": "D44",
+    "review": "paulo-freire-and-who-defines-the-problem"
   },
   {
     "id": "pulse",
@@ -1701,10 +1730,12 @@
       "P26",
       "D46",
       "B11",
-      "B23"
+      "B23",
+      "T03"
     ],
     "context": "The World Health Organization offers a way to check reported treatment counts against a sample of records. A programme could pass that check and still miss people who never reached a facility. Community interviews could help identify the gap.",
-    "reading": "E39"
+    "reading": "E39",
+    "review": "doreen-massey-and-responsibilities-across-distance"
   },
   {
     "id": "survey-ai",
@@ -1747,10 +1778,12 @@
       "D12",
       "D13",
       "D23",
-      "D30"
+      "D30",
+      "T11"
     ],
     "context": "In Togo, Aiken and colleagues found evidence of sharing for 22% of SIM cards in their study. In this imagined appeals process, a confirmation message could reach someone else first. How could an applicant choose a private reply?",
-    "reading": "D08"
+    "reading": "D08",
+    "review": "eleanor-roosevelt-and-the-work-of-making-rights-real"
   },
   {
     "id": "commons",

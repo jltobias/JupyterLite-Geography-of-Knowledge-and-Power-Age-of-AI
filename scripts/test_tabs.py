@@ -83,6 +83,9 @@ def run(page, root):
         page.locator("#tab-references").click()
         page.locator("#references .citation div a").first.wait_for()
         assert page.locator(".citation > a").all_text_contents() == stop["refs"]
+        if "review" in stop:
+            essay = page.locator(f'#references a[href="../REFERENCES.html#{stop["review"]}"]')
+            assert essay.is_visible() and "Read the review" in essay.inner_text(), key
         assert page.locator(".citation div").evaluate_all("els => els.every(x=>x.querySelector('a'))"), key
         assert page.locator(".citation .reading-note").count() == sum(r in readings for r in stop["refs"]), key
         parent = page.locator(".selected-reading .reading-note a")

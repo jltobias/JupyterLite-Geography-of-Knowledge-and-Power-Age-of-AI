@@ -83,8 +83,11 @@ def check():
     keys = re.findall(r'<a id="([A-Z]\d\d)">', refs)
     assert len(keys) == len(set(keys)) and keys
     assert set(keys) <= page(SITE / "REFERENCES.html").ids
+    assert "six-thinkers-on-power-and-health" in page(SITE / "REFERENCES.html").ids
     assert {f"REFERENCES.html#{key}" for key in keys} <= set(page(SITE / "README.html").links)
     records = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
+    primary = {k for k in keys if k.startswith("T")}
+    assert len(primary) >= 12 and primary == {k for s in records for k in s["refs"] if k.startswith("T")}
     readings = reading_paths()
     with (ROOT / "content/source-review.csv").open(encoding="utf-8", newline="") as stream:
         audit = list(csv.DictReader(stream))
@@ -105,6 +108,9 @@ def check():
     assert len({s["id"] for s in records}) == len(records)
     assert records == sorted(records, key=lambda s: s["year"])
     for stop in records:
+        if "review" in stop:
+            assert stop["review"] in page(SITE / "REFERENCES.html").ids, stop["id"]
+            assert set(stop["refs"]) & primary, stop["id"]
         assert stop["context"].strip() and stop["reading"] in readings, stop["id"]
         assert stop["reading"] in stop["refs"] and len(set(stop["refs"]) & readings.keys()) >= 2, stop["id"]
         assert len(set(stop["refs"])) == len(stop["refs"]), stop["id"]
@@ -117,7 +123,7 @@ def check():
         if path.suffix == ".ipynb":
             chapter = SITE / "book" / path.with_suffix(".html").name
             assert f"../lite/lab/index.html?path={path.name}" in page(chapter).links
-            sources = re.findall(r"\b[HAIGRMPDEB]\d\d\b", path.read_text(encoding="utf-8"))
+            sources = re.findall(r"\b[HTAIGRMPDEB]\d\d\b", path.read_text(encoding="utf-8"))
             assert set(sources) <= set(keys), path
     assert (SITE / "lite/files/REFERENCES.md").read_text(encoding="utf-8") == refs
 

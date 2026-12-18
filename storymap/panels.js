@@ -209,6 +209,8 @@ async function references(panel,s,related) {
     new DOMParser().parseFromString(html,"text/html"));
   try {
     const doc = await bibliography;
+    const essay = s.review && doc.getElementById(s.review);
+    if (essay) entries.before(links(source(s.review, "Read the review · " + essay.textContent)));
     s.refs.forEach((key,i) => {
       const anchor = doc.getElementById(key);
       if (!anchor) return;
