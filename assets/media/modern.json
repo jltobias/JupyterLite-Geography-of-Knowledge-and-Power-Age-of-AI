@@ -352,5 +352,70 @@
     ],
     "alt": "Abu Dhabi’s skyline rises behind a row of palms and fountains in a blue pool.",
     "caption": "EditQ photographed Abu Dhabi, capital of the United Arab Emirates, from Qasr Al Watan on 2 November 2023. Whose experiences might a national measure of AI use overlook?"
+  },
+  {
+    "key": "M51",
+    "file": "modern/delhi-nehru-place.jpg",
+    "title": "Delhi-Nehru-Place-Skyline",
+    "creator": "Deepanshu Madaan",
+    "source": "https://commons.wikimedia.org/wiki/File:Delhi-Nehru-Place-Skyline.jpeg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Delhi-Nehru-Place-Skyline.jpeg#Licensing",
+    "stops": [
+      "delhi-tb"
+    ],
+    "alt": "The metro station and office towers of Nehru Place rise above trees under dark clouds in Delhi.",
+    "caption": "Deepanshu Madaan photographed Nehru Place from Astha Kunj park on 27 July 2019. This view of Delhi’s transit network provides geographic context for the report."
+  },
+  {
+    "key": "M52",
+    "file": "modern/lagos-lagoon.jpg",
+    "title": "University of Lagos lagoon front",
+    "creator": "JamesNotin",
+    "source": "https://commons.wikimedia.org/wiki/File:University_of_Lagos_lagoon_front.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:University_of_Lagos_lagoon_front.jpg#Licensing",
+    "stops": [
+      "ogun-view"
+    ],
+    "alt": "A low bridge spans part of a lagoon beside the tree-lined shore of the University of Lagos.",
+    "caption": "JamesNotin photographed the University of Lagos waterfront from Bariga on 19 August 2020. This lagoon in Lagos State provides regional context for southwest Nigeria. The research boat in the report was in neighboring Ogun State."
+  },
+  {
+    "key": "M53",
+    "file": "modern/jharbaria-road.jpg",
+    "title": "View of Village Road (Jharbaria)",
+    "creator": "VKUMA4",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Village_Road_%28Jharbaria%29.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:View_of_Village_Road_%28Jharbaria%29.jpg#Licensing",
+    "stops": [
+      "bihar-visits"
+    ],
+    "alt": "A narrow road passes a blue and white wall and bends between houses and trees in Jharbaria, Bihar.",
+    "caption": "VKUMA4 photographed this village road in Jharbaria, Bihar, on 26 December 2016. This view provides regional context for the discussion of travel between homes."
+  },
+  {
+    "key": "M54",
+    "file": "modern/dhaka-motijheel.jpg",
+    "title": "Janata Bank Tower and City Centre in Motijheel",
+    "creator": "Bikrampur",
+    "source": "https://commons.wikimedia.org/wiki/File:Janata_Bank_Tower_and_City_Centre_in_Motijheel.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Janata_Bank_Tower_and_City_Centre_in_Motijheel.jpg#Licensing",
+    "stops": [
+      "dhaka-measles"
+    ],
+    "alt": "Birds fly between a brown high-rise and a glass tower in the Motijheel district of Dhaka.",
+    "caption": "Bikrampur photographed Janata Bank Tower and City Centre in Motijheel on 24 December 2023. This view of downtown Dhaka provides geographic context for the report from Bangladesh."
+  },
+  {
+    "key": "M55",
+    "file": "modern/cambodia-rice-fields.jpg",
+    "title": "Cambodia Rice Fields (9731277314)",
+    "creator": "Gary Todd",
+    "source": "https://commons.wikimedia.org/wiki/File:Cambodia_Rice_Fields_%289731277314%29.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Cambodia_Rice_Fields_%289731277314%29.jpg#Licensing",
+    "stops": [
+      "ward-alert"
+    ],
+    "alt": "Palm trees stand among green rice fields across a narrow water channel near Siem Reap.",
+    "caption": "Gary Todd photographed these rice fields near Siem Reap on 2 October 2012. This landscape provides geographic context for the discussion of maternity care in rural Cambodia."
   }
 ]

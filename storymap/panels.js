@@ -58,10 +58,38 @@ function csv(s, evidence) {
   csvURL = URL.createObjectURL(new Blob(["\uFEFF",body], {type:"text/csv;charset=utf-8"}));
   return link("Download stop CSV",csvURL,s.id+".csv");
 }
+function targetComparison() {
+  const box = node("div",null,"target-comparison");
+  const label = node("label","Campaign target in millions of children");
+  const input = node("input");
+  input.type = "range";
+  input.min = "16";
+  input.max = "24";
+  input.step = "0.5";
+  input.value = "18";
+  input.id = "campaign-target";
+  label.htmlFor = input.id;
+  const result = node("output");
+  result.setAttribute("for",input.id);
+  const reset = node("button","Restore UN target");
+  reset.type = "button";
+  function updateTarget() {
+    const goal = input.valueAsNumber;
+    const share = Math.round(100 * 18.4 / goal);
+    input.setAttribute("aria-valuetext",goal+" million children");
+    result.textContent = goal+" million · "+share+"% of "+(goal===18?"the original target":"a hypothetical target");
+  }
+  input.oninput = updateTarget;
+  reset.onclick = () => {input.value = "18"; updateTarget();};
+  updateTarget();
+  box.append(label,input,result,reset,node("p","Hold the rounded count of 18.4 million children fixed. Why does the percentage change?","fine"),source("A49","UN report · 25 June 2026"));
+  return box;
+}
 function describe(panel,s,guide) {
   panel.append(node("div",s.date+"  ·  "+s.type,"eyebrow"),node("h2",s.place));
   const dl = node("dl");
   for (const item of guide.rows) dl.append(node("dt",item.label),node("dd",item.value));
+  if (s.id==="dhaka-measles") panel.append(targetComparison());
   panel.append(dl,node("p",guide.limit,"limit"));
   panel.append(node("p","Approximate map center · "+s.lat+"° latitude, "+s.lon+"° longitude","fine"));
   const files=links(csv(s,guide),link("All stops · JSON","../content/stops.json"),
@@ -106,6 +134,15 @@ function itemCard(item, video) {
     node("p",item.caption),node("p",item.creator,"fine"),credit(item));
   if (video) card.append(node("p",item.alt+(item.file.includes("zahna")?" The approaching train grows louder, rushes past and recedes.":" Silent video."),"fine"));
   return card;
+}
+function photoEssay(photo) {
+  const aside = node("aside",null,"photo-essay");
+  aside.append(node("div","Think Global Health · external photograph","eyebrow"),
+    node("div",photo.credit),
+    links(link("View the original report",photo.url),
+      link("2026 photo essay","https://www.thinkglobalhealth.org/article/best-of-2026-a-year-of-global-health-in-photo"),
+      source(photo.key,"Credit "+photo.key)));
+  return aside;
 }
 function original(panel,s,guide,video) {
   const file="atlas/"+s.id+(video?".webm":".png");
@@ -234,6 +271,7 @@ export async function showPanel(name,s) {
       for (const item of related.filter(x=>!x.file.endsWith(".webm"))) panel.append(itemCard(item,false));
       original(panel,s,guide,false);
       itemNavigation(panel);
+      if (guide.photo) panel.prepend(photoEssay(guide.photo));
     }
   } catch {
     files=null;

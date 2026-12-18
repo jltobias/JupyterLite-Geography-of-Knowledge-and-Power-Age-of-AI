@@ -37,12 +37,19 @@ def check_resources(stops, refs):
     symbols = json.loads((ROOT / "scripts/maki-paths.json").read_text(encoding="utf-8"))
     assert set(guides) == ids
     for stop in stops:
-        recording = guides[stop["id"]].get("recording")
-        if recording:
-            key = recording["key"]
+        guide = guides[stop["id"]]
+        for kind in ("recording", "photo"):
+            item = guide.get(kind)
+            if not item:
+                continue
+            key = item["key"]
             assert key in stop["refs"], stop["id"]
             citation = refs.split(f'<a id="{key}"></a>', 1)[1].splitlines()[0]
-            assert f'[{recording["title"]}]({recording["url"]})' in citation, key
+            assert f']({item["url"]})' in citation, key
+            if kind == "recording":
+                assert f'[{item["title"]}]({item["url"]})' in citation, key
+            else:
+                assert "G09" in stop["refs"] and item["credit"].split(" · ")[0] in citation, key
     illustrated = set()
     for item in collections():
         assert item["stops"] and set(item["stops"]) <= ids

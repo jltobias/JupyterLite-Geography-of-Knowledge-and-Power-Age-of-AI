@@ -403,6 +403,24 @@
     ],
     "limit": "The estimates depend on assumptions about disruption. Neither tracks individual deaths in real time."
   },
+  "delhi-tb": {
+    "photo": {"key": "A47", "credit": "Rishabh Jain · New Delhi · 28 November 2025", "url": "https://www.thinkglobalhealth.org/article/indias-tuberculosis-patients-one-year-after-usaids-dismantling"},
+    "rows": [
+      {"icon": "hospital", "label": "Photograph", "value": "A man sits outside a hospital in New Delhi."},
+      {"icon": "doctor", "label": "Programme", "value": "The national TB programme offers free tests and medicines."},
+      {"icon": "bank", "label": "Household", "value": "The family described lost earnings and new debt."}
+    ],
+    "limit": "The interview describes one family. A photograph cannot establish what caused a job loss or a funding decision."
+  },
+  "bihar-visits": {
+    "photo": {"key": "A47", "credit": "Sudeshwar Singh · Bihar · January 2024", "url": "https://www.thinkglobalhealth.org/article/indias-tuberculosis-patients-one-year-after-usaids-dismantling"},
+    "rows": [
+      {"icon": "village", "label": "Before cuts", "value": "TB Mukt Vahini reported two home visits per month."},
+      {"icon": "watch", "label": "After cuts", "value": "The group reported one visit every three months."},
+      {"icon": "bank", "label": "Who pays?", "value": "Some counsellors covered travel and phone costs."}
+    ],
+    "limit": "These are reported schedules for one group in Bihar. They cannot establish how many people stopped receiving care."
+  },
   "deliveries": {
     "rows": [
       {"icon": "grocery", "label": "April 2026", "value": "WFP reported reaching 247,800 people."},
@@ -427,6 +445,23 @@
     ],
     "limit": "A public map can expose sensitive locations. Communities should decide what to disclose."
   },
+  "ward-alert": {
+    "rows": [
+      {"icon": "library", "label": "Death audits", "value": "Cambodia reviewed reports of maternal deaths."},
+      {"icon": "hospital", "label": "2010 records", "value": "40 of 176 reports lacked the place of birth."},
+      {"icon": "hospital", "label": "2017 records", "value": "15 of 59 reports lacked the place of birth."}
+    ],
+    "limit": "The audits cover reported deaths only. They document gaps in records and cannot measure the effect of AI."
+  },
+  "ogun-view": {
+    "photo": {"key": "I20", "credit": "Thomas Copeland · Ogun State · July 2025", "url": "https://www.thinkglobalhealth.org/article/drone-mapping-a-birds-eye-view-of-a-neglected-tropical-disease-in-nigeria"},
+    "rows": [
+      {"icon": "water", "label": "Photograph", "value": "An aerial view shows a boat on the water."},
+      {"icon": "residential-community", "label": "Reporting", "value": "Local fishers helped researchers interpret the area."},
+      {"icon": "library", "label": "Attribution", "value": "Who should review a caption before publication?"}
+    ],
+    "limit": "The report describes fieldwork and drone photography. The AI caption exercise is fictional."
+  },
   "pulse": {
     "rows": [
       {"icon": "globe", "label": "Survey", "value": "166 partners in 46 countries responded."},
@@ -442,6 +477,15 @@
       {"icon": "globe", "label": "United States", "value": "28.3% on the same measure."}
     ],
     "limit": "Microsoft’s national estimates for July–December 2025 measure use. Earnings and time saved require separate evidence."
+  },
+  "dhaka-measles": {
+    "photo": {"key": "A48", "credit": "Zakir Hossain Chowdhury · Dhaka · 23 May 2026", "url": "https://www.thinkglobalhealth.org/article/visualizing-bangladeshs-massive-measles-outbreak"},
+    "rows": [
+      {"icon": "globe", "label": "Bangladesh", "value": "The UN reported measles cases in all 64 districts."},
+      {"icon": "residential-community", "label": "Initial target", "value": "The campaign aimed to vaccinate 18 million children."},
+      {"icon": "hospital", "label": "25 June 2026", "value": "More than 18.4 million reached, or 102% of target."}
+    ],
+    "limit": "The comparison uses a planning target. It cannot tell us how many eligible children in each district missed vaccination."
   },
   "pepfar": {
     "rows": [

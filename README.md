@@ -37,7 +37,7 @@ Two fictional districts have equal need. One loses half its delivery records. A 
 
 **Whose access can a total hide?** [The Aid Report](https://www.theaidreport.us/as-a-result-of-us-foreign-aid-funding-cuts-pepfar-has-stopped-collecting) highlights a change in PEPFAR reporting. For October 2024 through March 2025, [PEPFAR’s guidance](REFERENCES.md#A27) retained HIV testing and treatment totals while dropping breakdowns by key population. A district could maintain its total even as fewer people in one community received care. An AI system assigning outreach staff from totals alone could miss that loss. Compare [field accounts](REFERENCES.md#A28) with [what the public could see](REFERENCES.md#A30) before drawing conclusions about access.
 
-**[Read the literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html)** · **[Citations and credits](#citations-and-resource-credits)** · **[Browse all 62 stops](content/stops.json)** · **[Run the atlas locally](#run-the-atlas-locally)**
+**[Read the literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html)** · **[Citations and credits](#citations-and-resource-credits)** · **[Browse all 67 stops](content/stops.json)** · **[Run the atlas locally](#run-the-atlas-locally)**
 
 ## Explore the atlas
 
@@ -55,11 +55,24 @@ Switch tabs to compare the same evidence across stops. Use the left and right ar
 
 Where a stop has multiple images or videos, use the buttons at the top of the panel to switch between them. A collection image may show a related place or period. Check the caption before using it as evidence.
 
-- **Full history** visits 60 stops from about 500 BCE through Eurostat’s [17 December 2026 release](REFERENCES.md#I13). Use the tour menu to follow space and power, aid and power, or AI and inequality. Select a date to center the view. Drag the globe, use the arrow keys or switch to the flat map. The address preserves the tour, stop and view.
+- **Full history** visits 65 stops from about 500 BCE through Eurostat’s [17 December 2026 release](REFERENCES.md#I13). Use the tour menu to follow space and power, aid and power, or AI and inequality. Select a date to center the view. Drag the globe, use the arrow keys or switch to the flat map. The address preserves the tour, stop and view.
 - **Future scenarios** opens separately. Imagine an appeals desk in Togo in 2030 or competing arrangements for control of a relief register in northern Mozambique in 2040. Both are classroom thought experiments. Their citations supply background only.
 - **[3D data map](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/relief.html)** compares life expectancy at birth across 12 countries at 13 dates. Column height represents years of life expectancy. The companion chart gives the values without perspective distortion.
 
 The navigation draws on the timeline and story panel in [PEPFAR StoryMaps](https://github.com/jltobias/JupyterLite-PEPFAR-Storymaps), the [Malaria StoryMaps](https://github.com/jltobias/JupyterLite-Malaria-StoryMaps) globe and the historical approach of [Cartography and Disease](https://github.com/jltobias/JupyterLite-Cartography-and-Disease-StoryMaps). This project uses its own code and narratives.
+
+### Read a photograph alongside a map
+
+[Explore all ten photographs in *Think Global Health*’s 2026 selection](https://www.thinkglobalhealth.org/article/best-of-2026-a-year-of-global-health-in-photo). Start with one detail you can see. Then ask what you learned only from the caption or the people interviewed.
+
+| Open the Images tab | Read the reporting |
+| --- | --- |
+| [New Delhi, India](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=delhi-tb&tab=images) | [Rishabh Jain](https://www.thinkglobalhealth.org/article/indias-tuberculosis-patients-one-year-after-usaids-dismantling) photographed a worker outside a hospital in November 2025. His family described losing income while seeking care. Which costs would a clinic register miss? |
+| [Bihar, India](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=bihar-visits&tab=images) | In the [same report](REFERENCES.md#A47), one community group described a change from two home visits a month to one every three months. [Compare the schedules in the lab](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/lite/lab/index.html?path=05-aid.ipynb). Who now pays for travel and phone calls? |
+| [Ogun State, Nigeria](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=AI&stop=ogun-view&tab=images) | Thomas Copeland’s aerial photograph shows a boat. [The reporting](https://www.thinkglobalhealth.org/article/drone-mapping-a-birds-eye-view-of-a-neglected-tropical-disease-in-nigeria) explains how local fishers contributed to the map. What might an AI caption leave out? |
+| [Dhaka, Bangladesh](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=dhaka-measles&tab=images) | [Zakir Hossain Chowdhury](https://www.thinkglobalhealth.org/article/visualizing-bangladeshs-massive-measles-outbreak) connects a family’s experience with a national measles outbreak. [Change the vaccination target](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=dhaka-measles&tab=data) to see why the campaign could reach [102% of its goal](https://reliefweb.int/report/bangladesh/bangladesh-situation-report-5-measles-outbreak-25-june-2026) while some families could still miss out. |
+
+The original photographs stay on the publisher’s site. [Photo credits](REFERENCES.md#G09) distinguish those images from the CC0 views of the surrounding regions in the atlas.
 
 ## Read a chapter, then change the code
 
@@ -93,6 +106,8 @@ In [Gapminder v14](REFERENCES.md#G03), the estimated difference in life expectan
 [Hans Rosling’s work](REFERENCES.md#G01) suggests an exercise for the AI age. Compare the geography of [internet use](REFERENCES.md#G05), [local language resources](REFERENCES.md#I04), [paid data work](REFERENCES.md#I14), [cloud services](REFERENCES.md#I16) and [surveyed AI use](REFERENCES.md#I13). Who can obtain a service, who helps produce it and who controls its infrastructure? The historical health series cannot answer those questions on its own.
 
 **[Who gains when AI use spreads?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=AI&stop=ai-winners)** [Rebecca Patterson](https://www.cfr.org/articles/ais-economic-winners) asks how building AI models, using them and earning income from them differ. In the second half of 2025, [Microsoft estimates](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf#page=4) put generative AI use among working-age people at 64.0% in the UAE, 60.9% in Singapore and 28.3% in the US. [Run the comparison in JupyterLite](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/lite/lab/index.html?path=04-targeting.ipynb) and ask who benefits if a clinic saves an hour a day.
+
+**[Who can act on an AI alert in Cambodia?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=AI&stop=ward-alert)** [Suren Kanayan](https://www.thinkglobalhealth.org/article/making-ai-tools-work-for-low-resource-maternity-wards) asks how a maternity ward can respond when a shift ends and responsibility changes hands. The [national maternal death audits](https://pmc.ncbi.nlm.nih.gov/articles/PMC11651645/) document missing records and referral problems. When a grant pays for software, who pays for the staff time, equipment and transport needed to act on a warning?
 
 **[Who controls health records after a handover?](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=pepfar)** In their [analysis of PEPFAR](https://www.brookings.edu/articles/the-new-america-first-global-health-strategy-could-erode-years-of-progress-under-pepfar/), Belinda Archibong and Louise Fox ask what happens to community outreach and data rights when national governments assume more responsibility for HIV services. If a partner sought to train an AI model on those records, who could refuse, and who would benefit?
 
@@ -165,7 +180,7 @@ Reviewed 18 December 2026. The project favors public-domain and CC0 inputs. **Th
 | Health projections | The [PEPFAR Impact Counter](REFERENCES.md#A24) supplies the HIV scenario and time period. Chapter 5 reproduces the three one-year TB estimates and bounds from the [TB Impact Counter methods](REFERENCES.md#A25) for comparison. Both counters model outcomes. |
 | Power and rights | The atlas adapts Table 2 (p. 7) of [Eshete et al.](REFERENCES.md#A21) into questions about a relief list. Figure 4 (p. 8) informs a fictional exercise. © 2026 The Author(s), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [Universal Declaration of Human Rights](REFERENCES.md#G04), Articles 19, 25 and 27, frames the discussion of rights. |
 | Teaching examples | The clinic journeys, eligibility exercise, relief registers, allocation experiment and future assumptions are original fictional examples. No individual records, article figures or book covers are bundled. |
-| Collection media | [47 CC0 images and three CC0 clips](REFERENCES.md#cc0-images-and-videos) from Wikimedia Commons and The Metropolitan Museum of Art. The [historical images](assets/media/history.json), [modern images](assets/media/modern.json) and [clips](assets/media/clips.json) include source links and captions. Some images show a related place or period. |
+| Collection media | [52 CC0 images and three CC0 clips](REFERENCES.md#cc0-images-and-videos) from Wikimedia Commons and The Metropolitan Museum of Art. The [historical images](assets/media/history.json), [modern images](assets/media/modern.json) and [clips](assets/media/clips.json) include source links and captions. Some images show a related place or period. |
 | Original graphics and videos | [Each illustrated guide and map video](REFERENCES.md#R13) uses Natural Earth land, [CC0 Maki symbols](https://github.com/mapbox/maki) and [the stop’s evidence](storymap/evidence.json). The guides use modern geographic context. Readers can check the facts against the sources in each stop’s References tab. |
 | [Splash illustration](assets/atlas-of-power.png) | Created for this project with OpenAI’s built-in image generator, 18 December 2026, without reference images. It is conceptual artwork. [Prompt and provenance](assets/SPLASH_PROMPT.md). |
 
@@ -219,7 +234,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 </details>
 
 <details>
-<summary>AI, information and inequality (19)</summary>
+<summary>AI, information and inequality (22)</summary>
 
 - [**I01**](REFERENCES.md#I01) Sen, S. W., Ford, H., Musicant, D. R., Graham, M., Keyes, O. S. B., & Hecht, B. (2015). [Barriers to the localness of volunteered geographic information](https://doi.org/10.1145/2702123.2702170). *Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems*, 197–206.
 - [**I02**](REFERENCES.md#I02) Buolamwini, J., & Gebru, T. (2018). [Gender Shades: Intersectional accuracy disparities in commercial gender classification](https://proceedings.mlr.press/v81/buolamwini18a.html). *Proceedings of Machine Learning Research, 81*, 77–91.
@@ -240,11 +255,14 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**I17**](REFERENCES.md#I17) Xiao, T., Nerini, F. F., Matthews, H. D., Tavoni, M., & You, F. (2025). [Environmental impact and net-zero pathways for sustainable artificial intelligence servers in the USA](https://doi.org/10.1038/s41893-025-01681-y). *Nature Sustainability, 8*(12), 1541–1553.
 - [**I18**](REFERENCES.md#I18) Patterson, R. (2026, July 29). [AI’s Economic Winners](https://www.cfr.org/articles/ais-economic-winners). Council on Foreign Relations.
 - [**I19**](REFERENCES.md#I19) Microsoft AI Economy Institute. (2026, January). [Global AI Adoption in 2025: A Widening Digital Divide](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf#page=4) [report, pp. 2–4]. Microsoft.
+- [**I20**](REFERENCES.md#I20) McCarthy, W., Adelakun, O., Salas, C., Kathiresan, R., Copeland, T., Soneye, I., Amao, D., & Ekpo, U. F. (2026, July 15). [Drone Mapping: A Bird’s-Eye View of a Neglected Tropical Disease in Nigeria](https://www.thinkglobalhealth.org/article/drone-mapping-a-birds-eye-view-of-a-neglected-tropical-disease-in-nigeria). *Think Global Health*, Council on Foreign Relations. Research boat photograph courtesy of Thomas Copeland, July 2025.
+- [**I21**](REFERENCES.md#I21) Kanayan, S. (2026, July 10). [Making AI Tools Work for Low-Resource Maternity Wards](https://www.thinkglobalhealth.org/article/making-ai-tools-work-for-low-resource-maternity-wards). *Think Global Health*, Council on Foreign Relations.
+- [**I22**](REFERENCES.md#I22) Tung, R., Kim, R., Mathai, M., Cheang, K., & Sobel, H. L. (2024). [Implementation of maternal death audits and changes in maternal health care in Cambodia, 2010–2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC11651645/). *Western Pacific Surveillance and Response Journal, 15*(4), 1–9. [DOI](https://doi.org/10.5365/wpsar.2024.15.4.1127). [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/).
 
 </details>
 
 <details>
-<summary>Aid, health and public authority (46)</summary>
+<summary>Aid, health and public authority (49)</summary>
 
 - [**A01**](REFERENCES.md#A01) Forquilha, S., & Pereira, J. (2020). [Face ao conflito no Norte, o que pode Moçambique aprender com a sua própria guerra civil (1976–1992)? Uma análise das dinâmicas da insurgência em Cabo Delgado](https://www.iese.ac.mz/wp-content/uploads/2020/12/SForquilhaJPereira-Desafios-2020.pdf). In *Desafios para Moçambique 2020* (pp. 47–55). Instituto de Estudos Sociais e Económicos.
 - [**A02**](REFERENCES.md#A02) Morier-Genoud, E. (2020). [The jihadi insurgency in Mozambique: origins, nature and beginning](https://doi.org/10.1080/17531055.2020.1789271). *Journal of Eastern African Studies, 14*(3), 396–412.
@@ -292,11 +310,14 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**A44**](REFERENCES.md#A44) Harvard Center for International Development. (2025, March 20). [Development Economics in a Changing World](https://www.youtube.com/watch?v=vXoQcdO8-WA) [video]. [The Future of U.S. Foreign Aid](https://www.hks.harvard.edu/centers/cid/events/foreign-aid), Harvard Kennedy School, CID Spotlight Series. YouTube.
 - [**A45**](REFERENCES.md#A45) Nyirandutiye, D., & McManus, A. (2026, December 15). [Shared Prosperity and the Future of Foreign Aid](https://democracyjournal.org/magazine/83/shared-prosperity-and-the-future-of-foreign-aid/). *Democracy: A Journal of Ideas*, 83 (Winter 2027).
 - [**A46**](REFERENCES.md#A46) Frontline AIDS & Ugandan civil society partners. (2025, November 25). [At a crossroads: Responding to a new AIDS emergency in Uganda](https://frontlineaids.org/wp-content/uploads/2025/11/UGANDA-Accountability-report-2025_FINAL_DIGITAL.pdf) [country report, pp. 1, 3, 6–8]. [Series release and methodology](https://frontlineaids.org/resources/at-a-crossroads-responding-to-a-new-aids-emergency/).
+- [**A47**](REFERENCES.md#A47) Jain, R. (2026, February 4). [India’s Tuberculosis Patients, One Year After USAID’s Dismantling](https://www.thinkglobalhealth.org/article/indias-tuberculosis-patients-one-year-after-usaids-dismantling). *Think Global Health*, Council on Foreign Relations. New Delhi hospital photograph courtesy of Rishabh Jain, 28 November 2025. Bihar community meeting photograph courtesy of Sudeshwar Singh, January 2024.
+- [**A48**](REFERENCES.md#A48) Chowdhury, Z. H. (2026, August 6). [Visualizing Bangladesh’s Massive Measles Outbreak](https://www.thinkglobalhealth.org/article/visualizing-bangladeshs-massive-measles-outbreak). *Think Global Health*, Council on Foreign Relations. Hospital photograph by Zakir Hossain Chowdhury, Dhaka, 23 May 2026.
+- [**A49**](REFERENCES.md#A49) UN Resident Coordinator in Bangladesh. (2026, June 25). [Bangladesh: Situation Report #5 – Measles Outbreak](https://reliefweb.int/report/bangladesh/bangladesh-situation-report-5-measles-outbreak-25-june-2026). ReliefWeb, UN Office for the Coordination of Humanitarian Affairs.
 
 </details>
 
 <details>
-<summary>Data, maps and human rights (8)</summary>
+<summary>Data, maps and human rights (9)</summary>
 
 - [**G01**](REFERENCES.md#G01) Rosling, H. (2004). [Världshälsan behöver en ny karta. Norr och söder byts mot frisk och sjuk – öster och väster mot rik och fattig](https://pubmed.ncbi.nlm.nih.gov/14763091/). *Läkartidningen, 101*(3), 198–201. Swedish. The article challenges broad geographic divisions in descriptions of health and income. Stockholm is the author’s institutional location.
 - [**G02**](REFERENCES.md#G02) Rosling, H. (2013). [The joy of facts and figures](https://doi.org/10.2471/BLT.13.031213) (F. Fleck, Interviewer). *Bulletin of the World Health Organization, 91*(12), 904–905. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24347728/). Ask students to predict a gap before plotting it, then explain how a moving comparison changed their expectations.
@@ -306,6 +327,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**G06**](REFERENCES.md#G06) U.S. Department of State and USAID. [ForeignAssistance.gov, Managing Agency Summary](https://foreignassistance.gov/data), archived by [Andrew Heiss](https://foreignassistance.andrewheiss.com/) in the [3 February 2025 snapshot](https://foreignassistance-data.andrewheiss.com/2025-02-03_foreign-assistance/~2E~2Fus_foreign_aid_implementing.csv?Managing+Agency+Acronym=USAID&Country+Code=MOZ&_sort=rowid). [Data.gov rights statement](https://catalog.data.gov/dataset/foreignassistance-gov). The atlas selects Mozambique and USAID as managing agency, pairing obligations and disbursements in current U.S. dollars for each fiscal year from 2001 to 2024. Differences between obligations and disbursements in a year cannot measure undelivered services.
 - [**G07**](REFERENCES.md#G07) Patterson, T., Kelso, N. V., & Natural Earth contributors. [Land, 1:110 million](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/), [Natural Earth Vector release v5.1.2](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_land.geojson). [Public domain](https://www.naturalearthdata.com/about/terms-of-use/). The atlas projects the unmodified GeoJSON in the browser. These coastlines are modern.
 - [**G08**](REFERENCES.md#G08) Wikidata contributors. [Coordinate location (P625)](https://www.wikidata.org/wiki/Property:P625) for [Lomé](https://www.wikidata.org/wiki/Q3792), [Geneva](https://www.wikidata.org/wiki/Q71), [Gaborone](https://www.wikidata.org/wiki/Q3919), [Soho](https://www.wikidata.org/wiki/Q124010) and [Paris](https://www.wikidata.org/wiki/Q90). [CC0 structured data](https://www.wikidata.org/wiki/Wikidata:Licensing). The atlas rounds selected coordinates for viewing. Other map centers and 3D column positions are editorial approximations.
+- [**G09**](REFERENCES.md#G09) TGH Editorial Team. (2026, December 15). [Best of 2026: A Year of Global Health in Photos](https://www.thinkglobalhealth.org/article/best-of-2026-a-year-of-global-health-in-photo) [photo essay]. *Think Global Health*, Council on Foreign Relations. Cover photograph courtesy of Daniel Amao. Selected images from Nigeria, India and Bangladesh courtesy of Thomas Copeland, Rishabh Jain and Zakir Hossain Chowdhury, respectively.
 
 </details>
 
@@ -330,7 +352,7 @@ Expand a group to find the full citations. Each letter and number links to the c
 </details>
 
 <details>
-<summary>CC0 images and videos (50)</summary>
+<summary>CC0 images and videos (55)</summary>
 
 - [**M01**](REFERENCES.md#M01) Achaemenid scribe, The Metropolitan Museum of Art, Rogers Fund, 1936. [Sealed clay tablet in Achaemenid Elamite, about 500 BCE](https://www.metmuseum.org/art/collection/search/323243) [image]. [CC0 rights record](https://www.metmuseum.org/policies/image-resources) · [Atlas copy](assets/media/history/rations.jpg).
 - [**M02**](REFERENCES.md#M02) Louis de Lauban, Wikimedia Commons. [Roger II of Sicily at the Royal Palace of Naples, 2007](https://commons.wikimedia.org/wiki/File:Statue_de_Roger_II_de_Sicile%2C_fa%C3%A7ade_du_Palais_Royal_de_Naples.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Statue_de_Roger_II_de_Sicile%2C_fa%C3%A7ade_du_Palais_Royal_de_Naples.jpg#Licensing) · [Atlas copy](assets/media/history/palermo.jpg).
@@ -382,6 +404,11 @@ Expand a group to find the full citations. Each letter and number links to the c
 - [**M48**](REFERENCES.md#M48) Davincentro. [Botswana Parliamentary Building](https://commons.wikimedia.org/wiki/File:Botswana_Parliamentary_Building.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Botswana_Parliamentary_Building.jpg#Licensing) · [Atlas copy](assets/media/modern/gaborone-parliament.jpg).
 - [**M49**](REFERENCES.md#M49) BMKME. [Rainy sunny Morning in Kampala](https://commons.wikimedia.org/wiki/File:Rainy_sunny_Morning_in_Kampala.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Rainy_sunny_Morning_in_Kampala.jpg#Licensing) · [Atlas copy](assets/media/modern/kampala-skyline.jpg).
 - [**M50**](REFERENCES.md#M50) EditQ. [Abu Dhabi seen from Qasr Al Watan 3](https://commons.wikimedia.org/wiki/File:Abu_Dhabi_seen_from_Qasr_Al_Watan_3.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Abu_Dhabi_seen_from_Qasr_Al_Watan_3.jpg#Licensing) · [Atlas copy](assets/media/modern/abu-dhabi-skyline.jpg).
+- [**M51**](REFERENCES.md#M51) Deepanshu Madaan. [Delhi-Nehru-Place-Skyline](https://commons.wikimedia.org/wiki/File:Delhi-Nehru-Place-Skyline.jpeg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Delhi-Nehru-Place-Skyline.jpeg#Licensing) · [Atlas copy](assets/media/modern/delhi-nehru-place.jpg).
+- [**M52**](REFERENCES.md#M52) JamesNotin. [University of Lagos lagoon front](https://commons.wikimedia.org/wiki/File:University_of_Lagos_lagoon_front.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:University_of_Lagos_lagoon_front.jpg#Licensing) · [Atlas copy](assets/media/modern/lagos-lagoon.jpg).
+- [**M53**](REFERENCES.md#M53) VKUMA4. [View of Village Road (Jharbaria)](https://commons.wikimedia.org/wiki/File:View_of_Village_Road_%28Jharbaria%29.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:View_of_Village_Road_%28Jharbaria%29.jpg#Licensing) · [Atlas copy](assets/media/modern/jharbaria-road.jpg).
+- [**M54**](REFERENCES.md#M54) Bikrampur. [Janata Bank Tower and City Centre in Motijheel](https://commons.wikimedia.org/wiki/File:Janata_Bank_Tower_and_City_Centre_in_Motijheel.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Janata_Bank_Tower_and_City_Centre_in_Motijheel.jpg#Licensing) · [Atlas copy](assets/media/modern/dhaka-motijheel.jpg).
+- [**M55**](REFERENCES.md#M55) Gary Todd. [Cambodia Rice Fields (9731277314)](https://commons.wikimedia.org/wiki/File:Cambodia_Rice_Fields_%289731277314%29.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Cambodia_Rice_Fields_%289731277314%29.jpg#Licensing) · [Atlas copy](assets/media/modern/cambodia-rice-fields.jpg).
 
 </details>
 

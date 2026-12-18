@@ -845,6 +845,44 @@
     ]
   },
   {
+    "id": "delhi-tb",
+    "year": 2026,
+    "date": "4 Feb 2026 · Delhi",
+    "place": "New Delhi · India",
+    "lat": 28.61,
+    "lon": 77.21,
+    "theme": "Aid",
+    "type": "Photo report published",
+    "title": "What does free care cost a family?",
+    "story": "Rishabh Jain photographed a garment worker outside a New Delhi hospital. India’s national TB programme offers free tests and medicines. The worker described losing work after his diagnosis and borrowing money to support his family.",
+    "question": "A register shows a clinic visit. What would you need to ask the family to understand the cost of getting there and the cost of lost work?",
+    "refs": [
+      "A47",
+      "G09",
+      "H33",
+      "A25"
+    ]
+  },
+  {
+    "id": "bihar-visits",
+    "year": 2026,
+    "date": "4 Feb 2026 · Bihar",
+    "place": "Bihar · India",
+    "lat": 25.6,
+    "lon": 85.1,
+    "theme": "Aid",
+    "type": "Community account published",
+    "title": "Who pays for the visit home?",
+    "story": "TB Mukt Vahini, a group led by TB survivors in Bihar, reported far fewer home visits after funding fell. Some counsellors continued helping families informally, covering travel and phone costs themselves. Who took on the work when the grant ended?",
+    "question": "If an AI system allocates funding by recorded visits, how could residents document unpaid work and unmet needs without identifying patients?",
+    "refs": [
+      "A47",
+      "G09",
+      "A21",
+      "H33"
+    ]
+  },
+  {
     "id": "deliveries",
     "year": 2026,
     "date": "Apr–May 2026",
@@ -895,6 +933,42 @@
     ]
   },
   {
+    "id": "ward-alert",
+    "year": 2026,
+    "date": "10 Jul 2026",
+    "place": "Cambodia · national view",
+    "lat": 12.6,
+    "lon": 104.9,
+    "theme": "AI",
+    "type": "Physician’s essay published",
+    "title": "Who can act on an AI alert?",
+    "story": "Reflecting on a rural maternity ward in Cambodia, Suren Kanayan asks what happens after software signals a problem. A warning can go unanswered when responsibility changes between shifts. Who has the authority to request help, and who pays for the time to respond?",
+    "question": "A donor funds software for one year. What should ward staff and families be able to change before renewal, and which costs will the hospital inherit?",
+    "refs": [
+      "I21",
+      "I22",
+      "H33"
+    ]
+  },
+  {
+    "id": "ogun-view",
+    "year": 2026,
+    "date": "15 Jul 2026",
+    "place": "Ogun State · Nigeria",
+    "lat": 7.1,
+    "lon": 3.4,
+    "theme": "AI",
+    "type": "Photo report published",
+    "title": "Who gets credit for a map?",
+    "story": "A drone photograph shows a research boat in Ogun State. Local fishers and residents helped researchers interpret the landscape for a study of schistosomiasis. The aerial view alone gives little clue about whose knowledge made the map possible.",
+    "question": "Imagine an AI tool captions the photograph. What can it describe from the image, what must it ask residents, and who can correct its account?",
+    "refs": [
+      "I20",
+      "G09",
+      "H20"
+    ]
+  },
+  {
     "id": "pulse",
     "year": 2026,
     "date": "21 Jul 2026",
@@ -926,6 +1000,24 @@
     "refs": [
       "I18",
       "I19"
+    ]
+  },
+  {
+    "id": "dhaka-measles",
+    "year": 2026,
+    "date": "6 Aug 2026",
+    "place": "Dhaka · Bangladesh",
+    "lat": 23.81,
+    "lon": 90.41,
+    "theme": "Aid",
+    "type": "Photo report published",
+    "title": "How can coverage exceed 100%?",
+    "story": "Zakir Hossain Chowdhury photographed a family waiting at a Dhaka hospital. His report examines procurement delays and cuts to outreach during the measles outbreak. In June the UN reported that the national vaccination campaign had already exceeded its target.",
+    "question": "Try the Data tab. If an AI system uses performance against a target to decide where to send outreach teams, which communities might disappear from its list?",
+    "refs": [
+      "A48",
+      "A49",
+      "G09"
     ]
   },
   {

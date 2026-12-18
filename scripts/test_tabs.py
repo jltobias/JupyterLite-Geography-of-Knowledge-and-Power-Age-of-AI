@@ -62,6 +62,15 @@ def run(page, root):
         data.click()
         page.locator(f'#data a[download="{key}.csv"]').wait_for()
         assert page.locator("#data dd").count() == 3
+        if key == "dhaka-measles":
+            result = page.locator("#data output")
+            assert "102%" in result.inner_text()
+            slider = page.get_by_label("Campaign target in millions of children")
+            for _ in range(4):
+                slider.press("ArrowRight")
+            assert "20 million · 92%" in result.inner_text()
+            page.get_by_role("button", name="Restore UN target").click()
+            assert "102%" in result.inner_text()
         page.locator("#tab-references").click()
         page.locator("#references .citation div a").first.wait_for()
         assert page.locator(".citation > a").all_text_contents() == stop["refs"]
@@ -70,6 +79,14 @@ def run(page, root):
         page.locator(f'#images img[src$="/atlas/{key}.png"]').wait_for(state="attached")
         imgs = page.locator("#images img")
         assert imgs.count() >= 2, key
+        photo = evidence[key].get("photo")
+        if photo:
+            essay = page.locator("#images .photo-essay")
+            assert photo["credit"] in essay.inner_text(), key
+            assert essay.get_by_text("View the original report").get_attribute("href") == photo["url"]
+            assert essay.get_by_text("2026 photo essay").get_attribute("href") == (
+                "https://www.thinkglobalhealth.org/article/best-of-2026-a-year-of-global-health-in-photo")
+            assert essay.locator(f'a[href="../REFERENCES.html#{photo["key"]}"]').is_visible()
         for i, img in enumerate(imgs.all()):
             page.locator("#images .item-nav button").nth(i).click()
             img.wait_for()
