@@ -780,6 +780,41 @@
     ]
   },
   {
+    "id": "pulse",
+    "year": 2026,
+    "date": "21 Jul 2026",
+    "place": "New York · release of a 46-country survey",
+    "lat": 40.71,
+    "lon": -74.01,
+    "theme": "Aid",
+    "type": "Partner survey published",
+    "title": "Which organizations lost sites?",
+    "story": "In the PEPFAR Pulse Study, 21 of 90 local partners and 4 of 68 international partners answering the question reported at least one site closure. Even some organizations that stayed open lost access to data systems.",
+    "question": "If the hardest-hit groups could no longer reply, how would you find out which communities still had access to HIV services?",
+    "refs": [
+      "A23",
+      "A15"
+    ]
+  },
+  {
+    "id": "pepfar",
+    "year": 2026,
+    "date": "7 Aug 2026",
+    "place": "Uganda · one case in a policy analysis",
+    "lat": 1.3,
+    "lon": 32.4,
+    "theme": "Aid",
+    "type": "Policy analysis published",
+    "title": "Who controls the records after a handover?",
+    "story": "Brookings describes gaps in HIV outreach in rural Uganda. Its wider review of the US global health strategy asks whether governments taking on more of the cost of care can also set limits on how health data are reused.",
+    "question": "If a partner wanted to train an AI model on health records, who could refuse? Who would benefit from its use?",
+    "refs": [
+      "A22",
+      "A12",
+      "A21"
+    ]
+  },
+  {
     "id": "japan",
     "year": 2026,
     "date": "15 Oct 2026",
