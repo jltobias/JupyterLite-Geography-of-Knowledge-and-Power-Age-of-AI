@@ -27,6 +27,7 @@ def run(page, root):
     url = root + "storymap/"
     stops = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
     evidence = json.loads((ROOT / "storymap/evidence.json").read_text(encoding="utf-8"))
+    readings = json.loads((ROOT / "content/reading-paths.json").read_text(encoding="utf-8"))
     problems = []
     page.on("pageerror", lambda exc: problems.append(str(exc)))
     page.on("response", lambda r: problems.append(f"{r.status} {r.url}") if r.status >= 400 else None)
@@ -59,6 +60,14 @@ def run(page, root):
         page.locator("#maps canvas").wait_for()
         assert page.locator("#title").inner_text() == stop["title"], key
         assert page.locator("#place").inner_text() == stop["place"], key
+        reading = stop["reading"]
+        assert page.locator("#context").inner_text() == f"{stop['context']} [{reading}]", key
+        assert page.locator("#context a").get_attribute("href") == "../REFERENCES.html#" + reading, key
+        assert page.locator("#sources .featured").inner_text() == reading, key
+        assert page.locator("#title").evaluate("el => parseFloat(getComputedStyle(el).fontSize) <= 35"), key
+        assert page.locator("#story, #context").evaluate_all(
+            "els => els.every(el => {const px=parseFloat(getComputedStyle(el).fontSize); return px>=15 && px<17})"
+        ), key
         data.click()
         page.locator(f'#data a[download="{key}.csv"]').wait_for()
         assert page.locator("#data dd").count() == 3
@@ -75,6 +84,9 @@ def run(page, root):
         page.locator("#references .citation div a").first.wait_for()
         assert page.locator(".citation > a").all_text_contents() == stop["refs"]
         assert page.locator(".citation div").evaluate_all("els => els.every(x=>x.querySelector('a'))"), key
+        assert page.locator(".citation .reading-note").count() == sum(r in readings for r in stop["refs"]), key
+        parent = page.locator(".selected-reading .reading-note a")
+        assert parent.is_visible() and parent.get_attribute("href") == "../REFERENCES.html#" + readings[reading]["parent"], key
         page.locator("#tab-images").click()
         page.locator(f'#images img[src$="/atlas/{key}.png"]').wait_for(state="attached")
         imgs = page.locator("#images img")

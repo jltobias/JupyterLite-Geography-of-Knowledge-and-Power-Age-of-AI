@@ -29,6 +29,14 @@ Publisher pages, DOI metadata, archives, libraries, national research institutes
 
 **Reading the keys.** H identifies historical and theoretical sources, I identifies digital and AI studies, A identifies aid evidence, G identifies supporting data and rights documents, R credits software, artwork and design, and M identifies collection images and clips. The [storymap](storymap/index.html) uses the same keys. Its two future exercises are original hypotheticals informed by the cited material.
 
+### Following citations from the original collection
+
+The [review log](content/source-review.csv) accounts for all 184 entries in the starting collection at [590b589](https://github.com/jltobias/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/commit/590b58951e0f06eb240d0f839932fe18bfc4e088). It separates the 115 entries in the history, AI, aid and data groups from 69 credits for software, design and media. Some records are maps, interviews or press releases. Some book pages expose only part of the notes. The log records the limits of each search.
+
+We selected [184 second-generation readings](#second-generation-readings) from the bibliographies, cited documents, archive records and links in the original collection. Each entry gives a route back to one source. A Crossref key identifies a reference deposited by a publisher. It can differ from the printed number. Selection favoured evidence from affected communities, comparisons across settings and work that tests the limits of a claim. An entry may be useful at more than one stop. Its presence indicates a connection for further reading, without implying agreement between the authors.
+
+Separate additions for the portrait, Kilburn essay, UN drafting history and collection images are outside this count.
+
 ## Who gets to describe a place?
 
 A traveler carrying a sealed order could collect food in the region around Persepolis [H01]. Centuries later, a map made in response to a Spanish royal questionnaire preserved Mixtec knowledge of territorial boundaries [H03]. Each record had an audience and a practical use. Compare who could issue the order, draw the boundary or dispute either one. The cases come from different histories. Their resemblance is a question for comparison, with no presumption of direct descent.
@@ -134,6 +142,9 @@ In Goa, the convent’s design expressed a plan for religious life. Daily ritual
   **Rights and scientific advances.** Farmer asks how the benefits of science reach people living in poverty. Applied to the atlas, an accurate forecast of attendance can still reproduce unequal access. Ask who gets transport, treatment or a right of appeal after a model is adopted.
 - <a id="H35"></a>**[H35]** Farmer, P. (1995, July 15). [Dr. Paul Farmer: Medicine and liberation theology](https://www.americamagazine.org/politics-society/1995/07/15/medicine-social-justice-149598/). *America*.<br>
   **Rural Haiti.** Farmer describes the costs patients face when seeking tuberculosis treatment. A register of completed visits misses people who cannot afford the journey.
+
+- <a id="H36"></a>**[H36]** Massey, D. (1991, June). [A global sense of place](https://banmarchive.org.uk/marxism-today/june-1991/a-global-sense-of-place/). *Marxism Today*, 24–29. Amiel and Melburn Trust archive.<br>
+  Massey’s walk through Kilburn connects everyday life to relationships across borders. The clinic exercise adapts that idea to a question about service areas.
 
 ## Who gets to classify, compute and benefit?
 
@@ -385,6 +396,9 @@ In a fictional district, a donor asks residents to review a model that ranks cli
 
 See [data sources and attributions](README.md#data-sources-and-attributions) for versions, transformations and reuse conditions.
 
+- <a id="G10"></a>**[G10]** United Nations. (n.d.). [Drafters of the Declaration](https://www.un.org/en/about-us/udhr/drafters-of-the-declaration).<br>
+  This account places Eleanor Roosevelt’s leadership alongside the contributions of delegates and staff from several countries. Read it with the text adopted in 1948 [G04].
+
 ## Software, artwork and design
 
 The atlas uses local map geometry and draws its own graphics. The book and lab also distribute software from other projects. The links below identify the creators, versions, notices and roles of those components. Each component retains its own terms.
@@ -403,6 +417,9 @@ The atlas uses local map geometry and draws its own graphics. The book and lab a
 - <a id="R12"></a>**[R12]** GitHub and contributors. [GitHub Pages](https://pages.github.com/) and [GitHub Actions](https://github.com/features/actions). The [publication workflow](https://github.com/jltobias/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/blob/main/.github/workflows/pages.yml) pins [checkout](https://github.com/actions/checkout), [setup-python](https://github.com/actions/setup-python), [upload-pages-artifact](https://github.com/actions/upload-pages-artifact) and [deploy-pages](https://github.com/actions/deploy-pages).
 - <a id="R13"></a>**[R13]** Geography of Knowledge and Power project. (2026). [Stop illustrations and map videos](https://github.com/jltobias/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/tree/main/assets/media/atlas). Each graphic combines [Natural Earth land](https://www.naturalearthdata.com/about/terms-of-use/) [G07] with paths from Mapbox and contributors’ [Maki 8.2.0](https://github.com/mapbox/maki/tree/6ab50f392294aeb20b3af83e8a10067151876eb9/icons) ([CC0 1.0](https://github.com/mapbox/maki/blob/6ab50f392294aeb20b3af83e8a10067151876eb9/LICENSE.txt)). The renderer scales and colors the symbols, projects the coastline and adds original explanatory text drawn from each stop’s sources.
 - <a id="R14"></a>**[R14]** [Playwright](https://playwright.dev/python/), [Chromium](https://www.chromium.org/), [imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg) and [FFmpeg](https://ffmpeg.org/). The [offline renderer](https://github.com/jltobias/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/blob/main/scripts/render_media.py) uses the browser’s canvas for diagrams and encodes the 18-second silent explanations as VP9 WebM. The public site serves the completed files.
+
+- <a id="R15"></a>**[R15]** Geography of Knowledge and Power project. (2026, December 18). [Portraits of six thinkers and advocates](https://github.com/jltobias/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/blob/main/assets/atlas-of-power-portraits-labeled.png) [AI-generated illustration]. [Full prompts and image history](https://github.com/jltobias/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/blob/main/assets/portrait-provenance.md).<br>
+  The portrait interprets Du Bois [H06], Massey [H25, H36], Foucault [H07–H12], Farmer [H33–H35], Freire [H32] and Roosevelt [G10]. The imagined assembly implies no endorsement.
 
 ## CC0 images and videos
 
@@ -467,5 +484,580 @@ The [historical images](assets/media/history.json), [modern images](assets/media
 - <a id="M53"></a>**[M53]** VKUMA4. [View of Village Road (Jharbaria)](https://commons.wikimedia.org/wiki/File:View_of_Village_Road_%28Jharbaria%29.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:View_of_Village_Road_%28Jharbaria%29.jpg#Licensing) · [Atlas copy](assets/media/modern/jharbaria-road.jpg).
 - <a id="M54"></a>**[M54]** Bikrampur. [Janata Bank Tower and City Centre in Motijheel](https://commons.wikimedia.org/wiki/File:Janata_Bank_Tower_and_City_Centre_in_Motijheel.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Janata_Bank_Tower_and_City_Centre_in_Motijheel.jpg#Licensing) · [Atlas copy](assets/media/modern/dhaka-motijheel.jpg).
 - <a id="M55"></a>**[M55]** Gary Todd. [Cambodia Rice Fields (9731277314)](https://commons.wikimedia.org/wiki/File:Cambodia_Rice_Fields_%289731277314%29.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Cambodia_Rice_Fields_%289731277314%29.jpg#Licensing) · [Atlas copy](assets/media/modern/cambodia-rice-fields.jpg).
+- <a id="M56"></a>**[M56]** Marcos Elias de Oliveira Júnior. [Prefeitura Municipal de Água Nova (RN)](https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_%C3%81gua_Nova_%28RN%29.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_%C3%81gua_Nova_%28RN%29.jpg#Licensing) · [Atlas copy](assets/media/modern/agua-nova-town-hall.jpg).
+- <a id="M57"></a>**[M57]** Bajcetic. [WikiAruDar241](https://commons.wikimedia.org/wiki/File:WikiAruDar241.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:WikiAruDar241.jpg#Licensing) · [Atlas copy](assets/media/modern/pwani-school-sign.jpg).
+- <a id="M58"></a>**[M58]** Deodar16. [Langtang Khola](https://commons.wikimedia.org/wiki/File:Langtang_Khola.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Langtang_Khola.jpg#Licensing) · [Atlas copy](assets/media/modern/langtang-khola.jpg).
+- <a id="M59"></a>**[M59]** Gwanki. [Ministry of Budget and National Planning Abuja](https://commons.wikimedia.org/wiki/File:Ministry_of_Budget_and_National_Planning_Abuja.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Ministry_of_Budget_and_National_Planning_Abuja.jpg#Licensing) · [Atlas copy](assets/media/modern/abuja-budget-ministry.jpg).
+- <a id="M60"></a>**[M60]** Murja Khalid. [Round about jpg](https://commons.wikimedia.org/wiki/File:Round_about_jpg.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:Round_about_jpg.jpg#Licensing) · [Atlas copy](assets/media/modern/damaturu-roundabout.jpg).
+- <a id="M61"></a>**[M61]** August Dominus. [MAPUTO](https://commons.wikimedia.org/wiki/File:MAPUTO.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:MAPUTO.jpg#Licensing) · [Atlas copy](assets/media/modern/maputo-street.jpg).
+- <a id="M62"></a>**[M62]** Hassocks5489. [West Kilburn Baptist Church, Carlton Vale, Kilburn, London N.W.6 (June 2021) (3)](https://commons.wikimedia.org/wiki/File:West_Kilburn_Baptist_Church%2C_Carlton_Vale%2C_Kilburn%2C_London_N.W.6_%28June_2021%29_%283%29.jpg) [image]. [CC0 rights record](https://commons.wikimedia.org/wiki/File:West_Kilburn_Baptist_Church%2C_Carlton_Vale%2C_Kilburn%2C_London_N.W.6_%28June_2021%29_%283%29.jpg#Summary) · [Atlas copy](assets/media/modern/kilburn-carlton-vale.jpg).
 
 <!-- END MEDIA -->
+
+## Second-generation readings
+
+Follow each **Source** link to the selected work. The **From** line identifies the earlier atlas entry and where to look in its references. To see the other direction, use the [review log](content/source-review.csv). The [machine-readable bibliography](content/reading-paths.json) preserves both the citation and the reason for following it.
+
+<!-- BEGIN READINGS -->
+
+### Places, archives and political geography
+
+- <a id="P01"></a>**[P01]** Cameron, G. G. (1948). Persepolis Treasury Tablets. Oriental Institute Publications 65, University of Chicago. [Source](https://isac.uchicago.edu/publications/persepolis-treasury-tablets)<br>
+  <span class="reading-note">From <a href="#H01">H01</a> · List of abbreviations, PTT and introduction note 1. Compare treasury payments with ration records to identify different forms of official authorization.</span>
+
+- <a id="P02"></a>**[P02]** Schmidt, E. F. (1957). Persepolis II: Contents of the Treasury and Other Discoveries. Oriental Institute Publications 69, University of Chicago. [Source](https://isac.uchicago.edu/publications/persepolis-ii-treasury-and-other-discoveries)<br>
+  <span class="reading-note">From <a href="#H01">H01</a> · List of abbreviations, entry for the tablet in Persepolis II, p. 53. Place the written account in the material setting where administrators kept it.</span>
+
+- <a id="P03"></a>**[P03]** Al-Idrisi, M. (1154). The Excursion of the One Who Yearns to Penetrate the Horizons. Manuscript copy dated 1250–1325, Library of Congress, item 2021667394. [Source](https://www.loc.gov/item/2021667394/)<br>
+  <span class="reading-note">From <a href="#H02">H02</a> · Pastuch, link to the manuscript in the World Digital Library. Inspect how the manuscript divides the world into sections and what the surviving copy omits.</span>
+
+- <a id="P04"></a>**[P04]** Ahmad, S. M. (1995). A History of Arab-Islamic Geography: 9th–16th Century A.D. Al al-Bayt University. [Source](https://www.loc.gov/item/96965047/)<br>
+  <span class="reading-note">From <a href="#H02">H02</a> · Pastuch, further reading, Ahmad. Trace the traditions of geographic scholarship behind a map commissioned at a European court.</span>
+
+- <a id="P05"></a>**[P05]** Mundy, B. E. (1996). The Mapping of New Spain: Indigenous Cartography and the Maps of the Relaciones Geográficas. University of Chicago Press. [Source](https://catalogue.bnf.fr/ark:/12148/cb372045408)<br>
+  <span class="reading-note">From <a href="#H03">H03</a> · Crossref S1045663524000233_ref29. Compare Indigenous mapmaking conventions with the questions imperial officials asked.</span>
+
+- <a id="P06"></a>**[P06]** Brunon-Ernst, A. (Ed.). (2012). Beyond Foucault: New Perspectives on Bentham’s Panopticon. Ashgate. [Source](https://www.routledge.com/beyond-foucault-new-perspectives-on-benthams-panopticon/brunon-ernst/p/book/9780754668435)<br>
+  <span class="reading-note">From <a href="#H04">H04</a> · UCL Bentham Project, Further reading, Brunon-Ernst. Compare the different versions of Bentham’s design with the surveillance model Foucault drew from them.</span>
+
+- <a id="P07"></a>**[P07]** Chave, S. P. W. (1958). Henry Whitehead and Cholera in Broad Street. Medical History, 2(2), 92–108. [Source](https://doi.org/10.1017/S0025727300023504)<br>
+  <span class="reading-note">From <a href="#H05">H05</a> · Crossref BIB10. Recover Henry Whitehead’s neighbourhood knowledge alongside Snow’s map.</span>
+
+- <a id="P08"></a>**[P08]** Dorn, M., &amp; Laws, G. (1994). Social Theory, Body Politics, and Medical Geography: Extending Kearns's Invitation. The Professional Geographer, 46(1), 106–110. [Source](https://doi.org/10.1111/j.0033-0124.1994.00106.x)<br>
+  <span class="reading-note">From <a href="#H05">H05</a> · Crossref BIB104. Ask who defines the body being observed and whose account becomes clinical evidence.</span>
+
+- <a id="P09"></a>**[P09]** Gilbert, E. W. (1958). Pioneer Maps of Health and Disease in England. The Geographical Journal, 124(2), 172–183. [Source](https://doi.org/10.2307/1790244)<br>
+  <span class="reading-note">From <a href="#H05">H05</a> · Crossref BIB22. Place the pump map in a longer history of making disease visible to public authorities.</span>
+
+- <a id="P10"></a>**[P10]** Vandenbroucke, J. P., Rooda, H. M. E., &amp; Beukers, H. (1991). Who Made John Snow a Hero? American Journal of Epidemiology, 133(10), 967–973. [Source](https://doi.org/10.1093/oxfordjournals.aje.a115816)<br>
+  <span class="reading-note">From <a href="#H05">H05</a> · Crossref BIB75. Examine how later writers selected one investigator to represent a collective inquiry.</span>
+
+- <a id="P11"></a>**[P11]** Du Bois, W. E. B. (1900). The Georgia Negro: A Social Study. Title chart, Library of Congress, Prints and Photographs Division, LOT 11931, no. 1. [Source](https://www.loc.gov/item/2013650420/)<br>
+  <span class="reading-note">From <a href="#H06">H06</a> · Library of Congress catalogue notes, title source LOT 11931, no. 1. Read the exhibition series’ title chart alongside its county map to see how Du Bois framed the study.</span>
+
+- <a id="P12"></a>**[P12]** Foucault, M. (1966). Les mots et les choses: Une archéologie des sciences humaines. Gallimard. [Source](https://catalogue.bnf.fr/ark:/12148/cb33009419g)<br>
+  <span class="reading-note">From <a href="#H07">H07</a> · Collège de France, Bibliographie sélective, 1966. Consider when a particular way of classifying people becomes accepted as knowledge.</span>
+
+- <a id="P13"></a>**[P13]** Foucault, M. (1969). L’Archéologie du savoir. Gallimard. [Source](https://www.gallimard.fr/catalogue/l-archeologie-du-savoir/9782070269990)<br>
+  <span class="reading-note">From <a href="#H07">H07</a> · Collège de France, Bibliographie sélective, 1969. Ask which rules make some statements possible within an archive and exclude others.</span>
+
+- <a id="P14"></a>**[P14]** Macey, D. (1993). The Lives of Michel Foucault. Hutchinson. Reissued by Verso. [Source](https://www.versobooks.com/products/738-the-lives-of-michel-foucault)<br>
+  <span class="reading-note">From <a href="#H07">H07</a> · Biographical reading in the linked Wikipedia bibliography, Macey 1993. Compare a biographer’s account of Foucault’s changing intellectual commitments with the institutional timeline.</span>
+
+- <a id="P15"></a>**[P15]** Bodin, J. (1576). Les six livres de la République. Paris. Foucault cites the 1577 edition. [Source](https://www.bnf.fr/fr/mediatheque/les-six-livres-de-la-republique-de-j-bodin)<br>
+  <span class="reading-note">From <a href="#H12">H12</a> · Interview footnote 2, Bodin, Paris 1577. Compare the authority to govern a territory with the means of moving people through it.</span>
+
+- <a id="P16"></a>**[P16]** Harley, J. B. (1988). Silences and secrecy: The hidden agenda of cartography in early modern Europe. Imago Mundi, 40(1), 57–76. [Source](https://doi.org/10.1080/03085698808592639)<br>
+  <span class="reading-note">From <a href="#H14">H14</a> · Wiley reprint 10.1002/9780470979587.ch8 bibliography, Harley 1988c. Identify what a mapmaker could deliberately withhold and what a later viewer can recover.</span>
+
+- <a id="P17"></a>**[P17]** Gregory, D. (1987). Postmodernism and the politics of social theory. Environment and Planning D: Society and Space, 5(3), 245–248. [Source](https://doi.org/10.1068/d050245)<br>
+  <span class="reading-note">From <a href="#H14">H14</a> · Wiley reprint 10.1002/9780470979587.ch8 bibliography, Gregory 1987. Consider the political consequences of choosing one spatial explanation of a city over another.</span>
+
+- <a id="P18"></a>**[P18]** Kain, R. J. P., &amp; Baigent, E. (1992). The Cadastral Map in the Service of the State: A History of Property Mapping. University of Chicago Press. [Source](https://doi.org/10.7208/chicago/9780226764634.001.0001)<br>
+  <span class="reading-note">From <a href="#H15">H15</a> · Crossref e_1_2_1_23_1. Compare the state’s need to identify taxable property with the surveyor’s choice of boundaries.</span>
+
+- <a id="P19"></a>**[P19]** Peluso, N. L. (1992). Rich Forests, Poor People: Resource Control and Resistance in Java. University of California Press. [Source](https://doi.org/10.1525/9780520915534)<br>
+  <span class="reading-note">From <a href="#H15">H15</a> · Crossref e_1_2_1_35_1. Compare forest access and local resistance in Java with the competing maps of Kalimantan.</span>
+
+- <a id="P20"></a>**[P20]** Smith, N. (1984). Uneven Development: Nature, Capital, and the Production of Space. Basil Blackwell. Third edition, University of Georgia Press, 2008. [Source](https://www.ugapress.org/9780820330990/uneven-development/)<br>
+  <span class="reading-note">From <a href="#H15">H15</a> · Crossref e_1_2_1_46_1. Ask how investment changes the value of particular urban districts or forest lands.</span>
+
+- <a id="P21"></a>**[P21]** England, K. V. L. (1994). Getting Personal: Reflexivity, Positionality, and Feminist Research. The Professional Geographer, 46(1), 80–89. [Source](https://doi.org/10.1111/j.0033-0124.1994.00080.x)<br>
+  <span class="reading-note">From <a href="#H16">H16</a> · Crossref atypb4. Ask how the researcher’s position influences who can challenge an interview question.</span>
+
+- <a id="P22"></a>**[P22]** González Casanova, P. (1965). Internal colonialism and national development. Studies in Comparative International Development, 1(4), 27–37. [Source](https://doi.org/10.1007/BF02800542)<br>
+  <span class="reading-note">From <a href="#H17">H17</a> · Crossref atypb1. Trace how colonial inequalities can persist inside a national development programme.</span>
+
+- <a id="P23"></a>**[P23]** Graham, M., &amp; Zook, M. (2013). Augmented Realities and Uneven Geographies: Exploring the Geolinguistic Contours of the Web. Environment and Planning A: Economy and Space, 45(1), 77–99. [Source](https://doi.org/10.1068/a44674)<br>
+  <span class="reading-note">From <a href="#H18">H18</a> · Crossref e_1_2_10_21_1. Compare what a place looks like online to readers who search in different languages.</span>
+
+- <a id="P24"></a>**[P24]** Kitchin, R., &amp; Dodge, M. (2007). Rethinking maps. Progress in Human Geography, 31(3), 331–344. [Source](https://doi.org/10.1177/0309132507077082)<br>
+  <span class="reading-note">From <a href="#H18">H18</a> · Crossref e_1_2_10_31_1. Follow how the meaning of a map changes with its users and display setting.</span>
+
+- <a id="P25"></a>**[P25]** Kitchin, R., &amp; Dodge, M. (2011). Code/Space: Software and Everyday Life. The MIT Press. [Source](https://doi.org/10.7551/mitpress/9780262042482.001.0001)<br>
+  <span class="reading-note">From <a href="#H18">H18</a> · Crossref e_1_2_10_32_1. Compare software that controls movement with the physical infrastructure that carries people.</span>
+
+- <a id="P26"></a>**[P26]** Kukutai, T., &amp; Walter, M. (2015). Recognition and indigenizing official statistics: Reflections from Aotearoa New Zealand and Australia. Statistical Journal of the IAOS, 31(2), 317–326. [Source](https://doi.org/10.3233/sji-150896)<br>
+  <span class="reading-note">From <a href="#H19">H19</a> · Crossref key20201104040024_B26. Ask what official statistics would count if Indigenous communities helped choose the categories.</span>
+
+- <a id="P27"></a>**[P27]** Tsosie, R. (1997). Indigenous Peoples' Claims to Cultural Property: A Legal Perspective. Museum Anthropology, 21(3), 5–11. [Source](https://doi.org/10.1525/mua.1997.21.3.5)<br>
+  <span class="reading-note">From <a href="#H19">H19</a> · Crossref key20201104040024_B54. Distinguish competing legal claims to cultural knowledge from a general permission to publish.</span>
+
+- <a id="P28"></a>**[P28]** Beinart, W. (2021). Restitution and Land Rights in the Eastern Cape: The Hlolweni, Mgungundlovu and Xolobeni Cases. Land, Law and Chiefs in Rural South Africa, 247–265. [Source](https://doi.org/10.18772/22021056796.18)<br>
+  <span class="reading-note">From <a href="#H20">H20</a> · Crossref e_1_3_4_16_1. Compare local histories of land restitution in the Eastern Cape with the territory shown on a digital map.</span>
+
+- <a id="P29"></a>**[P29]** Mbembe, A. (2003). Necropolitics. Public Culture, 15(1), 11–40. [Source](https://doi.org/10.1215/08992363-15-1-11)<br>
+  <span class="reading-note">From <a href="#H20">H20</a> · Crossref e_1_3_4_56_1. Ask how control over a territory can determine whose safety authorities protect.</span>
+
+- <a id="P30"></a>**[P30]** Isaacman, A., &amp; Isaacman, B. (2013). Dams, Displacement and the Delusion of Development. Ohio University Press. [Source](https://doi.org/10.1353/book.22451)<br>
+  <span class="reading-note">From <a href="#H22">H22</a> · Crossref S0021853714000395_ref12. Compare displacement around Mozambique’s Cahora Bassa dam with the different pressures on households in Cabo Delgado.</span>
+
+- <a id="P31"></a>**[P31]** Ferguson, J. (1990). The Anti-Politics Machine: “Development,” Depoliticization, and Bureaucratic Power in Lesotho. Cambridge University Press. University of Minnesota Press edition, 1994. [Source](https://www.upress.umn.edu/9781452965765/anti-politics-machine/)<br>
+  <span class="reading-note">From <a href="#H22">H22</a> · Crossref S0021853714000395_ref3. Examine how a project can expand administrative authority even if its stated development goals go unmet.</span>
+
+- <a id="P32"></a>**[P32]** Butler, D. L. (2001). Technogeopolitics and the struggle for control of world air routes, 1910–1928. Political Geography, 20(5), 635–658. [Source](https://doi.org/10.1016/S0962-6298%2801%2900006-3)<br>
+  <span class="reading-note">From <a href="#H27">H27</a> · Crossref bibr7-a3698. Compare the contest over air routes with military and commercial uses of railways.</span>
+
+- <a id="P33"></a>**[P33]** Graham, S. (1998). Spaces of Surveillant Simulation: New Technologies, Digital Representations, and Material Geographies. Environment and Planning D: Society and Space, 16(4), 483–504. [Source](https://doi.org/10.1068/d160483)<br>
+  <span class="reading-note">From <a href="#H27">H27</a> · Crossref bibr21-a3698. Trace how a digital representation can change who is visible to an observer.</span>
+
+- <a id="P34"></a>**[P34]** Graham, S., &amp; Wood, D. (2003). Digitizing Surveillance: Categorization, Space, Inequality. Critical Social Policy, 23(2), 227–248. [Source](https://doi.org/10.1177/0261018303023002006)<br>
+  <span class="reading-note">From <a href="#H27">H27</a> · Crossref bibr23-a3698. Follow the step from surveillance to categories that distribute opportunities unequally.</span>
+
+- <a id="P35"></a>**[P35]** Basta, L. A., Richmond, T. S., &amp; Wiebe, D. J. (2010). Neighborhoods, daily activities, and measuring health risks experienced in urban environments. Social Science &amp; Medicine, 71(11), 1943–1950. [Source](https://doi.org/10.1016/j.socscimed.2010.09.008)<br>
+  <span class="reading-note">From <a href="#H28">H28</a> · Crossref CIT0002. Compare an administrative neighbourhood with the places residents visit in a day.</span>
+
+- <a id="P36"></a>**[P36]** Diez-Roux, A. V. (1998). Bringing context back into epidemiology: variables and fallacies in multilevel analysis. American Journal of Public Health, 88(2), 216–222. [Source](https://doi.org/10.2105/AJPH.88.2.216)<br>
+  <span class="reading-note">From <a href="#H28">H28</a> · Crossref CIT0008. Test whether an association between areas can support a claim about individual residents.</span>
+
+- <a id="P37"></a>**[P37]** Fotheringham, A. S., &amp; Wong, D. W. S. (1991). The Modifiable Areal Unit Problem in Multivariate Statistical Analysis. Environment and Planning A: Economy and Space, 23(7), 1025–1044. [Source](https://doi.org/10.1068/a231025)<br>
+  <span class="reading-note">From <a href="#H28">H28</a> · Crossref CIT0013. Ask how a change in county boundaries could alter a pattern on the exhibit map.</span>
+
+- <a id="P38"></a>**[P38]** Kwan, M. P. (2009). From place-based to people-based exposure measures. Social Science &amp; Medicine, 69(9), 1311–1313. [Source](https://doi.org/10.1016/j.socscimed.2009.07.013)<br>
+  <span class="reading-note">From <a href="#H28">H28</a> · Crossref CIT0025. Compare residence with daily mobility when deciding whom a geographic indicator represents.</span>
+
+- <a id="P39"></a>**[P39]** Weiss, D. J. et al. (2018). A global map of travel time to cities to assess inequalities in accessibility in 2015. Nature, 553(7688), 333–336. [Source](https://doi.org/10.1038/nature25181)<br>
+  <span class="reading-note">From <a href="#H29">H29</a> · Crossref 1059_CR4. Compare travel time to urban centres with the more specific journeys needed to obtain health care.</span>
+
+- <a id="P40"></a>**[P40]** Thaddeus, S., &amp; Maine, D. (1994). Too far to walk: Maternal mortality in context. Social Science &amp; Medicine, 38(8), 1091–1110. [Source](https://doi.org/10.1016/0277-9536%2894%2990226-7)<br>
+  <span class="reading-note">From <a href="#H29">H29</a> · Crossref 1059_CR10. Distinguish delays in seeking, reaching and receiving care when assessing a new alert system.</span>
+
+- <a id="P41"></a>**[P41]** Gulliford, M. et al. (2002). What does 'access to health care' mean? Journal of Health Services Research &amp; Policy, 7(3), 186–188. [Source](https://doi.org/10.1258/135581902760082517)<br>
+  <span class="reading-note">From <a href="#H29">H29</a> · Crossref 1059_CR23. Distinguish the availability of a service from a household’s ability to use it.</span>
+
+- <a id="P42"></a>**[P42]** Goodchild, M. F. (2007). Citizens as sensors: the world of volunteered geography. GeoJournal, 69(4), 211–221. [Source](https://doi.org/10.1007/s10708-007-9111-y)<br>
+  <span class="reading-note">From <a href="#H29">H29</a> · Crossref 1059_CR29. Ask what recognition community contributors receive when their observations become map data.</span>
+
+- <a id="P43"></a>**[P43]** Evangelisti, S. (2007). Nuns: A History of Convent Life 1450–1700. Oxford University Press. [Source](https://doi.org/10.1093/oso/9780192804358.001.0001)<br>
+  <span class="reading-note">From <a href="#H30">H30</a> · Crossref ref10. Compare daily life inside the Goa convent with the histories of women’s religious communities elsewhere.</span>
+
+- <a id="P44"></a>**[P44]** Kinkaid, E. (2020). Re-encountering Lefebvre: Toward a critical phenomenology of social space. Environment and Planning D: Society and Space, 38(1), 167–186. [Source](https://doi.org/10.1177/0263775819854765)<br>
+  <span class="reading-note">From <a href="#H30">H30</a> · Crossref ref15. Read the convent through bodily experience as well as the formal design of a space.</span>
+
+- <a id="P45"></a>**[P45]** Oliveira, R. M. V. (2021). Cartas de freiras: Os dois lados de uma crise conventual na Goa setecentista. Prajna: Revista de Culturas Orientais, 1(1), 149–176. [Source](https://doi.org/10.56120/prco.v1i1.8)<br>
+  <span class="reading-note">From <a href="#H30">H30</a> · Crossref ref23, journal lists 2021 online. Compare the competing accounts preserved in the sisters’ letters during the Goa convent crisis.</span>
+
+- <a id="P46"></a>**[P46]** Alston, P. (1984). Conjuring Up New Human Rights: A Proposal For Quality Control. American Journal of International Law, 78(3), 607–621. [Source](https://doi.org/10.2307/2202599)<br>
+  <span class="reading-note">From <a href="#H34">H34</a> · Crossref p_1. Ask who can establish a new human rights claim and what evidence should justify it.</span>
+
+- <a id="P47"></a>**[P47]** Whitehead, M., Scott-Samuel, A., &amp; Dahlgren, G. (1998). Setting targets to address inequalities in health. The Lancet, 351(9111), 1279–1282. [Source](https://doi.org/10.1016/S0140-6736%2898%2903302-9)<br>
+  <span class="reading-note">From <a href="#H34">H34</a> · Crossref p_66. Compare success against a national health target with evidence that an inequality narrowed.</span>
+
+- <a id="P48"></a>**[P48]** Farmer, P. (1992). AIDS and Accusation: Haiti and the Geography of Blame. University of California Press. [Source](https://www.ucpress.edu/books/aids-and-accusation/paper)<br>
+  <span class="reading-note">From <a href="#H34">H34</a> · Crossref p_16. Compare how stigma enters a person’s experience of illness in Haiti and in India.</span>
+
+- <a id="P49"></a>**[P49]** Farmer, P. (1999). Infections and Inequalities: The Modern Plagues. University of California Press. [Source](https://www.ucpress.edu/books/infections-and-inequalities/paper)<br>
+  <span class="reading-note">From <a href="#H34">H34</a> · Crossref p_19. Trace how the availability of a treatment can diverge from a household’s ability to obtain it.</span>
+
+### Digital systems, data and work
+
+- <a id="D01"></a>**[D01]** Obermeyer, N. J. (1998). The Evolution of Public Participation GIS. Cartography and Geographic Information Systems, 25(2), 65–66. [Source](https://doi.org/10.1559/152304098782594599)<br>
+  <span class="reading-note">From <a href="#I01">I01</a> · Reference 25. Trace the shift from consulting residents to giving them a role in making geographic information.</span>
+
+- <a id="D02"></a>**[D02]** Klare, B. F., Burge, M. J., Klontz, J. C., Vorder Bruegge, R. W., &amp; Jain, A. K. (2012). Face Recognition Performance: Role of Demographic Information. IEEE Transactions on Information Forensics and Security, 7(6), 1789–1801. [Source](https://doi.org/10.1109/TIFS.2012.2214212)<br>
+  <span class="reading-note">From <a href="#I02">I02</a> · References, Klare et al. (2012), PDF p. 14. A face recognition study provides a comparison for subgroup gaps in classification accuracy.</span>
+
+- <a id="D03"></a>**[D03]** Angwin, J., Larson, J., Mattu, S., &amp; Kirchner, L. (2016, May 23). Machine Bias. ProPublica. [Source](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)<br>
+  <span class="reading-note">From <a href="#I02">I02</a> · References, Angwin et al. (2016), PDF p. 13. Compare how commercial classifiers and court risk scores distribute errors across groups.</span>
+
+- <a id="D04"></a>**[D04]** Alsan, M., Garrick, O., &amp; Graziani, G. (2018). Does Diversity Matter for Health? Experimental Evidence from Oakland. National Bureau of Economic Research, Working Paper 24787. [Source](https://doi.org/10.3386/w24787)<br>
+  <span class="reading-note">From <a href="#I03">I03</a> · Crossref reference key e_1_3_2_33_2. The Oakland experiment offers a way to study how the relationship between a clinician and a patient affects care.</span>
+
+- <a id="D05"></a>**[D05]** Passi, S., &amp; Barocas, S. (2019). Problem Formulation and Fairness. Proceedings of the Conference on Fairness, Accountability, and Transparency, 39–48. [Source](https://doi.org/10.1145/3287560.3287567)<br>
+  <span class="reading-note">From <a href="#I03">I03</a> · Crossref reference key e_1_3_2_39_2 (preprint, published version linked). Examine who chooses the outcome a model predicts and who can challenge that choice.</span>
+
+- <a id="D06"></a>**[D06]** Pires, T., Schlinger, E., &amp; Garrette, D. (2019). How Multilingual is Multilingual BERT? Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 4996–5001. [Source](https://doi.org/10.18653/v1/p19-1493)<br>
+  <span class="reading-note">From <a href="#I04">I04</a> · References, Pires et al. (2019), p. 6291. A multilingual benchmark helps test whether a shared model works equally well across languages.</span>
+
+- <a id="D07"></a>**[D07]** de Brauw, A., Gilligan, D. O., Hoddinott, J., &amp; Roy, S. (2014). The Impact of Bolsa Família on Women’s Decision-Making Power. World Development, 59, 487–504. [Source](https://doi.org/10.1016/j.worlddev.2013.02.003)<br>
+  <span class="reading-note">From <a href="#I05">I05</a> · References, de Brauw et al. (2014), p. 30. Brazil’s transfer programme raises a second question about household authority after money reaches a recipient.</span>
+
+- <a id="D08"></a>**[D08]** Aiken, E. L., Thakur, V., &amp; Blumenstock, J. E. (2021). Phone Sharing and Cash Transfers in Togo: Quantitative Evidence from Mobile Phone Data. arXiv, 2111.00175. [Source](https://arxiv.org/abs/2111.00175)<br>
+  <span class="reading-note">From <a href="#I05">I05</a> · References, Aiken et al. (2021), p. 30. Phone sharing in Togo complicates the assumption that each device identifies one person entitled to support.</span>
+
+- <a id="D09"></a>**[D09]** Jean, N., Burke, M., Xie, M., Davis, W. M., Lobell, D. B., &amp; Ermon, S. (2016). Combining satellite imagery and machine learning to predict poverty. Science, 353(6301), 790–794. [Source](https://doi.org/10.1126/science.aaf7894)<br>
+  <span class="reading-note">From <a href="#I06">I06</a> · Crossref reference key 4484_CR12. Compare what a satellite proxy for poverty makes visible with what an administrative survey records.</span>
+
+- <a id="D10"></a>**[D10]** Blumenstock, J., Cadamuro, G., &amp; On, R. (2015). Predicting poverty and wealth from mobile phone metadata. Science, 350(6264), 1073–1076. [Source](https://doi.org/10.1126/science.aac4420)<br>
+  <span class="reading-note">From <a href="#I06">I06</a> · Crossref reference key 4484_CR17. Examine how the authors check phone-based predictions against independent measures of household resources.</span>
+
+- <a id="D11"></a>**[D11]** Alderman, H. (2002). Do local officials know something we don’t? Decentralization of targeted transfers in Albania. Journal of Public Economics, 83(3), 375–404. [Source](https://doi.org/10.1016/s0047-2727%2800%2900145-6)<br>
+  <span class="reading-note">From <a href="#I06">I06</a> · Crossref reference key 4484_CR23. A study of local discretion in transfer allocation asks when district officials know more than a central office.</span>
+
+- <a id="D12"></a>**[D12]** Alatas, V., Banerjee, A., Hanna, R., Olken, B. A., &amp; Tobias, J. (2012). Targeting the Poor: Evidence from a Field Experiment in Indonesia. American Economic Review, 102(4), 1206–1240. [Source](https://doi.org/10.1257/aer.102.4.1206)<br>
+  <span class="reading-note">From <a href="#I06">I06</a> · Crossref reference key 4484_CR25. The Indonesian field experiment compares community selection with formal rules for identifying poverty.</span>
+
+- <a id="D13"></a>**[D13]** Brown, C., Ravallion, M., &amp; van de Walle, D. (2018). A poor means test? Econometric targeting in Africa. Journal of Development Economics, 134, 109–124. [Source](https://doi.org/10.1016/j.jdeveco.2018.05.004)<br>
+  <span class="reading-note">From <a href="#I06">I06</a> · Crossref reference key 4484_CR27. Compare the families an econometric means test misses with those excluded by a phone requirement.</span>
+
+- <a id="D14"></a>**[D14]** de Montjoye, Y. A., Hidalgo, C. A., Verleysen, M., &amp; Blondel, V. D. (2013). Unique in the Crowd: The privacy bounds of human mobility. Scientific Reports, 3(1), 1376. [Source](https://doi.org/10.1038/srep01376)<br>
+  <span class="reading-note">From <a href="#I06">I06</a> · Crossref reference key 4484_CR37. Mobility records raise privacy risks even when analysts remove names before sharing data.</span>
+
+- <a id="D15"></a>**[D15]** Abebe, R., et al. (2021). Narratives and Counternarratives on Data Sharing in Africa. Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency, 329–341. [Source](https://doi.org/10.1145/3442188.3445897)<br>
+  <span class="reading-note">From <a href="#I06">I06</a> · Crossref reference key 4484_CR40. Compare competing arguments for data sharing in Africa and ask who sets the terms of reuse.</span>
+
+- <a id="D16"></a>**[D16]** Aiken, E. L., Bedoya, G., Blumenstock, J. E., &amp; Coville, A. (2023). Program targeting with machine learning and mobile phone data: Evidence from an anti-poverty intervention in Afghanistan. Journal of Development Economics, 161, 103016. [Source](https://doi.org/10.1016/j.jdeveco.2022.103016)<br>
+  <span class="reading-note">From <a href="#I07">I07</a> · Crossref reference key 10.1016/j.jdeveco.2025.103477_b1. An anti-poverty programme in Afghanistan offers a second setting for testing phone-based targeting.</span>
+
+- <a id="D17"></a>**[D17]** Barriga-Cabanillas, O., Blumenstock, J. E., Lybbert, T. J., &amp; Putman, D. S. (2025). Probing the limits of mobile phone metadata for poverty prediction and impact evaluation. Journal of Development Economics, 174, 103462. [Source](https://doi.org/10.1016/j.jdeveco.2025.103462)<br>
+  <span class="reading-note">From <a href="#I07">I07</a> · Crossref reference key 10.1016/j.jdeveco.2025.103477_b10. Compare using phone data to estimate poverty at one point in time with using them to detect a later change.</span>
+
+- <a id="D18"></a>**[D18]** Hjelm, L., Mathiassen, A., &amp; Wadhwa, A. (2016). Measuring Poverty for Food Security Analysis: Consumption Versus Asset-Based Approaches. Food and Nutrition Bulletin, 37(3), 275–289. [Source](https://doi.org/10.1177/0379572116653509)<br>
+  <span class="reading-note">From <a href="#I07">I07</a> · Crossref reference key 10.1016/j.jdeveco.2025.103477_b27. Compare food security estimates based on consumption with estimates based on assets.</span>
+
+- <a id="D19"></a>**[D19]** Tadesse, G., Abate, G. T., &amp; Zewdie, T. (2020). Biases in self-reported food insecurity measurement: A list experiment approach. Food Policy, 92, 101862. [Source](https://doi.org/10.1016/j.foodpol.2020.101862)<br>
+  <span class="reading-note">From <a href="#I07">I07</a> · Crossref reference key 10.1016/j.jdeveco.2025.103477_b38. A list experiment highlights how the wording and setting of food security questions can affect responses.</span>
+
+- <a id="D20"></a>**[D20]** Bhatt, M., Guryan, J., Khan, S., LaForest-Tucker, M., &amp; Mishra, B. (2024). Can Technology Facilitate Scale? Evidence from a Randomized Evaluation of High Dosage Tutoring. National Bureau of Economic Research, Working Paper 32510. [Source](https://doi.org/10.3386/w32510)<br>
+  <span class="reading-note">From <a href="#I08">I08</a> · References, Bhatt et al. (2024), p. 24. Compare proposals to expand tutoring with the amount of individual attention that students actually receive.</span>
+
+- <a id="D21"></a>**[D21]** Banerjee, A., Banerji, R., Duflo, E., Glennerster, R., &amp; Khemani, S. (2008). Pitfalls of Participatory Programs: Evidence From a Randomized Evaluation in Education in India. National Bureau of Economic Research, Working Paper 14311. [Source](https://doi.org/10.3386/w14311)<br>
+  <span class="reading-note">From <a href="#I08">I08</a> · References, Banerjee et al. (2008), p. 24. The Indian experiment asks what prevents participation in decisions about local schooling.</span>
+
+- <a id="D22"></a>**[D22]** Angrist, N., Evans, D. K., Filmer, D., Glennerster, R., Rogers, H., &amp; Sabarwal, S. (2025). How to improve education outcomes most efficiently? A review of the evidence using a unified metric. Journal of Development Economics, 172, 103382. [Source](https://doi.org/10.1016/j.jdeveco.2024.103382)<br>
+  <span class="reading-note">From <a href="#I08">I08</a> · References, Angrist et al. (2025), p. 24. A common outcome measure helps compare AI tutoring with other investments in learning.</span>
+
+- <a id="D23"></a>**[D23]** Costanza-Chock, S. (2018). Design Justice, A.I., and Escape from the Matrix of Domination. Journal of Design and Science. [Source](https://doi.org/10.21428/96c8d426)<br>
+  <span class="reading-note">From <a href="#I09">I09</a> · Crossref reference key 405_CR32. Design justice asks which people have authority to change an exclusionary process.</span>
+
+- <a id="D24"></a>**[D24]** Couldry, N., &amp; Mejias, U. A. (2019). Data Colonialism: Rethinking Big Data’s Relation to the Contemporary Subject. Television &amp; New Media, 20(4), 336–349. [Source](https://doi.org/10.1177/1527476418796632)<br>
+  <span class="reading-note">From <a href="#I09">I09</a> · Crossref reference key 405_CR34. Compare routine collection of personal data with earlier systems for making populations visible to authorities.</span>
+
+- <a id="D25"></a>**[D25]** D'Ignazio, C., &amp; Klein, L. F. (2020). Data Feminism. The MIT Press. [Source](https://doi.org/10.7551/mitpress/11805.001.0001)<br>
+  <span class="reading-note">From <a href="#I09">I09</a> · Crossref reference key 405_CR37. Examine how the choice of categories and the work behind a chart affect whose experience it represents.</span>
+
+- <a id="D26"></a>**[D26]** Forsythe, D. E. (1993). Engineering Knowledge: The Construction of Knowledge in Artificial Intelligence. Social Studies of Science, 23(3), 445–477. [Source](https://doi.org/10.1177/0306312793023003002)<br>
+  <span class="reading-note">From <a href="#I09">I09</a> · Crossref reference key 405_CR58. An ethnography of AI work asks how professional routines determine what counts as knowledge.</span>
+
+- <a id="D27"></a>**[D27]** Keyes, O. (2018). The Misgendering Machines: Trans/HCI Implications of Automatic Gender Recognition. Proceedings of the ACM on Human-Computer Interaction, 2(CSCW), 1–22. [Source](https://doi.org/10.1145/3274357)<br>
+  <span class="reading-note">From <a href="#I09">I09</a> · Crossref reference key 405_CR93. Ask whose identity a classification scheme can misrepresent even when it matches the benchmark label.</span>
+
+- <a id="D28"></a>**[D28]** Milan, S., &amp; Treré, E. (2019). Big Data from the South(s): Beyond Data Universalism. Television &amp; New Media, 20(4), 319–335. [Source](https://doi.org/10.1177/1527476419837739)<br>
+  <span class="reading-note">From <a href="#I09">I09</a> · Crossref reference key 405_CR112. Compare locally grounded accounts of data with claims that a single framework travels across all settings.</span>
+
+- <a id="D29"></a>**[D29]** Ricaurte, P. (2019). Data Epistemologies, The Coloniality of Power, and Resistance. Television &amp; New Media, 20(4), 350–365. [Source](https://doi.org/10.1177/1527476419831640)<br>
+  <span class="reading-note">From <a href="#I09">I09</a> · Crossref reference key 405_CR138. Data politics offers a contemporary comparison for disputes about which forms of local knowledge count.</span>
+
+- <a id="D30"></a>**[D30]** Selbst, A. D., boyd, d., Friedler, S. A., Venkatasubramanian, S., &amp; Vertesi, J. (2019). Fairness and Abstraction in Sociotechnical Systems. Proceedings of the Conference on Fairness, Accountability, and Transparency, 59–68. [Source](https://doi.org/10.1145/3287560.3287598)<br>
+  <span class="reading-note">From <a href="#I09">I09</a> · Crossref reference key 405_CR147. Examine which institutional decisions disappear when analysts reduce fairness to a mathematical property.</span>
+
+- <a id="D31"></a>**[D31]** O'Meally, S. (2014). The Contradictions of Pro‐poor Participation and Empowerment: The World Bank in East Africa. Development and Change, 45(6), 1248–1283. [Source](https://doi.org/10.1111/dech.12126)<br>
+  <span class="reading-note">From <a href="#I10">I10</a> · Crossref reference key e_1_2_8_31_1. Participation in development projects can mean different things to administrators and the people making claims on them.</span>
+
+- <a id="D32"></a>**[D32]** Czernich, N., Falck, O., Kretschmer, T., &amp; Woessmann, L. (2011). Broadband Infrastructure and Economic Growth. The Economic Journal, 121(552), 505–532. [Source](https://doi.org/10.1111/j.1468-0297.2011.02420.x)<br>
+  <span class="reading-note">From <a href="#I11">I11</a> · Crossref reference key 10.1016/j.worlddev.2025.107260_bib0050. Compare investments in broadband infrastructure with estimates of their economic consequences.</span>
+
+- <a id="D33"></a>**[D33]** Aghion, P., Bunel, S., Jaravel, X., Mikaelsen, T., Roulet, A., &amp; Søgaard, J. (2025). How Different Uses of AI Shape Labor Demand: Evidence from France. AEA Papers and Proceedings, 115, 62–67. [Source](https://doi.org/10.1257/pandp.20251047)<br>
+  <span class="reading-note">From <a href="#I12">I12</a> · Reference 39, p. 31. Evidence from France distinguishes different uses of AI when examining changes in labour demand.</span>
+
+- <a id="D34"></a>**[D34]** Eurostat. (2026). Digitalisation in Europe – 2026 edition. European Commission. [Source](https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026)<br>
+  <span class="reading-note">From <a href="#I13">I13</a> · For more information, link to Digitalisation in Europe. Compare the populations and time periods behind European indicators of digital participation.</span>
+
+- <a id="D35"></a>**[D35]** Anwar, M. A., &amp; Graham, M. (2020). Digital labour at economic margins: African workers and the global information economy. Review of African Political Economy, 47(163), 95–105. [Source](https://doi.org/10.1080/03056244.2020.1728243)<br>
+  <span class="reading-note">From <a href="#I14">I14</a> · Crossref reference key 1824_CR3. Accounts from African digital workers put pay and bargaining power alongside promises of remote work.</span>
+
+- <a id="D36"></a>**[D36]** Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., &amp; Crawford, K. (2018, revised 2021). Datasheets for Datasets. arXiv, 1803.09010. [Source](https://arxiv.org/abs/1803.09010)<br>
+  <span class="reading-note">From <a href="#I14">I14</a> · Crossref reference key 1824_CR23. Dataset documentation can identify who collected and labelled the material that a benchmark relies on.</span>
+
+- <a id="D37"></a>**[D37]** Stokes, K., &amp; De Coss-Corzo, A. (2023). Doing the work: Locating labour in infrastructural geography. Progress in Human Geography, 47(3), 427–446. [Source](https://doi.org/10.1177/03091325231174186)<br>
+  <span class="reading-note">From <a href="#I14">I14</a> · Crossref reference key 1824_CR62. An infrastructure geography of labour asks whose daily maintenance work keeps a network operating.</span>
+
+- <a id="D38"></a>**[D38]** Seyyed-Kalantari, L., Zhang, H., McDermott, M. B. A., Chen, I. Y., &amp; Ghassemi, M. (2021). Underdiagnosis bias of artificial intelligence algorithms applied to chest radiographs in under-served patient populations. Nature Medicine, 27(12), 2176–2182. [Source](https://doi.org/10.1038/s41591-021-01595-0)<br>
+  <span class="reading-note">From <a href="#I15">I15</a> · Crossref reference key 51714_CR12. A medical imaging study offers a separate test of unequal errors in clinical algorithms.</span>
+
+- <a id="D39"></a>**[D39]** André, C., Bétin, M., Gal, P., &amp; Peltier, P. (2025). Developments in Artificial Intelligence markets: New indicators based on model characteristics, prices and providers. OECD Artificial Intelligence Papers, 37. [Source](https://doi.org/10.1787/9302bf46-en)<br>
+  <span class="reading-note">From <a href="#I16">I16</a> · Reference 11, p. 32. Compare the location of cloud infrastructure with the prices and market structure of model provision.</span>
+
+- <a id="D40"></a>**[D40]** Mytton, D. (2021). Data centre water consumption. npj Clean Water, 4(1), 11. [Source](https://doi.org/10.1038/s41545-021-00101-w)<br>
+  <span class="reading-note">From <a href="#I17">I17</a> · Crossref reference key 1681_CR17. Consider where data centres draw water when assessing the local costs of computing.</span>
+
+- <a id="D41"></a>**[D41]** Masanet, E., Shehabi, A., Lei, N., Smith, S., &amp; Koomey, J. (2020). Recalibrating global data center energy-use estimates. Science, 367(6481), 984–986. [Source](https://doi.org/10.1126/science.aba3758)<br>
+  <span class="reading-note">From <a href="#I17">I17</a> · Crossref reference key 1681_CR20. Compare changes in computing activity with the energy use of the infrastructure supplying it.</span>
+
+- <a id="D42"></a>**[D42]** Ipsos. (2025). Ipsos AI Monitor 2025. Ipsos. [Source](https://www.ipsos.com/sites/default/files/ct/publication/documents/2025-06/Ipsos-AI-Monitor-2025.pdf)<br>
+  <span class="reading-note">From <a href="#I18">I18</a> · Link to Ipsos global survey. Distinguish public expectations about the economy from reported personal use of AI.</span>
+
+- <a id="D43"></a>**[D43]** Misra, A., Wang, J., McCullers, S., White, K., &amp; Lavista Ferres, J. (2025). Measuring AI Diffusion: A Population-Normalized Metric for Tracking Global AI Usage. arXiv, 2511.02781. [Source](https://arxiv.org/abs/2511.02781)<br>
+  <span class="reading-note">From <a href="#I19">I19</a> · Reference 1, p. 12. The technical paper explains how usage records become estimates of the share of a country’s population using AI.</span>
+
+- <a id="D44"></a>**[D44]** Akinyemi, J. O., Mobolaji, A. M., Odusanya, O. A., &amp; Olumomi, E. A. (2025). Assessment of Anthropogenic Activities in Oyan Dam: Implication for Irrigation Agriculture. IOP Conference Series: Earth and Environmental Science, 1492(1), 012039. [Source](https://doi.org/10.1088/1755-1315/1492/1/012039)<br>
+  <span class="reading-note">From <a href="#I20">I20</a> · Link on local uses of river water. Local research on irrigation and livelihoods gives context for reading a photograph of a waterway in Ogun State.</span>
+
+- <a id="D45"></a>**[D45]** Ngepah, N., Saba, C. S., Mouteyica, A. E. N., &amp; Ohonba, A. (2025). The impact of artificial intelligence (AI) on maternal mortality: evidence from global, developed and developing countries. Globalization and Health, 21(1), 41. [Source](https://doi.org/10.1186/s12992-025-01135-2)<br>
+  <span class="reading-note">From <a href="#I21">I21</a> · Link on cross-country panel data. Compare cross-country associations with the evidence needed to evaluate one maternity ward’s experience.</span>
+
+- <a id="D46"></a>**[D46]** Smith, H., Ameh, C., Roos, N., Mathai, M., &amp; van den Broek, N. (2017). Implementing maternal death surveillance and response: a review of lessons from country case studies. BMC Pregnancy and Childbirth, 17(1), 233. [Source](https://doi.org/10.1186/s12884-017-1405-6)<br>
+  <span class="reading-note">From <a href="#I22">I22</a> · Reference 11. Compare organizational obstacles to acting on audit findings across country case studies.</span>
+
+### Aid, conflict and service delivery
+
+- <a id="E01"></a>**[E01]** Chichava, S. (2020). Os primeiros sinais do “Al Shabaab” em Cabo Delgado: algumas histórias de Macomia e Ancuabe. IDeIAS 129, Instituto de Estudos Sociais e Económicos. [Source](https://www.iese.ac.mz/ideias-no-129/)<br>
+  <span class="reading-note">From <a href="#A01">A01</a> · Bibliography, p. 54. Compare accounts from Macomia and Ancuabe with the date usually chosen for the beginning of the insurgency.</span>
+
+- <a id="E02"></a>**[E02]** Habibe, S., Forquilha, S., &amp; Pereira, J. (2019). Islamic Radicalization in Northern Mozambique: The Case of Mocímboa da Praia. Cadernos IESE 17, Instituto de Estudos Sociais e Económicos. [Source](https://www.iese.ac.mz/cadernos-17-eng/)<br>
+  <span class="reading-note">From <a href="#A01">A01</a> · Bibliography, p. 54. Use a local study published before the 2025 cuts to identify earlier disputes and avoid attributing the whole conflict to funding changes.</span>
+
+- <a id="E03"></a>**[E03]** Declich, F. (2013). Transmission of Muslim practices and women's agency in Ibo Island and Pemba (Mozambique). Journal of Eastern African Studies, 7(4), 588–606. [Source](https://doi.org/10.1080/17531055.2013.842369)<br>
+  <span class="reading-note">From <a href="#A02">A02</a> · Crossref reference CIT0006. Consider how women transmit religious knowledge across two northern Mozambican communities before generalizing from accounts of armed groups.</span>
+
+- <a id="E04"></a>**[E04]** Gesicho, M. B., Were, M. C., &amp; Babic, A. (2020). Data cleaning process for HIV-indicator data extracted from DHIS2 national reporting system: a case study of Kenya. BMC Medical Informatics and Decision Making, 20, 293. [Source](https://pubmed.ncbi.nlm.nih.gov/33187520/)<br>
+  <span class="reading-note">From <a href="#A04">A04</a> · Europe PMC, cited order 4. Use the Kenyan case to decide how to flag gaps and anomalies before comparing two provinces.</span>
+
+- <a id="E05"></a>**[E05]** Phillips, T. K., Orrell, C., Brittain, K., Zerbe, A., Abrams, E. J., &amp; Myer, L. (2020). Measuring retention in HIV care: the impact of data sources and definitions using routine data. AIDS, 34(5), 749–759. [Source](https://pubmed.ncbi.nlm.nih.gov/32004202/)<br>
+  <span class="reading-note">From <a href="#A04">A04</a> · Europe PMC, cited order 5. Trace how different definitions of retention could change the interpretation of a decline at one reporting site.</span>
+
+- <a id="E06"></a>**[E06]** USAID Office of Inspector General. (2026, July). Key Observations: Disposing of Assets for Foreign Assistance Awards. Report 4-000-26-001-A. [Source](https://oig.usaid.gov/node/8177)<br>
+  <span class="reading-note">From <a href="#A05">A05</a> · Report, Closing Awards, PDF p. 22. Check who inherits equipment when an award closes and whether the successor can use it to keep services running.</span>
+
+- <a id="E07"></a>**[E07]** Médecins Sans Frontières. (2025, July 16). Access to healthcare is being compromised by violence in Cabo Delgado. Press release. [Source](https://www.msf.org/access-healthcare-being-compromised-violence-cabo-delgado-mozambique)<br>
+  <span class="reading-note">From <a href="#A08">A08</a> · Cabo Delgado Armed Conflict, paragraph 1. Compare the timing of interruptions linked to insecurity with the timing of cuts in funding.</span>
+
+- <a id="E08"></a>**[E08]** UNICEF. (2025, June 27). Mozambique Humanitarian Situation Report No. 5: May 2025. [Source](https://www.unicef.org/media/172981/file/UNICEF%20Mozambique%20Humanitarian%20Situation%20Report%20No.%205,%20%20May%202025.pdf)<br>
+  <span class="reading-note">From <a href="#A08">A08</a> · Cabo Delgado Armed Conflict, paragraph 2. Compare the needs of displaced children with the services available to households in May.</span>
+
+- <a id="E09"></a>**[E09]** Integrated Food Security Phase Classification. (2026, September 9). Mozambique: Acute Food Insecurity Situation for July–September 2026 and Projection for October 2026–March 2027. [Source](https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165444/?iso3=MOZ)<br>
+  <span class="reading-note">From <a href="#A10">A10</a> · September IPC analysis cited with the 1.84 million figure. Distinguish the 46-district assessment from the lean-season projection before comparing either figure with the size of a food grant.</span>
+
+- <a id="E10"></a>**[E10]** Addison, T., &amp; McGillivray, M. (2004). Aid to conflict‐affected countries: lessons for donors. Conflict, Security &amp; Development, 4(3), 347–367. [Source](https://doi.org/10.1080/1467880042000319926)<br>
+  <span class="reading-note">From <a href="#A11">A11</a> · Crossref reference 377_CR1. Ask which lessons for donors in conflict zones would apply when a new food grant replaces only part of a shortfall.</span>
+
+- <a id="E11"></a>**[E11]** Böhnke, J. R., &amp; Zürcher, C. (2013). Aid, minds and hearts: The impact of aid in conflict zones. Conflict Management and Peace Science, 30(5), 411–432. [Source](https://doi.org/10.1177/0738894213499486)<br>
+  <span class="reading-note">From <a href="#A11">A11</a> · Crossref reference 377_CR14. Compare public attitudes toward aid in conflict zones with national surveys of opinion about the United States.</span>
+
+- <a id="E12"></a>**[E12]** Jablonski, R. S. (2014). How Aid Targets Votes: The Impact of Electoral Incentives on Foreign Aid Distribution. World Politics, 66(2), 293–330. [Source](https://doi.org/10.1017/s0043887114000045)<br>
+  <span class="reading-note">From <a href="#A11">A11</a> · Crossref reference 377_CR46. Compare electoral incentives for distributing aid with a rule based on measured need.</span>
+
+- <a id="E13"></a>**[E13]** Nunn, N., &amp; Qian, N. (2014). US Food Aid and Civil Conflict. American Economic Review, 104(6), 1630–1666. [Source](https://doi.org/10.1257/aer.104.6.1630)<br>
+  <span class="reading-note">From <a href="#A11">A11</a> · Crossref reference 377_CR60. Ask what comparison could separate a change in food aid from a simultaneous change in violence.</span>
+
+- <a id="E14"></a>**[E14]** Saito, S., et al. (2025). Effects of Stop‐Work orders on HIV testing, treatment and programmes for prevention of vertical transmission in four sub‐Saharan African countries. Journal of the International AIDS Society, 28(9), e70034. [Source](https://doi.org/10.1002/jia2.70034)<br>
+  <span class="reading-note">From <a href="#A12">A12</a> · Crossref reference key bib9. Compare changes in HIV testing with changes in treatment and maternal services across four countries.</span>
+
+- <a id="E15"></a>**[E15]** Lankiewicz, E., et al. (2025). Early impacts of the PEPFAR stop‐work order: a rapid assessment. Journal of the International AIDS Society, 28(2), e26423. [Source](https://doi.org/10.1002/jia2.26423)<br>
+  <span class="reading-note">From <a href="#A12">A12</a> · Crossref reference key bib17. Compare an early rapid assessment with the later partner survey and examine which organizations could respond at each point.</span>
+
+- <a id="E16"></a>**[E16]** Mujugira, A., Muwonge, T., Aliganyira, B., &amp; Okoboi, S. (2024). Uganda's Anti‐Homosexuality Act undermines public health. Journal of the International AIDS Society, 27(5), e26259. [Source](https://doi.org/10.1002/jia2.26259)<br>
+  <span class="reading-note">From <a href="#A12">A12</a> · Crossref reference key bib21. Investigate how legal restrictions could limit access to services even where funding remains available.</span>
+
+- <a id="E17"></a>**[E17]** Keats, E. C., et al. (2021). Effective interventions to address maternal and child malnutrition: an update of the evidence. The Lancet Child &amp; Adolescent Health, 5(5), 367–384. [Source](https://doi.org/10.1016/s2352-4642%2820%2930274-1)<br>
+  <span class="reading-note">From <a href="#A13">A13</a> · Crossref reference key bib37. Distinguish the number of food deliveries from evidence that a nutrition programme reaches mothers and children.</span>
+
+- <a id="E18"></a>**[E18]** Osendarp, S., Ruel, M., Udomkesmalee, E., Tessema, M., &amp; Haddad, L. (2025). The full lethal impact of massive cuts to international food aid. Nature, 640(8057), 35–37. [Source](https://doi.org/10.1038/d41586-025-00898-3)<br>
+  <span class="reading-note">From <a href="#A13">A13</a> · Crossref reference key bib41. Examine which assumptions connect international food funding cuts to projected loss of life.</span>
+
+- <a id="E19"></a>**[E19]** Bleaney, M., &amp; Dimico, A. (2011). How different are the correlates of onset and continuation of civil wars? Journal of Peace Research, 48(2), 145–155. [Source](https://doi.org/10.1177/0022343310394697)<br>
+  <span class="reading-note">From <a href="#A14">A14</a> · Crossref reference 2023071416251512000_bib16. Distinguish factors associated with the start of conflict from those associated with its continuation.</span>
+
+- <a id="E20"></a>**[E20]** Crost, B., Felter, J., &amp; Johnston, P. (2014). Aid Under Fire: Development Projects and Civil Conflict. American Economic Review, 104(6), 1833–1856. [Source](https://doi.org/10.1257/aer.104.6.1833)<br>
+  <span class="reading-note">From <a href="#A14">A14</a> · Crossref reference 2023071416251512000_bib28. Examine whether the timing of a development project can itself influence the local pattern of violence.</span>
+
+- <a id="E21"></a>**[E21]** Findley, M. G. (2018). Does Foreign Aid Build Peace? Annual Review of Political Science, 21(1), 359–384. [Source](https://doi.org/10.1146/annurev-polisci-041916-015516)<br>
+  <span class="reading-note">From <a href="#A14">A14</a> · Crossref reference 2023071416251512000_bib34. Compare definitions of peace before treating a reduction in recorded clashes as lasting stability.</span>
+
+- <a id="E22"></a>**[E22]** Zürcher, C. (2017). What Do We (Not) Know About Development Aid and Violence? A Systematic Review. World Development, 98, 506–522. [Source](https://doi.org/10.1016/j.worlddev.2017.05.013)<br>
+  <span class="reading-note">From <a href="#A14">A14</a> · Crossref reference 2023071416251512000_bib81. Use this systematic review to ask when effects estimated for one type of aid could extend to another.</span>
+
+- <a id="E23"></a>**[E23]** Frontline AIDS &amp; Mozambican civil society partners. (2025). At a crossroads: Responding to a new AIDS emergency in Mozambique. National report. [Source](https://frontlineaids.org/wp-content/uploads/2025/11/MOZAMBIQUE-Accountability-report-2025_FINAL_DIGITAL.pdf)<br>
+  <span class="reading-note">From <a href="#A15">A15</a> · Frontline AIDS submission, p. 35, national reports. Compare the community account of services in Mozambique with the counts produced by facilities that continued to report.</span>
+
+- <a id="E24"></a>**[E24]** Premand, P., &amp; Rohner, D. (2024). Cash and Conflict: Large-Scale Experimental Evidence from Niger. American Economic Review: Insights, 6(1), 137–153. [Source](https://doi.org/10.1257/aeri.20230069)<br>
+  <span class="reading-note">From <a href="#A18">A18</a> · Crossref reference e_1_3_2_14_2. Compare evidence from a cash transfer experiment in Niger with the way Togo selected households.</span>
+
+- <a id="E25"></a>**[E25]** Raleigh, C., Kishi, R., &amp; Linke, A. (2023). Political instability patterns are obscured by conflict dataset scope conditions, sources, and coding choices. Humanities and Social Sciences Communications, 10(1), 74. [Source](https://doi.org/10.1057/s41599-023-01559-4)<br>
+  <span class="reading-note">From <a href="#A18">A18</a> · Crossref reference e_1_3_2_23_2. Check which types of events and reporting sources a conflict database omits.</span>
+
+- <a id="E26"></a>**[E26]** Althaus, S., Peyton, B., &amp; Shalmon, D. (2022). A Total Error Approach for Validating Event Data. American Behavioral Scientist, 66(5), 603–624. [Source](https://doi.org/10.1177/00027642211021635)<br>
+  <span class="reading-note">From <a href="#A18">A18</a> · Crossref reference e_1_3_2_54_2. Identify reporting and classification errors that could distort a before-and-after comparison of conflict events.</span>
+
+- <a id="E27"></a>**[E27]** Cruzatti C., J., Dreher, A., &amp; Matzat, J. (2023). Chinese aid and health at the country and local level. World Development, 167, 106214. [Source](https://doi.org/10.1016/j.worlddev.2023.106214)<br>
+  <span class="reading-note">From <a href="#A18">A18</a> · Crossref reference e_1_3_2_55_2. Compare national and local estimates of health effects from Chinese assistance before choosing how to assess another donor.</span>
+
+- <a id="E28"></a>**[E28]** Bharali, I., Mao, W., Huffstetler, H., Hoole, A., Perera, P., &amp; Ogbuoji, O. (2020). Perspectives on transitions away from donor assistance for health: a discrete choices experiment in Sri Lanka. The Lancet Global Health, 8, S25. [Source](https://doi.org/10.1016/s2214-109x%2820%2930166-2)<br>
+  <span class="reading-note">From <a href="#A19">A19</a> · Crossref reference 2024050217594778500_R8. Ask whose preferences count when national officials consider alternatives to donor financing.</span>
+
+- <a id="E29"></a>**[E29]** Saxenian, H., Hecht, R., Kaddar, M., Schmitt, S., Ryckman, T., &amp; Cornejo, S. (2015). Overcoming challenges to sustainable immunization financing: early experiences from GAVI graduating countries. Health Policy and Planning, 30(2), 197–205. [Source](https://doi.org/10.1093/heapol/czu003)<br>
+  <span class="reading-note">From <a href="#A19">A19</a> · Crossref reference 2024050217594778500_R45. Review the financing problems countries encountered as they prepared to take over vaccine purchases.</span>
+
+- <a id="E30"></a>**[E30]** Jaupart, P., Dipple, L., &amp; Dercon, S. (2019). Has Gavi lived up to its promise? Quasi-experimental evidence on country immunisation rates and child mortality. BMJ Global Health, 4(6), e001789. [Source](https://doi.org/10.1136/bmjgh-2019-001789)<br>
+  <span class="reading-note">From <a href="#A20">A20</a> · Reference 7. Distinguish the estimated benefits of joining Gavi from the consequences of leaving its support.</span>
+
+- <a id="E31"></a>**[E31]** Kallenberg, J., et al. (2016). Gavi’s Transition Policy: Moving From Development Assistance To Domestic Financing Of Immunization Programs. Health Affairs, 35(2), 250–258. [Source](https://doi.org/10.1377/hlthaff.2015.1079)<br>
+  <span class="reading-note">From <a href="#A20">A20</a> · Reference 28. Reconstruct the financing obligations countries faced before assessing vaccination outcomes after transition.</span>
+
+- <a id="E32"></a>**[E32]** Musa, S., et al. (2020). Identifying barriers and drivers to vaccination: A qualitative interview study with health workers in the Federation of Bosnia and Herzegovina. Vaccine, 38(8), 1906–1914. [Source](https://doi.org/10.1016/j.vaccine.2020.01.025)<br>
+  <span class="reading-note">From <a href="#A20">A20</a> · Reference 53. Compare the national vaccination benchmark with interview evidence from health workers in the Federation of Bosnia and Herzegovina.</span>
+
+- <a id="E33"></a>**[E33]** Khalifa, A., et al. (2026). Incidence and prevalence of orphanhood in Rakai, Uganda: a population-based cohort study, 1995–2022. The Lancet Global Health, 14(2), e251–e260. [Source](https://doi.org/10.1016/S2214-109X%2825%2900440-1)<br>
+  <span class="reading-note">From <a href="#A22">A22</a> · Rakai cohort, link on orphanhood prevalence. Consider how a household outcome tracked over decades can broaden a discussion focused on annual treatment totals.</span>
+
+- <a id="E34"></a>**[E34]** The White House. (2025, January 20). Reevaluating and Realigning United States Foreign Aid. Executive Order 14169. [Source](https://www.whitehouse.gov/presidential-actions/2025/01/reevaluating-and-realigning-united-states-foreign-aid/)<br>
+  <span class="reading-note">From <a href="#A23">A23</a> · Endnote 2. Read the scope and timing of the review before dating any interruption at a particular clinic.</span>
+
+- <a id="E35"></a>**[E35]** Kates, J., Rouw, A., &amp; Oum, S. (2026, October 7 update). U.S. Foreign Aid Freeze &amp; Dissolution of USAID: Timeline of Events. KFF. [Source](https://www.kff.org/global-health-policy/u-s-foreign-aid-freeze-dissolution-of-usaid-timeline-of-events/)<br>
+  <span class="reading-note">From <a href="#A23">A23</a> · Endnote 3, timeline updated since citation. Distinguish the review, waivers, cancellations and transfer of responsibility in a dated policy sequence.</span>
+
+- <a id="E36"></a>**[E36]** Ford, N., Newman, M., Malumo, S., Chitembo, L., &amp; Gaffield, M. E. (2021). Integrating sexual and reproductive health services within HIV services: WHO guidance. Frontiers in Global Women’s Health, 2, 735281. [Source](https://doi.org/10.3389/fgwh.2021.735281)<br>
+  <span class="reading-note">From <a href="#A23">A23</a> · Endnote 9. Ask which services may disappear together when a site delivering several forms of care closes.</span>
+
+- <a id="E37"></a>**[E37]** Hontelez, J. A. C., Goymann, H., Berhane, Y., et al. (2025). The impact of the PEPFAR funding freeze on HIV deaths and infections: a mathematical modelling study of seven countries in sub-Saharan Africa. eClinicalMedicine, 83, 103233. [Source](https://doi.org/10.1016/j.eclinm.2025.103233)<br>
+  <span class="reading-note">From <a href="#A23">A23</a> · Endnote 14. Compare the model’s seven-country scope with the tracker’s assumptions before comparing estimates.</span>
+
+- <a id="E38"></a>**[E38]** Hendrickson, C., et al. (2025). Costs and outcomes of routine HIV oral pre-exposure prophylaxis implementation across different service delivery models and key populations in South Africa: a retrospective cohort study. The Lancet HIV, 12(2), e130–e142. [Source](https://doi.org/10.1016/s2352-3018%2824%2900295-9)<br>
+  <span class="reading-note">From <a href="#A24">A24</a> · Methodology, References. Ask how delivery costs and outcomes differ across prevention programmes and populations in South Africa.</span>
+
+- <a id="E39"></a>**[E39]** World Health Organization. (2018, July 31). Data quality assessment of national and partner HIV treatment and patient monitoring data and systems implementation tool. WHO/CDS/HIV/18.43. [Source](https://www.who.int/publications/i/item/WHO-CDS-HIV-18.43)<br>
+  <span class="reading-note">From <a href="#A27">A27</a> · Data quality assessment guidance, p. 176. Identify where an error could enter the chain from facility registers to national totals.</span>
+
+- <a id="E40"></a>**[E40]** Cluver, L., et al. (2025). Protecting Africa’s children from extreme risk: a runway of sustainability for PEPFAR programmes. The Lancet, 405(10490), 1700–1712. [Source](https://doi.org/10.1016/S0140-6736%2825%2900401-5)<br>
+  <span class="reading-note">From <a href="#A28">A28</a> · Endnote 56. Ask which commitments a planned handover would have needed to protect prevention work.</span>
+
+- <a id="E41"></a>**[E41]** Mpondo, B. C. T., Gunda, D. W., &amp; Kilonzo, S. B. (2017). HIV epidemic in Tanzania: The possible role of the key populations. AIDS Research and Treatment, 2017, 7089150. [Source](https://doi.org/10.1155/2017/7089150)<br>
+  <span class="reading-note">From <a href="#A28">A28</a> · Endnote 88. Use Tanzania as a comparison for what a national total can conceal about the needs of specific populations.</span>
+
+- <a id="E42"></a>**[E42]** KFF. (2026, August 6 update). The Trump Administration’s Foreign Aid Review: Reorganization of U.S. Global Health Programs. [Source](https://www.kff.org/global-health-policy/the-trump-administrations-foreign-aid-review-proposed-reorganization-of-u-s-global-health-programs/)<br>
+  <span class="reading-note">From <a href="#A30">A30</a> · Opening paragraph, broader foreign aid review. Trace which federal responsibilities moved and which services would still require a local implementing partner.</span>
+
+- <a id="E43"></a>**[E43]** U.S. Department of State. (2025, February 10 update). HIV Care &amp; Treatment and Prevention of Mother to Child Transmission Activities Approved Under PEPFAR Limited Waiver. Guidance hosted by UNAIDS. [Source](https://www.unaids.org/sites/default/files/media_asset/GHSD_PEPFAR-Limited-Waiver-Approved-Activities.pdf)<br>
+  <span class="reading-note">From <a href="#A30">A30</a> · Opening paragraph, limits on services. Compare what the waiver permitted with what staff reported they could actually deliver.</span>
+
+- <a id="E44"></a>**[E44]** Brazier, E., et al. (2026). Impact of US government funding freezes on the HIV response: findings from a rapid survey in 32 countries. Health Affairs Scholar, 4(2), qxag020. [Source](https://doi.org/10.1093/haschl/qxag020)<br>
+  <span class="reading-note">From <a href="#A33">A33</a> · Reference 17. Compare a 32-country survey with the Pulse Study and ask how the sampling frame changes the picture of disruption.</span>
+
+### Health systems and public power
+
+- <a id="B01"></a>**[B01]** Abimbola, S., Pai, M. (2020). Will global health survive its decolonisation? The Lancet 396, 1627-1628. [Source](https://doi.org/10.1016/s0140-6736%2820%2932417-x)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 1. Can an institution relinquish the authority to define expertise?</span>
+
+- <a id="B02"></a>**[B02]** Ottersen, O.P., Dasgupta, J., Blouin, C., Buss, P., et al. (2014). The political origins of health inequity: prospects for change. The Lancet 383, 630-667. [Source](https://doi.org/10.1016/s0140-6736%2813%2962407-1)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 6. Trace a health inequality to political decisions beyond the clinic.</span>
+
+- <a id="B03"></a>**[B03]** Popay, J., Whitehead, M., Ponsford, R., Egan, M., et al. (2021). Power, control, communities and health inequalities I: theories, concepts and analytical frameworks. Health Promotion International 36, 1253-1263. [Source](https://doi.org/10.1093/heapro/daaa133)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 22. Ask whether participation includes control over resources.</span>
+
+- <a id="B04"></a>**[B04]** Fricker, M. (2007). Epistemic Injustice: Power and the Ethics of Knowing. Oxford University Press. [Source](https://doi.org/10.1093/acprof:oso/9780198237907.001.0001)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 24. Consider what happens when a listener discounts a speaker’s credibility.</span>
+
+- <a id="B05"></a>**[B05]** Shiffman, J. (2014). Knowledge, moral claims and the exercise of power in global health. International Journal of Health Policy and Management 3, 297-299. [Source](https://doi.org/10.15171/ijhpm.2014.120)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 25. Separate technical expertise from the moral claim to speak for others.</span>
+
+- <a id="B06"></a>**[B06]** Kentikelenis, A., Rochford, C. (2019). Power asymmetries in global governance for health: a conceptual framework for analyzing the political-economic determinants of health inequities. Globalization and Health 15, 70. [Source](https://doi.org/10.1186/s12992-019-0516-4)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 27. Compare bargaining power across institutions that control different resources.</span>
+
+- <a id="B07"></a>**[B07]** Michener, J. (2023). Racism, Power, And Health Equity: The Case Of Tenant Organizing. Health Affairs 42, 1318-1324. [Source](https://doi.org/10.1377/hlthaff.2023.00509)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 56. Follow a housing dispute from the tenant’s complaint to collective action.</span>
+
+- <a id="B08"></a>**[B08]** Haas, P.M. (1992). Introduction: epistemic communities and international policy coordination. International Organization 46, 1-35. [Source](https://doi.org/10.1017/s0020818300001442)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 61. Examine how experts define the range of choices governments consider.</span>
+
+- <a id="B09"></a>**[B09]** Khan, S.A. (2022). Decolonising global health by decolonising academic publishing. BMJ Global Health 7, e007811. [Source](https://doi.org/10.1136/bmjgh-2021-007811)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 69. Ask how editorial control shapes which knowledge travels.</span>
+
+- <a id="B10"></a>**[B10]** Kerasidou, A. (2019). The role of trust in global health research collaborations. Bioethics 33, 495-501. [Source](https://doi.org/10.1111/bioe.12536)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 73. Ask how research partners can challenge one another while maintaining trust.</span>
+
+- <a id="B11"></a>**[B11]** Ciccone, D.K., Vian, T., Maurer, L., Bradley, E.H. (2014). Linking governance mechanisms to health outcomes: A review of the literature in low- and middle-income countries. Social Science &amp; Medicine 117, 86-95. [Source](https://doi.org/10.1016/j.socscimed.2014.07.010)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 85. Test the steps between an institutional reform and a change in health.</span>
+
+- <a id="B12"></a>**[B12]** Gonçalves, S. (2014). The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil. World Development 53, 94-110. [Source](https://doi.org/10.1016/j.worlddev.2013.01.009)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 92. Compare municipal spending priorities with the decisions residents can influence.</span>
+
+- <a id="B13"></a>**[B13]** Gagnon, M.L., Labonté, R. (2011). Human Rights in Global Health Diplomacy: A Critical Assessment. Journal of Human Rights 10, 189-213. [Source](https://doi.org/10.1080/14754835.2011.569295)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 96. Examine where human rights enter health negotiations.</span>
+
+- <a id="B14"></a>**[B14]** Doetsch, J.N., Schlösser, C., Barros, H., Shaw, D., et al. (2023). A scoping review on the impact of austerity on healthcare access in the European Union: rethinking austerity for the most vulnerable. International Journal for Equity in Health 22, 3. [Source](https://doi.org/10.1186/s12939-022-01806-1)<br>
+  <span class="reading-note">From <a href="#A21">A21</a> · ref. 111. Compare loss of access after spending cuts with the costs shifted to households.</span>
+
+- <a id="B15"></a>**[B15]** Cornwall, A. (2007). Buzzwords and fuzzwords: deconstructing development discourse. Development in Practice 17, 471-484. [Source](https://doi.org/10.1080/09614520701469302)<br>
+  <span class="reading-note">From <a href="#A35">A35</a> · ref. 3. Compare how a donor and a community might use the same development term.</span>
+
+- <a id="B16"></a>**[B16]** Kruk, M.E., Myers, M., Varpilah, S.T., Dahn, B.T. (2015). What is a resilient health system? Lessons from Ebola. The Lancet 385, 1910-1912. [Source](https://doi.org/10.1016/s0140-6736%2815%2960755-3)<br>
+  <span class="reading-note">From <a href="#A35">A35</a> · ref. 55. Distinguish maintaining a service through a shock from rebuilding it afterward.</span>
+
+- <a id="B17"></a>**[B17]** Ager, A.K., Lembani, M., Mohammed, A., Mohammed Ashir, G., et al. (2015). Health service resilience in Yobe state, Nigeria in the context of the Boko Haram insurgency: a systems dynamics analysis using group model building. Conflict and Health 9, 30. [Source](https://doi.org/10.1186/s13031-015-0056-3)<br>
+  <span class="reading-note">From <a href="#A35">A35</a> · ref. 60. Compare conflict accounts from officials, staff and local service providers.</span>
+
+- <a id="B18"></a>**[B18]** Topp, S.M. (2020). Power and politics: the case for linking resilience to health system governance. BMJ Global Health 5, e002891. [Source](https://doi.org/10.1136/bmjgh-2020-002891)<br>
+  <span class="reading-note">From <a href="#A35">A35</a> · ref. 65. Identify who bears the cost of keeping a service open.</span>
+
+- <a id="B19"></a>**[B19]** Gilson, L., Barasa, E., Nxumalo, N., Cleary, S., et al. (2017). Everyday resilience in district health systems: emerging insights from the front lines in Kenya and South Africa. BMJ Global Health 2, e000224. [Source](https://doi.org/10.1136/bmjgh-2016-000224)<br>
+  <span class="reading-note">From <a href="#A35">A35</a> · ref. 70. Examine the routine decisions district teams make under pressure.</span>
+
+- <a id="B20"></a>**[B20]** Lal, P. (2012). Self-reliance and the state: The multiple meanings of development in early post-colonial Tanzania. Africa 82, 212–234. [Source](https://doi.org/10.1017/s0001972012000022)<br>
+  <span class="reading-note">From <a href="#A35">A35</a> · ref. 85. Follow the different meanings of self-reliance in early postcolonial Tanzania.</span>
+
+- <a id="B21"></a>**[B21]** Kentikelenis, A.E., Stubbs, T.H., King, L.P. (2015). Structural adjustment and public spending on health: Evidence from IMF programs in low-income countries. Social Science &amp; Medicine 126, 169-176. [Source](https://doi.org/10.1016/j.socscimed.2014.12.027)<br>
+  <span class="reading-note">From <a href="#A35">A35</a> · ref. 92. Ask how financing conditions constrain domestic health budgets.</span>
+
+- <a id="B22"></a>**[B22]** Voller, S., Chitalu, C.M., Nyondo-Mipando, A.L., Opobo, T., et al. (2022). “We should be at the table together from the beginning”: perspectives on partnership from stakeholders at four research institutions in sub-Saharan Africa. International Journal for Equity in Health 21, 111. [Source](https://doi.org/10.1186/s12939-022-01707-3)<br>
+  <span class="reading-note">From <a href="#A35">A35</a> · ref. 100. Compare participation at the proposal stage with consultation near publication.</span>
+
+- <a id="B23"></a>**[B23]** Craveiro, I., Carvalho, A., Ferrinho, P. (2020). “Get us partnerships!” - a qualitative study of Angolan and Mozambican health academics’ experiences with North/South partnerships. Globalization and Health 16, 33. [Source](https://doi.org/10.1186/s12992-020-00562-7)<br>
+  <span class="reading-note">From <a href="#A35">A35</a> · ref. 101. Consider how Angolan and Mozambican academics describe the value of collaboration.</span>
+
+- <a id="B24"></a>**[B24]** Richardson, E.T. (2019). On the coloniality of global public health. Medicine Anthropology Theory 6. [Source](https://doi.org/10.17157/mat.6.4.761)<br>
+  <span class="reading-note">From <a href="#A36">A36</a> · ref. 21. Locate colonial assumptions in present-day professional authority.</span>
+
+- <a id="B25"></a>**[B25]** Turshen, M. (1977). The Impact of Colonialism on Health and Health Services in Tanzania. International Journal of Health Services 7, 7-35. [Source](https://doi.org/10.2190/l9g4-kjvk-aw7a-q9jd)<br>
+  <span class="reading-note">From <a href="#A36">A36</a> · ref. 22. Compare colonial service geography with later attempts to widen access.</span>
+
+- <a id="B26"></a>**[B26]** Ayres, A. (2020, May 12). India’s New Self-Reliance: What Does Modi Mean? Council on Foreign Relations. [Source](https://www.cfr.org/blog/indias-new-self-reliance-what-does-modi-mean)<br>
+  <span class="reading-note">From <a href="#A37">A37</a> · Crossref reference e_1_3_3_4_1. Compare national industrial policy with donor definitions of self-reliance.</span>
+
+- <a id="B27"></a>**[B27]** Wang, Z., Liang, Z., Dong, X., Gao, L., et al. (2024). Health policy competencies in regional organizations: a retrospective analysis for 76 regional organizations from 1945 to 2015. Globalization and Health 20, 17. [Source](https://doi.org/10.1186/s12992-024-01023-1)<br>
+  <span class="reading-note">From <a href="#A38">A38</a> · ref. 8. Ask which regional bodies can actually make health policy.</span>
+
+- <a id="B28"></a>**[B28]** Pushkaran, A., Chattu, V.K., Narayanan, P. (2023). A critical analysis of COVAX alliance and corresponding global health governance and policy issues: a scoping review. BMJ Global Health 8, e012168. [Source](https://doi.org/10.1136/bmjgh-2023-012168)<br>
+  <span class="reading-note">From <a href="#A38">A38</a> · ref. 13. Examine how vaccine suppliers and public institutions share authority.</span>
+
+- <a id="B29"></a>**[B29]** Rasanathan, K., Beltran, M.M., Biritwum-Nyarko, A.A., Blecher, M.S., et al. (2025). Navigating health financing cliffs: a new era in global health. The Lancet 405, 1893-1895. [Source](https://doi.org/10.1016/s0140-6736%2825%2900720-2)<br>
+  <span class="reading-note">From <a href="#A38">A38</a> · ref. 14. Trace the timing of a financing gap after a transition.</span>
+
+- <a id="B30"></a>**[B30]** Boniol, M., Kunjumen, T., Nair, T.S., Siyam, A., et al. (2022). The global health workforce stock and distribution in 2020 and 2030: a threat to equity and ‘universal’ health coverage? BMJ Global Health 7, e009316. [Source](https://doi.org/10.1136/bmjgh-2022-009316)<br>
+  <span class="reading-note">From <a href="#A38">A38</a> · ref. 17. Compare national workforce totals with local availability.</span>
+
+- <a id="B31"></a>**[B31]** Wike, R., Fetterolf, J., Clancy, L., &amp; Lippert, J. (2025, May 1). Majorities of Americans Support Several – But Not All – Types of Foreign Aid. Pew Research Center. [Source](https://www.pewresearch.org/global/2025/05/01/majorities-of-americans-support-several-but-not-all-types-of-foreign-aid/)<br>
+  <span class="reading-note">From <a href="#A39">A39</a> · link to the Pew survey on American attitudes. Compare donor-country opinion with opinion in countries receiving support.</span>
+
+- <a id="B32"></a>**[B32]** Organization of African Unity. (2001, April 27). Abuja Declaration on HIV/AIDS, Tuberculosis and Other Related Infectious Diseases. OAU/SPS/ABUJA/3. [Source](https://au.int/sites/default/files/pages/32894-file-2001-abuja-declaration.pdf)<br>
+  <span class="reading-note">From <a href="#A39">A39</a> · link to the Abuja Declaration. Trace the promise to allocate a share of public spending to health.</span>
+
+- <a id="B33"></a>**[B33]** Bendavid, E., Holmes, C.B., Bhattacharya, J., Miller, G. (2012). HIV Development Assistance and Adult Mortality in Africa. JAMA 307. [Source](https://doi.org/10.1001/jama.2012.2001)<br>
+  <span class="reading-note">From <a href="#A40">A40</a> · ref. 10. Compare a mortality outcome with a measure of public opinion.</span>
+
+- <a id="B34"></a>**[B34]** Lipsitch, M., Tchetgen Tchetgen, E., Cohen, T. (2010). Negative Controls. Epidemiology 21, 383-388. [Source](https://doi.org/10.1097/ede.0b013e3181d61eeb)<br>
+  <span class="reading-note">From <a href="#A40">A40</a> · ref. 17. Look for an outcome the intervention should leave unchanged.</span>
+
+- <a id="B35"></a>**[B35]** Walensky, R.P., Borre, E.D., Bekker, L., Hyle, E.P., et al. (2017). Do Less Harm: Evaluating HIV Programmatic Alternatives in Response to Cutbacks in Foreign Aid. Annals of Internal Medicine 167, 618-629. [Source](https://doi.org/10.7326/m17-1358)<br>
+  <span class="reading-note">From <a href="#A40">A40</a> · ref. 25. Compare which HIV services a budget scenario protects first.</span>
+
+- <a id="B36"></a>**[B36]** Wagner, Z., Barofsky, J., Sood, N. (2015). PEPFAR Funding Associated With An Increase In Employment Among Males in Ten Sub-Saharan African Countries. Health Affairs 34, 946-953. [Source](https://doi.org/10.1377/hlthaff.2014.1006)<br>
+  <span class="reading-note">From <a href="#A40">A40</a> · ref. 27. Look beyond a clinical outcome to employment and ask whose work was measured.</span>
+
+- <a id="B37"></a>**[B37]** OECD. (2026). A historic decline in foreign aid: Preliminary 2025 ODA data. [Source](https://www.oecd.org/en/data/insights/data-explainers/2026/04/a-historic-decline-in-foreign-aid-preliminary-2025-oda-data.html)<br>
+  <span class="reading-note">From <a href="#A45">A45</a> · link to preliminary 2025 aid figures. Compare the international aid total with a single bilateral commitment.</span>
+
+- <a id="B38"></a>**[B38]** US Government Accountability Office. (2026, September 30). Foreign Assistance: Agencies Made Broad Changes, but State Lacked Guidance for Decisions. GAO-26-108607. [Source](https://www.gao.gov/products/gao-26-108607)<br>
+  <span class="reading-note">From <a href="#A45">A45</a> · link to GAO’s review of the cuts. Check what guidance governed the review of individual awards.</span>
+
+- <a id="B39"></a>**[B39]** Faust, L., Ranjan, A., Jha, N., Pai, M., et al. (2024). Case fatality among people with drug-susceptible TB enrolled in a private health sector TB treatment support program in Bihar, India during the first year of the COVID-19 pandemic. PLOS Global Public Health 4, e0003277. [Source](https://doi.org/10.1371/journal.pgph.0003277)<br>
+  <span class="reading-note">From <a href="#A47">A47</a> · roughly. Compare a defined treatment cohort during the pandemic with later accounts of outreach cuts.</span>
+
+- <a id="B40"></a>**[B40]** Mandal, S., Nair, S., Sahu, S., Ditiu, L., et al. (2025). A deadly equation: The global toll of US TB funding cuts. PLOS Global Public Health 5, e0004899. [Source](https://doi.org/10.1371/journal.pgph.0004899)<br>
+  <span class="reading-note">From <a href="#A47">A47</a> · modeling study. Separate a global projection of TB deaths from a household’s account.</span>
+
+- <a id="B41"></a>**[B41]** Perry, H.B., Chowdhury, A.M.R. (2024). Bangladesh: 50 Years of Advances in Health and Challenges Ahead. Global Health: Science and Practice 12, e2300419. [Source](https://doi.org/10.9745/ghsp-d-23-00419)<br>
+  <span class="reading-note">From <a href="#A48">A48</a> · was praised. Place recent disruptions against a longer history of public investment in Bangladesh.</span>
+
+- <a id="B42"></a>**[B42]** Raqib, R., Rahman, M. (2026). Measles is resurging in Bangladesh—but this outbreak was entirely preventable. BMJ 393, s819. [Source](https://doi.org/10.1136/bmj.s819)<br>
+  <span class="reading-note">From <a href="#A48">A48</a> · COVID‑19 pandemic. Compare explanations of the outbreak with a chronology of policy decisions.</span>
+
+- <a id="B43"></a>**[B43]** UNICEF Bangladesh. (2026, April 5). Bangladesh launches emergency measles-rubella campaign with UNICEF, WHO and Gavi to protect over 1.2 million children in 30 upazilas. [Source](https://www.unicef.org/bangladesh/en/press-releases/bangladesh-launches-emergency-measles-rubella-campaign-unicef-who-and-gavi-protect)<br>
+  <span class="reading-note">From <a href="#A48">A48</a> · link to the April campaign launch. Compare the geographic scope of the first campaign phase with the later national target.</span>
+
+- <a id="B44"></a>**[B44]** Johansson, K., &amp; Lindgren, M. (2014). Documentation for Life Expectancy at Birth (Years) for Countries and Territories. Gapminder Documentation 004, version 7. [Source](https://www.gapminder.org/documentation/documentation/gapdoc004_v7.pdf)<br>
+  <span class="reading-note">From <a href="#G03">G03</a> · version 7 documentation link. Inspect how historical estimates change with the available records.</span>
+
+- <a id="B45"></a>**[B45]** Dhakal, T., &amp; Pandit, B. (2026, September 29). Trauma, Destruction, Disruption: Nepal’s Health Workers Struggle in Aftermath of Floods. Think Global Health. [Source](https://www.thinkglobalhealth.org/article/trauma-destruction-disruption-nepals-health-workers-struggle-in-aftermath-of-floods)<br>
+  <span class="reading-note">From <a href="#G09">G09</a> · Nepal photograph and linked field report. Consider what happens when health workers themselves are among the people displaced or missing.</span>
+
+<!-- END READINGS -->

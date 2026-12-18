@@ -542,5 +542,95 @@
       {"icon": "commercial", "label": "Vendor control", "value": "An outside vendor alone can change eligibility."}
     ],
     "limit": "Fictional 2040 exercise. Compare recovery time and who can correct a mistaken exclusion."
+  },
+  "kilburn": {
+    "sources": ["H25","H36","P38"],
+    "rows": [
+      {"icon": "shop", "label": "Street", "value": "The essay follows Kilburn High Road."},
+      {"icon": "globe", "label": "Connections", "value": "Residents sustain relationships across borders."},
+      {"icon": "hospital", "label": "Exercise", "value": "Compare clinic access by residence and daily route."}
+    ],
+    "limit": "The clinic is an imagined application of Massey’s account of place."
+  },
+  "tanzania": {
+    "sources": ["A35","B20"],
+    "rows": [
+      {"icon": "village", "label": "Community", "value": "Neighbours may choose to contribute labour."},
+      {"icon": "town-hall", "label": "State", "value": "Officials can also require local contributions."},
+      {"icon": "watch", "label": "Hidden cost", "value": "Whose time would a cash budget leave out?"}
+    ],
+    "limit": "The school example is hypothetical. The historical study traces several meanings of self-reliance."
+  },
+  "budget": {
+    "sources": ["A21","B12"],
+    "rows": [
+      {"icon": "town-hall", "label": "Decision", "value": "Residents help set municipal spending priorities."},
+      {"icon": "water", "label": "Spending", "value": "Health and sanitation received a larger share."},
+      {"icon": "hospital", "label": "Outcome", "value": "The study also reports lower infant mortality."}
+    ],
+    "limit": "The map marks Brazil as a whole. Municipal comparisons cannot show whether every neighbourhood gained."
+  },
+  "abuja": {
+    "sources": ["A39","B32"],
+    "rows": [
+      {"icon": "town-hall", "label": "Pledge", "value": "The declaration set a target of at least 15%."},
+      {"icon": "bank", "label": "Example A", "value": "12 units out of 100 is 12%."},
+      {"icon": "bank", "label": "Example B", "value": "12 units out of 80 is 15%."}
+    ],
+    "limit": "The budgets are fictional. National budget shares cannot tell us what an individual clinic received."
+  },
+  "indonesia": {
+    "sources": ["I06","D12"],
+    "rows": [
+      {"icon": "village", "label": "Scope", "value": "The experiment involved 640 Indonesian villages."},
+      {"icon": "library", "label": "Benchmark", "value": "Asset scores more closely tracked consumption."},
+      {"icon": "residential-community", "label": "Experience", "value": "Community selection earned higher satisfaction."}
+    ],
+    "limit": "The researchers compared targeting rules. A later AI system would need a fresh evaluation."
+  },
+  "yobe": {
+    "sources": ["A35","B17"],
+    "rows": [
+      {"icon": "town-hall", "label": "Study area", "value": "Three local government areas contributed accounts."},
+      {"icon": "residential-community", "label": "Local knowledge", "value": "Participants helped build a model of disruption."},
+      {"icon": "doctor", "label": "Staffing", "value": "Locally recruited workers could fill vacancies."}
+    ],
+    "limit": "The study describes responses to conflict in Yobe. Conditions in Mozambique require separate evidence."
+  },
+  "rwanda": {
+    "sources": ["I06","D10"],
+    "rows": [
+      {"icon": "mobile-phone", "label": "Records", "value": "Researchers examined mobile phone use."},
+      {"icon": "library", "label": "Validation", "value": "Survey answers provided a comparison."},
+      {"icon": "globe", "label": "Geography", "value": "Individual estimates can be aggregated by area."}
+    ],
+    "limit": "A subscriber sample has limits. Geographic estimates cannot establish an individual household’s eligibility."
+  },
+  "partners": {
+    "sources": ["A35","B23"],
+    "rows": [
+      {"icon": "library", "label": "Institutions", "value": "The study included academics in two African countries."},
+      {"icon": "residential-community", "label": "Method", "value": "Interviews and discussion explored expectations."},
+      {"icon": "town-hall", "label": "Decision", "value": "Who can redirect a grant after it starts?"}
+    ],
+    "limit": "Maputo is a viewing center. The accounts concern participants in a particular partnership."
+  },
+  "water": {
+    "sources": ["I17","D40"],
+    "rows": [
+      {"icon": "water", "label": "On site", "value": "Some cooling systems consume water."},
+      {"icon": "industry", "label": "Elsewhere", "value": "Producing electricity can also consume water."},
+      {"icon": "globe", "label": "Scale", "value": "A national total can hide local pressure."}
+    ],
+    "limit": "The paper reviews data centres broadly. It cannot assign a water cost to an individual AI request."
+  },
+  "nepal": {
+    "sources": ["G09","B45"],
+    "rows": [
+      {"icon": "hospital", "label": "Facilities", "value": "Floods damaged health facilities."},
+      {"icon": "residential-community", "label": "People", "value": "Families searched for missing health workers."},
+      {"icon": "roadblock", "label": "Access", "value": "A building on a map may no longer offer care."}
+    ],
+    "limit": "The account describes flood damage. It does not establish a change caused by an aid withdrawal."
   }
 }

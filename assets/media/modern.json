@@ -77,6 +77,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:4_x_Nokia.jpg",
     "rights": "https://commons.wikimedia.org/wiki/File:4_x_Nokia.jpg#Licensing",
     "stops": [
+      "indonesia",
       "novissi",
       "measuring",
       "appeal"
@@ -190,6 +191,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
     "rights": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg#Licensing",
     "stops": [
+      "water",
       "labour",
       "survey-ai",
       "care"
@@ -231,6 +233,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Buildings_in_Kigali_CBD%2C_Rwanda.jpg",
     "rights": "https://commons.wikimedia.org/wiki/File:Buildings_in_Kigali_CBD%2C_Rwanda.jpg#Licensing",
     "stops": [
+      "rwanda",
       "audit"
     ],
     "alt": "Office buildings rise above a tree-lined street in central Kigali.",
@@ -417,5 +420,96 @@
     ],
     "alt": "Palm trees stand among green rice fields across a narrow water channel near Siem Reap.",
     "caption": "Gary Todd photographed these rice fields near Siem Reap on 2 October 2012. This landscape provides geographic context for the discussion of maternity care in rural Cambodia."
+  },
+  {
+    "key": "M56",
+    "file": "modern/agua-nova-town-hall.jpg",
+    "title": "Prefeitura Municipal de Água Nova (RN)",
+    "creator": "Marcos Elias de Oliveira Júnior",
+    "source": "https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_%C3%81gua_Nova_%28RN%29.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_%C3%81gua_Nova_%28RN%29.jpg#Licensing",
+    "stops": [
+      "budget"
+    ],
+    "alt": "A sign above a ramp and doorway identifies the bright blue municipal offices of Água Nova, Brazil.",
+    "caption": "Marcos Elias de Oliveira Júnior photographed the town hall of Água Nova, Brazil, on 12 February 2026. The study of municipal budgets covers an earlier period, 1990–2004."
+  },
+  {
+    "key": "M57",
+    "file": "modern/pwani-school-sign.jpg",
+    "title": "WikiAruDar241",
+    "creator": "Bajcetic",
+    "source": "https://commons.wikimedia.org/wiki/File:WikiAruDar241.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:WikiAruDar241.jpg#Licensing",
+    "stops": [
+      "tanzania"
+    ],
+    "alt": "A painted sign beneath a tree points along a dirt road toward Kihangaiko Primary School.",
+    "caption": "Bajcetic photographed this sign for a village school in Tanzania’s Pwani Region on 5 June 2024, decades after the 1960s events discussed here."
+  },
+  {
+    "key": "M58",
+    "file": "modern/langtang-khola.jpg",
+    "title": "Langtang Khola",
+    "creator": "Deodar16",
+    "source": "https://commons.wikimedia.org/wiki/File:Langtang_Khola.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Langtang_Khola.jpg#Licensing",
+    "stops": [
+      "nepal"
+    ],
+    "alt": "The Langtang Khola flows over rocks between steep wooded slopes, with buildings visible above the river.",
+    "caption": "Deodar16 photographed the Langtang Khola near Pairo in Nepal’s Rasuwa District on 10 February 2026. This view of the terrain predates the August floods."
+  },
+  {
+    "key": "M59",
+    "file": "modern/abuja-budget-ministry.jpg",
+    "title": "Ministry of Budget and National Planning Abuja",
+    "creator": "Gwanki",
+    "source": "https://commons.wikimedia.org/wiki/File:Ministry_of_Budget_and_National_Planning_Abuja.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Ministry_of_Budget_and_National_Planning_Abuja.jpg#Licensing",
+    "stops": [
+      "abuja"
+    ],
+    "alt": "A multistory ministry building stands behind palm trees across a broad road in Abuja.",
+    "caption": "Gwanki photographed Nigeria’s Ministry of Budget and National Planning in Abuja on 17 September 2024, 23 years after the Abuja Declaration."
+  },
+  {
+    "key": "M60",
+    "file": "modern/damaturu-roundabout.jpg",
+    "title": "Round about jpg",
+    "creator": "Murja Khalid",
+    "source": "https://commons.wikimedia.org/wiki/File:Round_about_jpg.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Round_about_jpg.jpg#Licensing",
+    "stops": [
+      "yobe"
+    ],
+    "alt": "A sculpture topped by a golden sphere stands in a roundabout with black and white curbs in Damaturu.",
+    "caption": "Murja Khalid photographed this roundabout in Damaturu, Yobe State, Nigeria, on 10 July 2024. What evidence would tell us which roads people could use in 2015?"
+  },
+  {
+    "key": "M61",
+    "file": "modern/maputo-street.jpg",
+    "title": "MAPUTO",
+    "creator": "August Dominus",
+    "source": "https://commons.wikimedia.org/wiki/File:MAPUTO.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:MAPUTO.jpg#Licensing",
+    "stops": [
+      "partners"
+    ],
+    "alt": "Rows of balconies overlook a street lined with shops and parked cars in Maputo.",
+    "caption": "August Dominus photographed this street in Maputo, Mozambique, on 1 December 2026. This later city view provides context for the discussion of research partnerships in 2020."
+  },
+  {
+    "key": "M62",
+    "file": "modern/kilburn-carlton-vale.jpg",
+    "title": "West Kilburn Baptist Church, Carlton Vale, Kilburn, London N.W.6 (June 2021) (3)",
+    "creator": "Hassocks5489",
+    "source": "https://commons.wikimedia.org/wiki/File:West_Kilburn_Baptist_Church%2C_Carlton_Vale%2C_Kilburn%2C_London_N.W.6_%28June_2021%29_%283%29.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:West_Kilburn_Baptist_Church%2C_Carlton_Vale%2C_Kilburn%2C_London_N.W.6_%28June_2021%29_%283%29.jpg#Summary",
+    "stops": [
+      "kilburn"
+    ],
+    "alt": "The brick front and arched windows of West Kilburn Baptist Church face a tree-lined pavement on Carlton Vale.",
+    "caption": "Hassocks5489 photographed West Kilburn Baptist Church on Carlton Vale in London on 12 June 2021. This modern view of a nearby street offers a comparison with Doreen Massey’s 1991 account of Kilburn High Road."
   }
 ]

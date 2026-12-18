@@ -1,4 +1,5 @@
-"""Copy the citation lines, without the review notes, into README.md."""
+"""Synchronize collection credits, reading paths and the README bibliography."""
+from html import escape
 import json
 from pathlib import Path
 import re
@@ -13,6 +14,10 @@ GROUPS = {
     "G": "Data, maps and human rights",
     "R": "Software, artwork and design",
     "M": "CC0 images and videos",
+    "P": "Places, archives and political geography",
+    "D": "Digital systems, data and work",
+    "E": "Aid, conflict and service delivery",
+    "B": "Health systems and public power",
 }
 
 
@@ -40,6 +45,28 @@ def credit_media(references):
     return intro + start + "\n\n" + "\n".join(lines) + "\n\n" + end + tail
 
 
+def reading_paths():
+    path = ROOT / "content" / "reading-paths.json"
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def cite_readings(references):
+    start, end = "<!-- BEGIN READINGS -->", "<!-- END READINGS -->"
+    intro, rest = references.split(start)
+    _, tail = rest.split(end)
+    groups = {}
+    for key, reading in reading_paths().items():
+        parent = reading["parent"]
+        title = escape(reading["citation"], quote=False)
+        note = escape(reading["reason"], quote=False)
+        location = escape(reading["locator"], quote=False).rstrip(".")
+        groups.setdefault(key[0], []).append(
+            f'- <a id="{key}"></a>**[{key}]** {title} [Source]({reading["url"]})<br>\n'
+            f'  <span class="reading-note">From <a href="#{parent}">{parent}</a> · {location}. {note}</span>')
+    blocks = [f"### {GROUPS[g]}\n\n" + "\n\n".join(lines) for g, lines in groups.items()]
+    return intro + start + "\n\n" + "\n\n".join(blocks) + "\n\n" + end + tail
+
+
 def synchronize(readme, references):
     if readme.count(START) != 1 or readme.count(END) != 1 or readme.index(END) < readme.index(START):
         raise ValueError("Expected one citation block in README.md")
@@ -61,7 +88,7 @@ def synchronize(readme, references):
 if __name__ == "__main__":
     refs = ROOT / "REFERENCES.md"
     original = refs.read_text(encoding="utf-8")
-    revised = credit_media(original)
+    revised = cite_readings(credit_media(original))
     if original != revised:
         refs.write_text(revised, encoding="utf-8")
     path = ROOT / "README.md"

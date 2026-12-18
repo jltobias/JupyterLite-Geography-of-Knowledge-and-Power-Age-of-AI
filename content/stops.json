@@ -12,8 +12,12 @@
     "story": "A traveler with an official order could collect food along a route. Suppliers recorded what they distributed on clay tablets. Officials used these records to account for provisions.",
     "question": "Who needed food but left no transaction?",
     "refs": [
-      "H01"
-    ]
+      "H01",
+      "P01",
+      "P02"
+    ],
+    "context": "Cameron’s earlier edition of the Persepolis treasury archive includes photographs, transcriptions and translations of 104 tablets. Compare the traces left by an official payment and a meal on the road. Which details can a reader check against the clay itself?",
+    "reading": "P01"
   },
   {
     "id": "sicily",
@@ -28,8 +32,12 @@
     "story": "In the geography al-Idrisi prepared for Roger II, accounts from across the world came together at a royal court. Later copies and reconstructions have their own histories.",
     "question": "Who decided which traveler to trust?",
     "refs": [
-      "H02"
-    ]
+      "H02",
+      "P03",
+      "P04"
+    ],
+    "context": "Al-Idrisi divided seven bands of latitude into ten sections each. A surviving manuscript contains 68 of the 70 regional maps. Anyone stitching the pages together must decide how to show the two gaps in the northernmost band.",
+    "reading": "P03"
   },
   {
     "id": "oaxaca",
@@ -45,8 +53,13 @@
     "question": "Which claims survive translation into a single boundary?",
     "refs": [
       "H03",
-      "H17"
-    ]
+      "H17",
+      "P05",
+      "P22",
+      "D29"
+    ],
+    "context": "Mundy follows Indigenous mapmakers across New Spain as they responded to the colonial questionnaire known as the Relaciones Geográficas. Compare what a town could explain by drawing a boundary with what it could say in a written reply.",
+    "reading": "P05"
   },
   {
     "id": "goa",
@@ -62,8 +75,14 @@
     "question": "What could a floor plan show about this community, and what would you need to ask the sisters?",
     "refs": [
       "H30",
-      "H23"
-    ]
+      "H23",
+      "P43",
+      "P44",
+      "P45",
+      "B24"
+    ],
+    "context": "Evangelisti’s wider history of convent life includes music and theatre. Imagine listening from the nave during a performance by women behind an enclosure. Which relationships between the sisters and the town would become audible to a visitor?",
+    "reading": "P43"
   },
   {
     "id": "departure",
@@ -79,8 +98,12 @@
     "question": "How might the prioress and a servant describe the same departure differently?",
     "refs": [
       "H30",
-      "H31"
-    ]
+      "H31",
+      "P45",
+      "P43"
+    ],
+    "context": "Oliveira compares letters from Magdalena de Santo Agostinho, who represented the rebels, and Brites do Sacramento, who led those loyal to the archbishop. Both sides sought powerful allies. Their correspondence stretches the map of the dispute from Goa to Lisbon.",
+    "reading": "P45"
   },
   {
     "id": "survey",
@@ -95,8 +118,15 @@
     "story": "British surveyors assembled a territorial picture of India. Edney asks how the act of measuring helped colonial authorities justify their rule.",
     "question": "Where might control on the ground have fallen short of the survey?",
     "refs": [
-      "H21"
-    ]
+      "H21",
+      "P18",
+      "P05",
+      "P16",
+      "P22",
+      "D09"
+    ],
+    "context": "Kain and Baigent trace how cadastral maps linked individual parcels to state administration. Compare that task with surveying a coastline. In a village where several households share grazing rights, whose name should appear beside a parcel?",
+    "reading": "P18"
   },
   {
     "id": "inspection",
@@ -112,8 +142,14 @@
     "question": "Could the possibility of observation change behavior on its own?",
     "refs": [
       "H04",
-      "H09"
-    ]
+      "H09",
+      "P06",
+      "P33",
+      "D02",
+      "D24"
+    ],
+    "context": "The contributors to Brunon-Ernst’s collection distinguish several versions of Bentham’s proposal and examine its place in constitutional reform. Imagine applying the principle to public officials. How would the politics change if citizens could inspect the people who govern them?",
+    "reading": "P06"
   },
   {
     "id": "soho",
@@ -128,8 +164,13 @@
     "story": "The familiar account of John Snow’s cholera investigation gives a map a decisive role. McLeod revisits the timing of the evidence, the intervention and the visual argument.",
     "question": "What would you need to date before assigning the map credit?",
     "refs": [
-      "H05"
-    ]
+      "H05",
+      "P07",
+      "P09",
+      "P10"
+    ],
+    "context": "Henry Whitehead, a local curate, initially doubted Snow’s explanation. His own inquiry helped corroborate the connection with the pump. Chave’s account gives the neighbourhood investigator a place in the story alongside the physician and his map.",
+    "reading": "P07"
   },
   {
     "id": "georgia",
@@ -144,8 +185,14 @@
     "story": "Population counts for Black Georgians became the basis for a map that W. E. B. Du Bois exhibited a decade later. Counties do not all have the same population.",
     "question": "How would changing counts to shares alter the image?",
     "refs": [
-      "H06"
-    ]
+      "H06",
+      "P37",
+      "P11",
+      "P36",
+      "D25"
+    ],
+    "context": "Fotheringham and Wong explore how the grouping of observations into areas can change statistical relationships. Try combining two neighbouring Georgia counties while keeping every resident in place. Which differences disappear when the map shows a single figure for both?",
+    "reading": "P37"
   },
   {
     "id": "exhibit",
@@ -161,8 +208,16 @@
     "question": "Where would you put the pin for a dataset shown to a distant audience?",
     "refs": [
       "H06",
-      "H14"
-    ]
+      "H14",
+      "P11",
+      "P09",
+      "P16",
+      "P24",
+      "P37",
+      "D25"
+    ],
+    "context": "Du Bois’s title chart marks Georgia with a star on a map of slave trade routes. Seen before the county chart, it places the population of a single state within a history of forced movement across the Atlantic.",
+    "reading": "P11"
   },
   {
     "id": "poitiers",
@@ -177,8 +232,13 @@
     "story": "Born in Poitiers, Foucault later held posts in Uppsala, Warsaw and Hamburg. Mapping his movements gives us a second geography alongside the institutions he studied.",
     "question": "How would a map of a scholar’s career differ from a map of their subjects?",
     "refs": [
-      "H07"
-    ]
+      "H07",
+      "P14",
+      "P12",
+      "D26"
+    ],
+    "context": "David Macey’s biography offers a second way to trace this itinerary. Choose a single appointment and compare its dates with the people, debates and political commitments the biographer describes. Which relationships vanish when a university becomes a dot?",
+    "reading": "P14"
   },
   {
     "id": "rights",
@@ -190,11 +250,18 @@
     "theme": "Aid",
     "type": "Declaration",
     "title": "A standard for asking about access",
-    "story": "The UN General Assembly adopted the Universal Declaration of Human Rights in Paris. Read its treatment of food and medical care alongside access to information and the benefits of scientific progress.",
+    "story": "Eleanor Roosevelt chaired the UN Commission on Human Rights. Delegates from several countries shaped the declaration that the General Assembly adopted in Paris. Read its provisions on food and medical care alongside the right to share in scientific advances.",
     "question": "Whose access would you measure to evaluate an aid programme?",
     "refs": [
-      "G04"
-    ]
+      "G04",
+      "G10",
+      "P46",
+      "D23",
+      "B02",
+      "B13"
+    ],
+    "context": "Philip Alston asks how institutions should evaluate proposals for new human rights. Try distinguishing two demands a community might make after a clinic closes. One calls for recognition of a new entitlement. The other demands enforcement of an existing one.",
+    "reading": "P46"
   },
   {
     "id": "lesotho",
@@ -209,8 +276,14 @@
     "story": "A history of development in Lesotho traces village initiatives and the centralization of decisions as donor involvement grew. Domestic political changes complicate the comparison.",
     "question": "Who could choose a project and who could redirect its funds?",
     "refs": [
-      "H22"
-    ]
+      "H22",
+      "P31",
+      "D11",
+      "B06",
+      "B20"
+    ],
+    "context": "James Ferguson follows the Thaba-Tseka project in Lesotho. He shows how an intervention that fell short of its development goals could still extend the state’s local presence. A project evaluation might have to follow two different outcomes.",
+    "reading": "P31"
   },
   {
     "id": "clinic",
@@ -226,8 +299,14 @@
     "question": "How could a clinic closure change what appears to be an illness trend?",
     "refs": [
       "H08",
-      "A04"
-    ]
+      "A04",
+      "P08",
+      "P12",
+      "D38",
+      "B24"
+    ],
+    "context": "Dorn and Laws bring the politics of the body into medical geography. Imagine comparing a patient’s description of pain with the categories available to a receptionist. Which details would a researcher lose by relying on the coded record alone?",
+    "reading": "P08"
   },
   {
     "id": "tunis",
@@ -242,8 +321,35 @@
     "story": "Foucault took up a post in Tunis. He would later be elected to the Collège de France in 1970. A change of workplace establishes a connection between places.",
     "question": "What further evidence would show which ideas crossed with him?",
     "refs": [
-      "H07"
-    ]
+      "H07",
+      "P13",
+      "P14",
+      "D28"
+    ],
+    "context": "Foucault published The Archaeology of Knowledge in 1969. Take a statement from a lecture and look for it in the book. Changes in audience, vocabulary and evidence could tell us more about its journey than the publication date alone.",
+    "reading": "P13"
+  },
+  {
+    "id": "tanzania",
+    "year": 1967,
+    "date": "1960s–1970s",
+    "place": "Tanzania · ujamaa",
+    "lat": -6.3,
+    "lon": 35.1,
+    "theme": "Aid",
+    "type": "Historical study",
+    "title": "What did self-reliance ask of a village?",
+    "story": "A national call for self-reliance could mean working with neighbours on a shared project. It could also mean doing work the state required. Priya Lal traces how Tanzanians gave the same political language different meanings in the years after independence.",
+    "question": "When an aid provider calls a handover self-reliance, who can turn it down?",
+    "refs": [
+      "A35",
+      "B20",
+      "B15",
+      "B25",
+      "B26"
+    ],
+    "context": "Imagine a village contributes labour for a school. The account book records a low construction cost. A household might also record days of work forgone. The power to decline the contribution matters to both interpretations.",
+    "reading": "B20"
   },
   {
     "id": "dialogue",
@@ -258,8 +364,15 @@
     "story": "The Paulo Freire archive places parts of the manuscript of Pedagogy of the Oppressed in Santiago. Freire’s approach invites learners to help define a problem and question how others have framed it.",
     "question": "If people excluded from aid were designing the map, what would they ask it to show?",
     "refs": [
-      "H32"
-    ]
+      "H32",
+      "P21",
+      "D05",
+      "D21",
+      "B04",
+      "B12"
+    ],
+    "context": "Kim England asks how a researcher’s position shapes fieldwork. Imagine conducting the same interview twice, first as a donor’s evaluator and then as a neighbour. Which criticism might a household feel able to voice in each setting?",
+    "reading": "P21"
   },
   {
     "id": "produced",
@@ -274,8 +387,16 @@
     "story": "Henri Lefebvre’s account of the production of space invites a comparison. Picture a planning office drawing a clinic catchment and a patient navigating roads, fares and opening hours.",
     "question": "Which of those distances can an administrative polygon express?",
     "refs": [
-      "H23"
-    ]
+      "H23",
+      "P35",
+      "P20",
+      "P25",
+      "P38",
+      "P44",
+      "B07"
+    ],
+    "context": "Basta and colleagues compare neighbourhoods with the places people visit in daily life. Sketch a day’s journeys between home, work and a relative’s house. A clinic outside the official neighbourhood could be the easiest stop on that route.",
+    "reading": "P35"
   },
   {
     "id": "discipline",
@@ -291,8 +412,14 @@
     "question": "Who can use a record to reward, correct or exclude?",
     "refs": [
       "H09",
-      "H04"
-    ]
+      "H04",
+      "P34",
+      "P06",
+      "P33",
+      "D03"
+    ],
+    "context": "Graham and Wood examine how digital surveillance sorts people into categories. Imagine a gate where software sends one person for additional checks. A record of who entered could miss the unequal time people spent waiting for permission.",
+    "reading": "P34"
   },
   {
     "id": "geography",
@@ -308,8 +435,16 @@
     "question": "Who maintains a border after a surveyor draws it?",
     "refs": [
       "H10",
-      "H13"
-    ]
+      "H13",
+      "P24",
+      "P13",
+      "P17",
+      "P21",
+      "D26",
+      "B05"
+    ],
+    "context": "Kitchin and Dodge ask what people do to bring a map into use. Follow a boundary from a drawing office to a permit desk. When a clerk uses it to approve a request, the line acquires a practical consequence.",
+    "reading": "P24"
   },
   {
     "id": "government",
@@ -325,8 +460,16 @@
     "question": "Who gets left out when a programme chooses the denominator?",
     "refs": [
       "H11",
-      "A09"
-    ]
+      "A09",
+      "P15",
+      "P18",
+      "P29",
+      "P31",
+      "D24",
+      "B08"
+    ],
+    "context": "In the interview with Rabinow, Foucault also points to Jean Bodin’s earlier account of sovereignty. Compare the authority to issue a decree with the administrative work of compiling a population register. Which offices would each task require?",
+    "reading": "P15"
   },
   {
     "id": "railways",
@@ -341,8 +484,14 @@
     "story": "In conversation with Paul Rabinow, Foucault considered how railways changed encounters and military movement. Bordeaux is an example in the conversation. The venue is unspecified.",
     "question": "What different powers can travel over the same fiber network?",
     "refs": [
-      "H12"
-    ]
+      "H12",
+      "P32",
+      "P15",
+      "P25",
+      "D37"
+    ],
+    "context": "Butler traces disputes over the control of international air routes between 1910 and 1928. Aircraft could cross borders more easily than railways. Governments still had to negotiate whose aircraft could fly through their airspace and on what terms.",
+    "reading": "P32"
   },
   {
     "id": "los-angeles",
@@ -358,8 +507,55 @@
     "question": "Which neighborhoods gain access to new work and which face a longer commute?",
     "refs": [
       "H24",
-      "H23"
-    ]
+      "H23",
+      "P20",
+      "P17",
+      "B07"
+    ],
+    "context": "Neil Smith links uneven development to the movement of capital. Try plotting the opening and closure of workplaces on the same map. A neighbourhood gaining investment and another losing jobs may be part of a single company’s decision.",
+    "reading": "P20"
+  },
+  {
+    "id": "budget",
+    "year": 1990,
+    "date": "1990–2004",
+    "place": "Brazil · municipalities",
+    "lat": -14.5,
+    "lon": -52,
+    "theme": "Space",
+    "type": "Municipal comparison",
+    "title": "A vote on the budget",
+    "story": "Imagine deciding between a new road and a sewer line. In some Brazilian municipalities residents could help set priorities for public spending. Sónia Gonçalves compared budgets and infant mortality across municipalities over time.",
+    "question": "An AI model ranks projects by recorded demand. Can residents add an urgent need the model missed?",
+    "refs": [
+      "A21",
+      "B12",
+      "B03",
+      "B11"
+    ],
+    "context": "Municipalities using participatory budgeting devoted a larger share of spending to health and sanitation. Infant mortality also fell. To judge whether participation made the difference, examine earlier trends and what led each town to adopt the process.",
+    "reading": "B12"
+  },
+  {
+    "id": "kilburn",
+    "year": 1991,
+    "date": "Jun 1991",
+    "place": "Kilburn · London",
+    "lat": 51.54,
+    "lon": -0.19,
+    "theme": "Space",
+    "type": "Essay published",
+    "title": "How far does a street extend?",
+    "story": "Doreen Massey walked readers along Kilburn High Road. Shops, newspapers and conversations connected the London street to other parts of the world. People standing on the same pavement could belong to very different networks.",
+    "question": "Which languages and opening hours would a clinic choose if it planned for the people passing its door?",
+    "refs": [
+      "H25",
+      "H36",
+      "P38",
+      "P23"
+    ],
+    "context": "Try a map that follows people through a day. A patient might sleep in one borough, work in another and collect medicine on the way home. A map based only on residence assigns that entire journey to the first borough.",
+    "reading": "P38"
   },
   {
     "id": "forests",
@@ -374,8 +570,36 @@
     "story": "In Peluso’s study, communities used maps to assert claims to forest territory. The tools of official surveys can also serve people contesting state boundaries.",
     "question": "What uses of a forest become hard to show with fixed lines?",
     "refs": [
-      "H15"
-    ]
+      "H15",
+      "P19",
+      "P16",
+      "P20",
+      "D01",
+      "D29"
+    ],
+    "context": "Peluso’s earlier study of Java examines struggles over who could use forest resources. Compare Java with Kalimantan by drawing two maps of one woodland. One records ownership and the other shows who may gather particular products during each season.",
+    "reading": "P19"
+  },
+  {
+    "id": "abuja",
+    "year": 2001,
+    "date": "27 Apr 2001",
+    "place": "Abuja · Nigeria",
+    "lat": 9.06,
+    "lon": 7.49,
+    "theme": "Aid",
+    "type": "Budget pledge",
+    "title": "What does a promise of 15% buy?",
+    "story": "At the Abuja summit, African leaders pledged to aim for at least 15% of their annual budgets for health. A percentage makes national commitments easier to compare. A clinic still needs to know whether money arrives on time.",
+    "question": "After a donor leaves, which accounts could show whether the district can still pay outreach workers?",
+    "refs": [
+      "A39",
+      "B32",
+      "B13",
+      "B21"
+    ],
+    "context": "Suppose a budget falls from 100 to 80 units. Health spending of 12 units rises from 12% to 15% without buying a single extra shift. Compare the target with spending per resident and actual payments to local providers.",
+    "reading": "B32"
   },
   {
     "id": "farmer",
@@ -393,8 +617,14 @@
       "H33",
       "H34",
       "H35",
-      "G04"
-    ]
+      "G04",
+      "P48",
+      "P41",
+      "P49",
+      "B02"
+    ],
+    "context": "In AIDS and Accusation, Farmer traces how Haitians came to be blamed for the spread of HIV. Consider what happens when a place of origin becomes a label for risk. Who gets to contest that label once it enters official records?",
+    "reading": "P48"
   },
   {
     "id": "rosling",
@@ -411,8 +641,76 @@
     "refs": [
       "G01",
       "G02",
-      "G03"
-    ]
+      "G03",
+      "P36",
+      "P39",
+      "B41",
+      "B44"
+    ],
+    "context": "Diez-Roux distinguishes patterns among groups from relationships among individuals. Suppose the wealthier country has longer average life expectancy. To learn whether poorer households there share the advantage, we would need evidence about how health varies within each country.",
+    "reading": "P36"
+  },
+  {
+    "id": "indonesia",
+    "year": 2012,
+    "date": "2012",
+    "place": "Indonesia · village experiment",
+    "lat": -2.7,
+    "lon": 116,
+    "theme": "AI",
+    "type": "Field experiment",
+    "title": "Who recognizes a poor household?",
+    "story": "In 640 Indonesian villages, researchers compared a rule that used assets to estimate consumption with rankings by villagers and a combination of the two. The experiment offers a way to think about later automated aid systems.",
+    "question": "Which error would each approach make if a family still owned a motorbike after losing its income?",
+    "refs": [
+      "I06",
+      "D12",
+      "D11"
+    ],
+    "context": "The asset rule tracked the study’s consumption benchmark more closely than community rankings. Residents expressed greater satisfaction with community selection. They may have valued information or ideas of hardship that the benchmark omitted.",
+    "reading": "D12"
+  },
+  {
+    "id": "yobe",
+    "year": 2015,
+    "date": "2015 · Yobe",
+    "place": "Yobe State · Nigeria",
+    "lat": 12.3,
+    "lon": 11.7,
+    "theme": "Aid",
+    "type": "Health service study",
+    "title": "Who stays when staff leave?",
+    "story": "Conflict disrupted health services in Yobe State. Alastair Ager and colleagues collected accounts from three local government areas and asked local decision makers to draw connections between staffing, insecurity and continued access.",
+    "question": "What would staff and residents need to verify before a planner marked a service as restored?",
+    "refs": [
+      "A35",
+      "B17",
+      "B18",
+      "B19"
+    ],
+    "context": "One response depended on health workers from Yobe taking jobs when other staff left. A staffing total can recover while experience, workloads and travel costs change. Compare that possibility with reports of disrupted services in Cabo Delgado.",
+    "reading": "B17"
+  },
+  {
+    "id": "rwanda",
+    "year": 2015,
+    "date": "2015 · Rwanda",
+    "place": "Rwanda · national study",
+    "lat": -1.94,
+    "lon": 29.87,
+    "theme": "AI",
+    "type": "Prediction study",
+    "title": "Whose wealth can a phone reveal?",
+    "story": "Joshua Blumenstock and colleagues paired survey responses with patterns of mobile phone use in Rwanda. The survey gave researchers a way to test estimates of wealth before extending those estimates to a larger set of subscribers.",
+    "question": "What additional check would you require before using a district poverty map to decide which family receives cash?",
+    "refs": [
+      "I06",
+      "D10",
+      "D14",
+      "D17"
+    ],
+    "context": "A district estimate combines many predictions. Errors may cancel across households while remaining large enough to change one person’s eligibility. A survey of subscribers also leaves open what happens in homes without a working phone.",
+    "reading": "D10"
   },
   {
     "id": "sri-lanka",
@@ -427,8 +725,15 @@
     "story": "Sri Lanka took over financing vaccines previously supported by Gavi. The government had shared costs in advance. Existing purchasing systems and clinics helped sustain vaccination coverage.",
     "question": "Who had the budget, staff and authority to keep supplies moving when the donor withdrew?",
     "refs": [
-      "A19"
-    ]
+      "A19",
+      "P47",
+      "P39",
+      "E28",
+      "B21",
+      "B29"
+    ],
+    "context": "Whitehead and colleagues ask how to set targets for reducing health inequalities. Apply that question to Sri Lanka’s handover. Even if national vaccination coverage held steady, district figures could reveal that one community gained access while another lost it.",
+    "reading": "P47"
   },
   {
     "id": "onset",
@@ -448,8 +753,14 @@
       "A03",
       "A05",
       "A17",
-      "A21"
-    ]
+      "A21",
+      "E01",
+      "P30",
+      "E03",
+      "E19"
+    ],
+    "context": "Sérgio Chichava traces earlier encounters in Macomia and Ancuabe from late 2015 to mid-2017. His account includes responses by local Muslim communities. Starting the map in those districts gives residents a place in the history before the first major attack.",
+    "reading": "E01"
   },
   {
     "id": "audit",
@@ -464,8 +775,15 @@
     "story": "Gender Shades evaluated three commercial gender classification systems using parliamentary portraits from six countries. Error rates were highest for darker-skinned women in the audit. Rwanda locates one source of portraits.",
     "question": "What limits arise from using politicians and binary labels to evaluate these systems?",
     "refs": [
-      "I02"
-    ]
+      "I02",
+      "D27",
+      "P34",
+      "D02",
+      "D03",
+      "D36"
+    ],
+    "context": "Keyes examined how researchers define gender when they ask a computer to infer it from a face. A system could match every label in a two-category benchmark and still misrepresent people whose identities those labels exclude.",
+    "reading": "D27"
   },
   {
     "id": "care",
@@ -480,8 +798,14 @@
     "story": "A workshop helped develop the CARE principles for Indigenous data governance. They ask how communities can exercise authority over data use and share in its benefits.",
     "question": "Who should decide whether sensitive geography belongs in a training set?",
     "refs": [
-      "H19"
-    ]
+      "H19",
+      "D15",
+      "P26",
+      "P27",
+      "B09"
+    ],
+    "context": "Abebe and colleagues interviewed African data experts and turned their accounts into fictional characters. Try telling the story of a request for community data twice, once from the researcher’s perspective and once from a resident’s.",
+    "reading": "D15"
   },
   {
     "id": "cost",
@@ -496,8 +820,14 @@
     "story": "A health algorithm used spending as a measure of need. At equal scores, Black patients were sicker than White patients in the system studied. Unequal spending could travel into a new decision.",
     "question": "What would change if the target were illness itself?",
     "refs": [
-      "I03"
-    ]
+      "I03",
+      "D04",
+      "D05",
+      "D30",
+      "D38"
+    ],
+    "context": "In an Oakland experiment, Black men selected more preventive services after meeting a Black doctor than after meeting a doctor of another race. A spending record could reflect the circumstances of the consultation as well as the patient’s health.",
+    "reading": "D04"
   },
   {
     "id": "food",
@@ -513,8 +843,14 @@
     "question": "Which records connect a national disbursement to a local distribution?",
     "refs": [
       "A03",
-      "A01"
-    ]
+      "A01",
+      "E13",
+      "D18",
+      "D19",
+      "E18"
+    ],
+    "context": "Nunn and Qian used changes in US wheat harvests to study shifts in food shipments across countries. That approach highlights a puzzle for Mozambique. A poor harvest far from Cabo Delgado could change deliveries even if local demand stayed constant.",
+    "reading": "E13"
   },
   {
     "id": "lome",
@@ -529,8 +865,37 @@
     "story": "Novissi began emergency cash support for informal workers in areas including Greater Lomé. A later rural expansion changed how recipients were identified.",
     "question": "What information would the original eligibility rules require?",
     "refs": [
-      "I05"
-    ]
+      "I05",
+      "D07",
+      "D08",
+      "D12",
+      "E24"
+    ],
+    "context": "In urban Brazil, researchers found that Bolsa Família gave women more say in decisions about children’s schooling and health expenses. A follow-up study in Lomé could ask who received the payment and who decided how to spend it.",
+    "reading": "D07"
+  },
+  {
+    "id": "partners",
+    "year": 2020,
+    "date": "2020 · research",
+    "place": "Maputo · Mozambique and Angola comparison",
+    "lat": -25.97,
+    "lon": 32.57,
+    "theme": "Aid",
+    "type": "Qualitative study",
+    "title": "Who writes the research question?",
+    "story": "A partnership brought university staff from Angola and Mozambique into contact with European institutions. Isabel Craveiro and colleagues asked health academics how they experienced the collaboration and what they wanted to carry home.",
+    "question": "If a university supplies local records to train a model, what rights should survive the end of the grant?",
+    "refs": [
+      "A35",
+      "B23",
+      "B08",
+      "B09",
+      "B10",
+      "B22"
+    ],
+    "context": "An invitation to attend training and an invitation to write the grant give researchers different choices. Follow one decision from the proposal through data ownership to publication. At which stage can a partner redirect the work?",
+    "reading": "B23"
   },
   {
     "id": "novissi",
@@ -546,8 +911,35 @@
     "question": "How would someone without phone access reach the payment system?",
     "refs": [
       "I05",
-      "I06"
-    ]
+      "I06",
+      "D16",
+      "D09",
+      "D10",
+      "D13"
+    ],
+    "context": "In Afghanistan, researchers compared household surveys and phone records against the people an aid programme had selected. Combining the sources improved accuracy. For Togo, ask which households would appear in a survey yet leave no phone record.",
+    "reading": "D16"
+  },
+  {
+    "id": "water",
+    "year": 2021,
+    "date": "2021",
+    "place": "United States · data centres",
+    "lat": 39.1,
+    "lon": -98.3,
+    "theme": "AI",
+    "type": "Infrastructure review",
+    "title": "Where does a cloud service use water?",
+    "story": "A model may answer a question in one country while its servers run in another. David Mytton distinguishes water consumed at a data centre for cooling from water used elsewhere to generate its electricity.",
+    "question": "Would a public buyer learn enough from a vendor’s annual energy bill to compare two proposed sites?",
+    "refs": [
+      "I17",
+      "D40",
+      "D39",
+      "D41"
+    ],
+    "context": "A national electricity estimate can hide the burden on a particular water supply. Compare the site of the equipment, the source of power and the season of peak demand. Those boundaries change who has a stake in a computing contract.",
+    "reading": "D40"
   },
   {
     "id": "labour",
@@ -562,8 +954,14 @@
     "story": "Interviews in Nairobi and Gulu documented low pay and insecure work in parts of the AI supply chain. The experiences come from three offices, far from many applications of the resulting models.",
     "question": "Would a map of corporate headquarters reveal these jobs?",
     "refs": [
-      "I14"
-    ]
+      "I14",
+      "D35",
+      "D33",
+      "D36",
+      "D37"
+    ],
+    "context": "Anwar and Graham traced African workers’ contributions to technologies ranging from search engines to self-driving vehicles. Pick one product and mark three places on a map where people might label its data, commission the work and use the result.",
+    "reading": "D35"
   },
   {
     "id": "country-voice",
@@ -582,8 +980,17 @@
       "A35",
       "A36",
       "A37",
-      "A42"
-    ]
+      "A42",
+      "B15",
+      "D07",
+      "D11",
+      "D28",
+      "D31",
+      "B01",
+      "B05"
+    ],
+    "context": "Andrea Cornwall shows how words in development debates acquire competing meanings. Try replacing the promise of a stronger voice with a verb in a funding agreement. A right to comment and a right to veto give a community very different choices.",
+    "reading": "B15"
   },
   {
     "id": "guyana",
@@ -598,8 +1005,13 @@
     "story": "After Gavi support ended, vaccination coverage in Guyana exceeded a benchmark researchers built from countries that still received support. They chose weights to match Guyana’s earlier experience.",
     "question": "Could a national average hide places where children lost access? What would you check before crediting the withdrawal?",
     "refs": [
-      "A20"
-    ]
+      "A20",
+      "E29",
+      "E30",
+      "B29"
+    ],
+    "context": "In Bhutan, the Republic of Congo, Georgia, Moldova and Mongolia, transition teams examined vaccine purchasing and regulation alongside financing. For Guyana, comparing order dates with delivery dates could reveal interruptions hidden by annual coverage figures.",
+    "reading": "E29"
   },
   {
     "id": "bosnia",
@@ -614,8 +1026,13 @@
     "story": "The same study found vaccination coverage in Bosnia and Herzegovina fell well below its benchmark after Gavi support ended. The researchers compared national trajectories through 2020.",
     "question": "How would you distinguish a funding gap from changes in demand, reporting or other disruptions?",
     "refs": [
-      "A20"
-    ]
+      "A20",
+      "E32",
+      "E31",
+      "B29"
+    ],
+    "context": "In the Federation of Bosnia and Herzegovina, 38 health workers described their experience with vaccination. Interviews revealed gaps in reminders and limited time to talk with parents. A clinic could have vaccines available and still lose contact with families.",
+    "reading": "E32"
   },
   {
     "id": "tutoring",
@@ -630,8 +1047,13 @@
     "story": "Students in a trial made short-term gains in English with a package of guided tutoring, computers and extra learning time. The trial measured the package as a whole.",
     "question": "Which supports would a school need to reproduce this experience?",
     "refs": [
-      "I08"
-    ]
+      "I08",
+      "D20",
+      "D21",
+      "D22"
+    ],
+    "context": "In a separate maths trial, groups of four split into pairs. One pair worked with a tutor while the other used a computer. They switched the next day. How many hours of individual attention would that schedule allow in Nigeria?",
+    "reading": "D20"
   },
   {
     "id": "pause",
@@ -646,8 +1068,15 @@
     "story": "The US administration initiated a pause and review of foreign development assistance. Services relied on different awards, exemptions and implementation arrangements.",
     "question": "What local evidence would establish when a particular service stopped?",
     "refs": [
-      "A05"
-    ]
+      "A05",
+      "E34",
+      "E35",
+      "B31",
+      "B37",
+      "B38"
+    ],
+    "context": "Section 3 of the January order set a 90-day review period. It also allowed the Secretary of State to waive the pause for particular programmes. Two organizations working in the same district could therefore face different funding calendars.",
+    "reading": "E34"
   },
   {
     "id": "tests",
@@ -663,8 +1092,14 @@
     "question": "How could you separate fewer tests from fewer reports?",
     "refs": [
       "A06",
-      "A04"
-    ]
+      "A04",
+      "E14",
+      "E39",
+      "E43",
+      "B36"
+    ],
+    "context": "Saito and colleagues compared weekly records from 165 facilities in Angola, the Democratic Republic of the Congo, South Sudan and Zambia. A similar comparison in Mozambique would first need a list of clinics that submitted records each week.",
+    "reading": "E14"
   },
   {
     "id": "displaced",
@@ -680,8 +1115,14 @@
     "question": "How can a population on the move be included in a service coverage estimate?",
     "refs": [
       "A07",
-      "A11"
-    ]
+      "A11",
+      "E08",
+      "P30",
+      "D14",
+      "B45"
+    ],
+    "context": "UNICEF estimated that children made up 57% of nearly 7,000 people on the move in northern Mozambique in May 2025. Schools and clinics receiving those families could face a sudden increase in demand before local population estimates changed.",
+    "reading": "E08"
   },
   {
     "id": "soft-power",
@@ -699,8 +1140,14 @@
       "A39",
       "A40",
       "A38",
-      "A41"
-    ]
+      "A41",
+      "B31",
+      "E11",
+      "B33",
+      "B36"
+    ],
+    "context": "Pew asked people in the United States which kinds of foreign assistance they supported. The surveys in the PEPFAR study asked people in recipient countries how they viewed the US. Those two audiences can judge the same programme differently.",
+    "reading": "B31"
   },
   {
     "id": "transfer",
@@ -715,8 +1162,15 @@
     "story": "The State Department took over many USAID functions and ongoing awards. The inspector general later reported some active awards in 2026. Programme histories can include cancellation, continuation and transfer.",
     "question": "Which replacement providers, if any, reached the same people?",
     "refs": [
-      "A05"
-    ]
+      "A05",
+      "E06",
+      "P31",
+      "E35",
+      "E42",
+      "B38"
+    ],
+    "context": "USAID’s inspector general identified gaps in inventories and uncertainty about how to dispose of valuable equipment when awards ended. Following a single clinic vehicle from the old agreement to its new owner could reveal who can still make home visits.",
+    "reading": "E06"
   },
   {
     "id": "violence",
@@ -732,8 +1186,14 @@
     "question": "Which records and independent accounts could distinguish those explanations?",
     "refs": [
       "A08",
-      "A14"
-    ]
+      "A14",
+      "E25",
+      "P29",
+      "E07",
+      "E20"
+    ],
+    "context": "Raleigh and colleagues compared four databases of political violence. Each draws boundaries around the events it records. An analyst could test how the picture of Cabo Delgado changes when the count includes attacks on civilians alongside battles.",
+    "reading": "E25"
   },
   {
     "id": "moz-treatment",
@@ -750,8 +1210,14 @@
     "refs": [
       "A32",
       "A31",
-      "A33"
-    ]
+      "A33",
+      "E05",
+      "E04",
+      "E23",
+      "B33"
+    ],
+    "context": "In South Africa, Phillips and colleagues linked clinic, pharmacy and laboratory records for 617 women. Depending on how researchers defined continuous care, estimates ranged from 41% to 72%. The same people can appear to have very different histories across registers.",
+    "reading": "E05"
   },
   {
     "id": "cabo",
@@ -769,8 +1235,14 @@
       "A16",
       "A17",
       "A07",
-      "A08"
-    ]
+      "A08",
+      "E07",
+      "P30",
+      "E02",
+      "B17"
+    ],
+    "context": "In Macomia, an attack in May 2024 forced Médecins Sans Frontières to suspend work. Its teams began returning in April 2025. By July, the organization described a single functioning health centre struggling to serve displaced families.",
+    "reading": "E07"
   },
   {
     "id": "health-regionalism",
@@ -788,8 +1260,14 @@
       "A38",
       "A35",
       "A36",
-      "A44"
-    ]
+      "A44",
+      "B27",
+      "B06",
+      "B26",
+      "B28"
+    ],
+    "context": "A study of 76 regional organizations traced the health responsibilities they acquired between 1945 and 2015. When comparing them, look for a decision that members can enforce. Agreeing to share information may still leave each budget under national control.",
+    "reading": "B27"
   },
   {
     "id": "uganda-prevention",
@@ -806,8 +1284,14 @@
     "refs": [
       "A46",
       "A45",
-      "A43"
-    ]
+      "A43",
+      "E16",
+      "E40",
+      "B32",
+      "B35"
+    ],
+    "context": "Ugandan researchers have also warned that criminalization can deter people from seeking services. A decline in visits could reflect fear, a closed programme or both. Asking for names to resolve the uncertainty could itself expose people to harm.",
+    "reading": "E16"
   },
   {
     "id": "measuring",
@@ -823,8 +1307,16 @@
     "question": "If phones were the only evidence, how would the conclusion change?",
     "refs": [
       "I07",
-      "I06"
-    ]
+      "I06",
+      "D17",
+      "P38",
+      "D10",
+      "D16",
+      "D19",
+      "B34"
+    ],
+    "context": "In Haiti, phone records predicted household wealth more accurately than food spending. Surveys detected an increase in spending after emergency cash payments. The phone estimates left too much uncertainty to establish that gain.",
+    "reading": "D17"
   },
   {
     "id": "impact-estimates",
@@ -841,8 +1333,14 @@
     "refs": [
       "A24",
       "A25",
-      "A23"
-    ]
+      "A23",
+      "E37",
+      "P49",
+      "B35",
+      "B40"
+    ],
+    "context": "Hontelez and colleagues modelled four scenarios across seven African countries through 2030. In one scenario, treatment disruption depended on the share of national HIV funding that came from PEPFAR. Local reliance on a particular provider could differ sharply.",
+    "reading": "E37"
   },
   {
     "id": "delhi-tb",
@@ -860,8 +1358,15 @@
       "A47",
       "G09",
       "H33",
-      "A25"
-    ]
+      "A25",
+      "B40",
+      "P41",
+      "P48",
+      "D04",
+      "B39"
+    ],
+    "context": "Mandal and colleagues model the possible worldwide effects of reductions in TB funding. The family’s account adds a cost that a projection of deaths cannot express. A wage lost this week can change which household member can afford the next trip.",
+    "reading": "B40"
   },
   {
     "id": "bihar-visits",
@@ -879,8 +1384,14 @@
       "A47",
       "G09",
       "A21",
-      "H33"
-    ]
+      "H33",
+      "B39",
+      "P49",
+      "B14",
+      "B19"
+    ],
+    "context": "A separate Bihar study followed people enrolled in a private-sector support programme during the first year of COVID-19. The enrolment list gives that study a denominator. Families who never reached the programme remain outside it.",
+    "reading": "B39"
   },
   {
     "id": "deliveries",
@@ -895,8 +1406,14 @@
     "story": "WFP reported reaching 247,800 people in April, equivalent to 58% of its two-month target while distributions continued. A target describes a plan. Total need requires a separate estimate.",
     "question": "Could a programme meet its goal while many people remain unserved?",
     "refs": [
-      "A09"
-    ]
+      "A09",
+      "E12",
+      "D18",
+      "E09",
+      "E17"
+    ],
+    "context": "In Kenya, Ryan Jablonski mapped projects financed by multilateral donors between 1992 and 2010 to examine electoral influence on where aid went. In Mozambique, comparing delivery locations with independent estimates of hunger would help test competing explanations for allocation.",
+    "reading": "E12"
   },
   {
     "id": "conflict-study",
@@ -912,8 +1429,14 @@
     "question": "Why might a place with accountable institutions fare better? What would you need to know about one town?",
     "refs": [
       "A18",
-      "A11"
-    ]
+      "A11",
+      "E26",
+      "E21",
+      "E22",
+      "B34"
+    ],
+    "context": "Althaus and colleagues distinguish 19 ways that event data can go wrong. Consider a district where local reporting stops. A fall in recorded incidents might reflect the loss of observers, a possibility worth checking before drawing conclusions about peace.",
+    "reading": "E26"
   },
   {
     "id": "xolobeni",
@@ -929,8 +1452,14 @@
     "question": "When could making a community map public expose people to harm?",
     "refs": [
       "H20",
-      "H19"
-    ]
+      "H19",
+      "P28",
+      "P42",
+      "D01",
+      "D31"
+    ],
+    "context": "William Beinart examines land disputes in the Eastern Cape. Read a map of customary use beside a legal claim. A route to a fishing ground may show shared access even when no one holds a separate title to the path.",
+    "reading": "P28"
   },
   {
     "id": "ward-alert",
@@ -947,8 +1476,17 @@
     "refs": [
       "I21",
       "I22",
-      "H33"
-    ]
+      "H33",
+      "D46",
+      "P40",
+      "D45",
+      "B04",
+      "B16",
+      "B19",
+      "B30"
+    ],
+    "context": "Smith and colleagues reviewed maternal death reporting in ten countries. They identified the importance of teams being able to discuss mistakes without fear of blame. In Cambodia, how could a midwife report an unanswered alert safely?",
+    "reading": "D46"
   },
   {
     "id": "ogun-view",
@@ -965,8 +1503,15 @@
     "refs": [
       "I20",
       "G09",
-      "H20"
-    ]
+      "H20",
+      "D44",
+      "P23",
+      "P42",
+      "B04",
+      "B22"
+    ],
+    "context": "A separate study at Oyan Dam examined how people use water for farming and domestic needs. Akinyemi and colleagues collected water quality data in December 2020. Which everyday uses might a single photograph taken in July miss?",
+    "reading": "D44"
   },
   {
     "id": "pulse",
@@ -982,8 +1527,14 @@
     "question": "If the hardest-hit groups could no longer reply, how would you find out which communities still had access to HIV services?",
     "refs": [
       "A23",
-      "A15"
-    ]
+      "A15",
+      "E44",
+      "E15",
+      "E36",
+      "B14"
+    ],
+    "context": "A separate survey by Brazier and colleagues covered 32 countries. Urban settings accounted for 86% of responding sites. A team assessing rural access could start by asking which providers were absent from the survey and who still hears from them.",
+    "reading": "E44"
   },
   {
     "id": "ai-winners",
@@ -999,8 +1550,15 @@
     "question": "A clinic keeps a donor’s AI tool. If staff save an hour each day, who decides whether to shorten queues, cut paid hours or expand outreach?",
     "refs": [
       "I18",
-      "I19"
-    ]
+      "I19",
+      "D33",
+      "D39",
+      "D40",
+      "D41",
+      "D43"
+    ],
+    "context": "Across French firms, Aghion and colleagues found employment grew where firms adopted AI for computer security and fell where they used it for administration. A national adoption rate could combine both changes and conceal who gained jobs.",
+    "reading": "D33"
   },
   {
     "id": "dhaka-measles",
@@ -1017,8 +1575,15 @@
     "refs": [
       "A48",
       "A49",
-      "G09"
-    ]
+      "G09",
+      "B43",
+      "P47",
+      "B28",
+      "B41",
+      "B42"
+    ],
+    "context": "The April launch announcement set out an initial campaign in 30 subdistricts. The June report describes a nationwide campaign. The targets refer to different populations, so comparing their percentages alone would tell a misleading story about progress.",
+    "reading": "B43"
   },
   {
     "id": "pepfar",
@@ -1037,8 +1602,36 @@
       "A26",
       "A27",
       "A12",
-      "A21"
-    ]
+      "A21",
+      "E33",
+      "E38",
+      "E41",
+      "B35"
+    ],
+    "context": "In Rakai, Uganda, researchers tracked children in 28 communities. The share who had lost a parent fell from 21.5% in 2003–04 to 6.3% in 2020–22. That longer history raises questions about family wellbeing that clinic records alone cannot answer.",
+    "reading": "E33"
+  },
+  {
+    "id": "nepal",
+    "year": 2026,
+    "date": "29 Sep 2026",
+    "place": "Rasuwa · Nepal",
+    "lat": 28.07,
+    "lon": 85.31,
+    "theme": "Aid",
+    "type": "Flood reporting",
+    "title": "When the responders need help",
+    "story": "After floods in Nepal, reporters Tanka Dhakal and Bhagirathi Pandit described damaged health posts and families searching for missing health workers. A map of buildings captures only part of what was lost.",
+    "question": "If a district stops reporting after a flood, how should an aid dashboard display that silence?",
+    "refs": [
+      "G09",
+      "B45",
+      "B16",
+      "B18",
+      "B30"
+    ],
+    "context": "A surviving building may have no staff. A displaced team may be working elsewhere. Compare a facility inventory with staff accounts and travel times before deciding that an area has enough help. Protect the privacy of missing people and their families.",
+    "reading": "B45"
   },
   {
     "id": "japan",
@@ -1054,8 +1647,14 @@
     "question": "Which services, locations and time periods overlap?",
     "refs": [
       "A10",
-      "A03"
-    ]
+      "A03",
+      "E09",
+      "E10",
+      "E27",
+      "B37"
+    ],
+    "context": "The September food security analysis estimated 1.19 million people facing crisis or worse in 46 districts during July to September 2026. Its projection for October 2026 through March 2027 rose to 1.84 million. Timing changes the comparison.",
+    "reading": "E09"
   },
   {
     "id": "connectivity",
@@ -1072,8 +1671,16 @@
     "refs": [
       "G05",
       "I04",
-      "I12"
-    ]
+      "I12",
+      "D06",
+      "P23",
+      "D32",
+      "D34",
+      "D39",
+      "D41"
+    ],
+    "context": "Pires and colleagues tested whether a language model could apply a task learned in one language to another. It worked best between languages with similar structures. Two households with identical broadband could still receive different service in their preferred languages.",
+    "reading": "D06"
   },
   {
     "id": "monitoring",
@@ -1089,8 +1696,15 @@
     "question": "If an AI system ranks need by recorded visits, what happens to a community that loses the people who count them?",
     "refs": [
       "A15",
-      "A04"
-    ]
+      "A04",
+      "E39",
+      "P26",
+      "D46",
+      "B11",
+      "B23"
+    ],
+    "context": "The World Health Organization offers a way to check reported treatment counts against a sample of records. A programme could pass that check and still miss people who never reached a facility. Community interviews could help identify the gap.",
+    "reading": "E39"
   },
   {
     "id": "survey-ai",
@@ -1106,8 +1720,13 @@
     "question": "Which denominator would make those measures comparable?",
     "refs": [
       "I13",
-      "I11"
-    ]
+      "I11",
+      "D43",
+      "D34",
+      "D42"
+    ],
+    "context": "Misra and colleagues used Microsoft usage records to estimate the share of working-age people using AI. They adjusted for device access and mobile use. What would you need to know about people outside Microsoft’s reach to check that estimate?",
+    "reading": "D43"
   },
   {
     "id": "appeal",
@@ -1123,8 +1742,15 @@
     "question": "Compare appeal completion, waiting time and successful inclusion by access to a device. Who could still be missing?",
     "refs": [
       "I06",
-      "I07"
-    ]
+      "I07",
+      "D08",
+      "D12",
+      "D13",
+      "D23",
+      "D30"
+    ],
+    "context": "In Togo, Aiken and colleagues found evidence of sharing for 22% of SIM cards in their study. In this imagined appeals process, a confirmation message could reach someone else first. How could an applicant choose a private reply?",
+    "reading": "D08"
   },
   {
     "id": "commons",
@@ -1142,7 +1768,13 @@
       "H19",
       "A15",
       "I04",
-      "A45"
-    ]
+      "A45",
+      "D14",
+      "D06",
+      "D15",
+      "B03"
+    ],
+    "context": "In a separate study of mobile phone records, four observations of place and time uniquely distinguished 95% of people in the sample. Before sharing the fictional relief register, ask which location details staff actually need to resolve a claim.",
+    "reading": "D14"
   }
 ]

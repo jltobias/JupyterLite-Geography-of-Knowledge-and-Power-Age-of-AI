@@ -137,12 +137,18 @@ function update() {
   if (hadFocus) tick.focus({preventScroll:true});
   $("kind").textContent = active.date + " · " + (theme === "Futures" ? "Imagined scenario" : active.type);
   for (const field of ["title","story","question","place"]) $(field).textContent = active[field];
+  const citation = document.createElement("a");
+  citation.href = "../REFERENCES.html#" + active.reading;
+  citation.textContent = "[" + active.reading + "]";
+  citation.setAttribute("aria-label", "Read source " + active.reading + " and its connection to this stop");
+  $("context").replaceChildren(active.context + " ",citation);
   document.title = active.title + " · Geography of Knowledge and Power";
   $("sources").textContent = theme === "Futures" ? "Background" : "Sources";
   for (const id of active.refs) {
     const a = document.createElement("a");
     a.href = "../REFERENCES.html#" + id;
     a.textContent = id;
+    if (id === active.reading) a.className = "featured";
     $("sources").append(a);
   }
   $("position").textContent = "Approximate location · Drag or use arrow keys to " + (globe ? "rotate" : "pan");

@@ -1,0 +1,1290 @@
+{
+  "P01": {
+    "parent": "H01",
+    "locator": "List of abbreviations, PTT and introduction note 1",
+    "citation": "Cameron, G. G. (1948). Persepolis Treasury Tablets. Oriental Institute Publications 65, University of Chicago.",
+    "url": "https://isac.uchicago.edu/publications/persepolis-treasury-tablets",
+    "reason": "Compare treasury payments with ration records to identify different forms of official authorization."
+  },
+  "P02": {
+    "parent": "H01",
+    "locator": "List of abbreviations, entry for the tablet in Persepolis II, p. 53",
+    "citation": "Schmidt, E. F. (1957). Persepolis II: Contents of the Treasury and Other Discoveries. Oriental Institute Publications 69, University of Chicago.",
+    "url": "https://isac.uchicago.edu/publications/persepolis-ii-treasury-and-other-discoveries",
+    "reason": "Place the written account in the material setting where administrators kept it."
+  },
+  "P03": {
+    "parent": "H02",
+    "locator": "Pastuch, link to the manuscript in the World Digital Library",
+    "citation": "Al-Idrisi, M. (1154). The Excursion of the One Who Yearns to Penetrate the Horizons. Manuscript copy dated 1250–1325, Library of Congress, item 2021667394.",
+    "url": "https://www.loc.gov/item/2021667394/",
+    "reason": "Inspect how the manuscript divides the world into sections and what the surviving copy omits."
+  },
+  "P04": {
+    "parent": "H02",
+    "locator": "Pastuch, further reading, Ahmad",
+    "citation": "Ahmad, S. M. (1995). A History of Arab-Islamic Geography: 9th–16th Century A.D. Al al-Bayt University.",
+    "url": "https://www.loc.gov/item/96965047/",
+    "reason": "Trace the traditions of geographic scholarship behind a map commissioned at a European court."
+  },
+  "P05": {
+    "parent": "H03",
+    "locator": "Crossref S1045663524000233_ref29",
+    "citation": "Mundy, B. E. (1996). The Mapping of New Spain: Indigenous Cartography and the Maps of the Relaciones Geográficas. University of Chicago Press.",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb372045408",
+    "reason": "Compare Indigenous mapmaking conventions with the questions imperial officials asked."
+  },
+  "P06": {
+    "parent": "H04",
+    "locator": "UCL Bentham Project, Further reading, Brunon-Ernst",
+    "citation": "Brunon-Ernst, A. (Ed.). (2012). Beyond Foucault: New Perspectives on Bentham’s Panopticon. Ashgate.",
+    "url": "https://www.routledge.com/beyond-foucault-new-perspectives-on-benthams-panopticon/brunon-ernst/p/book/9780754668435",
+    "reason": "Compare the different versions of Bentham’s design with the surveillance model Foucault drew from them."
+  },
+  "P07": {
+    "parent": "H05",
+    "locator": "Crossref BIB10",
+    "citation": "Chave, S. P. W. (1958). Henry Whitehead and Cholera in Broad Street. Medical History, 2(2), 92–108.",
+    "url": "https://doi.org/10.1017/S0025727300023504",
+    "reason": "Recover Henry Whitehead’s neighbourhood knowledge alongside Snow’s map."
+  },
+  "P08": {
+    "parent": "H05",
+    "locator": "Crossref BIB104",
+    "citation": "Dorn, M., & Laws, G. (1994). Social Theory, Body Politics, and Medical Geography: Extending Kearns's Invitation. The Professional Geographer, 46(1), 106–110.",
+    "url": "https://doi.org/10.1111/j.0033-0124.1994.00106.x",
+    "reason": "Ask who defines the body being observed and whose account becomes clinical evidence."
+  },
+  "P09": {
+    "parent": "H05",
+    "locator": "Crossref BIB22",
+    "citation": "Gilbert, E. W. (1958). Pioneer Maps of Health and Disease in England. The Geographical Journal, 124(2), 172–183.",
+    "url": "https://doi.org/10.2307/1790244",
+    "reason": "Place the pump map in a longer history of making disease visible to public authorities."
+  },
+  "P10": {
+    "parent": "H05",
+    "locator": "Crossref BIB75",
+    "citation": "Vandenbroucke, J. P., Rooda, H. M. E., & Beukers, H. (1991). Who Made John Snow a Hero? American Journal of Epidemiology, 133(10), 967–973.",
+    "url": "https://doi.org/10.1093/oxfordjournals.aje.a115816",
+    "reason": "Examine how later writers selected one investigator to represent a collective inquiry."
+  },
+  "P11": {
+    "parent": "H06",
+    "locator": "Library of Congress catalogue notes, title source LOT 11931, no. 1",
+    "citation": "Du Bois, W. E. B. (1900). The Georgia Negro: A Social Study. Title chart, Library of Congress, Prints and Photographs Division, LOT 11931, no. 1.",
+    "url": "https://www.loc.gov/item/2013650420/",
+    "reason": "Read the exhibition series’ title chart alongside its county map to see how Du Bois framed the study."
+  },
+  "P12": {
+    "parent": "H07",
+    "locator": "Collège de France, Bibliographie sélective, 1966",
+    "citation": "Foucault, M. (1966). Les mots et les choses: Une archéologie des sciences humaines. Gallimard.",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb33009419g",
+    "reason": "Consider when a particular way of classifying people becomes accepted as knowledge."
+  },
+  "P13": {
+    "parent": "H07",
+    "locator": "Collège de France, Bibliographie sélective, 1969",
+    "citation": "Foucault, M. (1969). L’Archéologie du savoir. Gallimard.",
+    "url": "https://www.gallimard.fr/catalogue/l-archeologie-du-savoir/9782070269990",
+    "reason": "Ask which rules make some statements possible within an archive and exclude others."
+  },
+  "P14": {
+    "parent": "H07",
+    "locator": "Biographical reading in the linked Wikipedia bibliography, Macey 1993",
+    "citation": "Macey, D. (1993). The Lives of Michel Foucault. Hutchinson. Reissued by Verso.",
+    "url": "https://www.versobooks.com/products/738-the-lives-of-michel-foucault",
+    "reason": "Compare a biographer’s account of Foucault’s changing intellectual commitments with the institutional timeline."
+  },
+  "P15": {
+    "parent": "H12",
+    "locator": "Interview footnote 2, Bodin, Paris 1577",
+    "citation": "Bodin, J. (1576). Les six livres de la République. Paris. Foucault cites the 1577 edition.",
+    "url": "https://www.bnf.fr/fr/mediatheque/les-six-livres-de-la-republique-de-j-bodin",
+    "reason": "Compare the authority to govern a territory with the means of moving people through it."
+  },
+  "P16": {
+    "parent": "H14",
+    "locator": "Wiley reprint 10.1002/9780470979587.ch8 bibliography, Harley 1988c",
+    "citation": "Harley, J. B. (1988). Silences and secrecy: The hidden agenda of cartography in early modern Europe. Imago Mundi, 40(1), 57–76.",
+    "url": "https://doi.org/10.1080/03085698808592639",
+    "reason": "Identify what a mapmaker could deliberately withhold and what a later viewer can recover."
+  },
+  "P17": {
+    "parent": "H14",
+    "locator": "Wiley reprint 10.1002/9780470979587.ch8 bibliography, Gregory 1987",
+    "citation": "Gregory, D. (1987). Postmodernism and the politics of social theory. Environment and Planning D: Society and Space, 5(3), 245–248.",
+    "url": "https://doi.org/10.1068/d050245",
+    "reason": "Consider the political consequences of choosing one spatial explanation of a city over another."
+  },
+  "P18": {
+    "parent": "H15",
+    "locator": "Crossref e_1_2_1_23_1",
+    "citation": "Kain, R. J. P., & Baigent, E. (1992). The Cadastral Map in the Service of the State: A History of Property Mapping. University of Chicago Press.",
+    "url": "https://doi.org/10.7208/chicago/9780226764634.001.0001",
+    "reason": "Compare the state’s need to identify taxable property with the surveyor’s choice of boundaries."
+  },
+  "P19": {
+    "parent": "H15",
+    "locator": "Crossref e_1_2_1_35_1",
+    "citation": "Peluso, N. L. (1992). Rich Forests, Poor People: Resource Control and Resistance in Java. University of California Press.",
+    "url": "https://doi.org/10.1525/9780520915534",
+    "reason": "Compare forest access and local resistance in Java with the competing maps of Kalimantan."
+  },
+  "P20": {
+    "parent": "H15",
+    "locator": "Crossref e_1_2_1_46_1",
+    "citation": "Smith, N. (1984). Uneven Development: Nature, Capital, and the Production of Space. Basil Blackwell. Third edition, University of Georgia Press, 2008.",
+    "url": "https://www.ugapress.org/9780820330990/uneven-development/",
+    "reason": "Ask how investment changes the value of particular urban districts or forest lands."
+  },
+  "P21": {
+    "parent": "H16",
+    "locator": "Crossref atypb4",
+    "citation": "England, K. V. L. (1994). Getting Personal: Reflexivity, Positionality, and Feminist Research. The Professional Geographer, 46(1), 80–89.",
+    "url": "https://doi.org/10.1111/j.0033-0124.1994.00080.x",
+    "reason": "Ask how the researcher’s position influences who can challenge an interview question."
+  },
+  "P22": {
+    "parent": "H17",
+    "locator": "Crossref atypb1",
+    "citation": "González Casanova, P. (1965). Internal colonialism and national development. Studies in Comparative International Development, 1(4), 27–37.",
+    "url": "https://doi.org/10.1007/BF02800542",
+    "reason": "Trace how colonial inequalities can persist inside a national development programme."
+  },
+  "P23": {
+    "parent": "H18",
+    "locator": "Crossref e_1_2_10_21_1",
+    "citation": "Graham, M., & Zook, M. (2013). Augmented Realities and Uneven Geographies: Exploring the Geolinguistic Contours of the Web. Environment and Planning A: Economy and Space, 45(1), 77–99.",
+    "url": "https://doi.org/10.1068/a44674",
+    "reason": "Compare what a place looks like online to readers who search in different languages."
+  },
+  "P24": {
+    "parent": "H18",
+    "locator": "Crossref e_1_2_10_31_1",
+    "citation": "Kitchin, R., & Dodge, M. (2007). Rethinking maps. Progress in Human Geography, 31(3), 331–344.",
+    "url": "https://doi.org/10.1177/0309132507077082",
+    "reason": "Follow how the meaning of a map changes with its users and display setting."
+  },
+  "P25": {
+    "parent": "H18",
+    "locator": "Crossref e_1_2_10_32_1",
+    "citation": "Kitchin, R., & Dodge, M. (2011). Code/Space: Software and Everyday Life. The MIT Press.",
+    "url": "https://doi.org/10.7551/mitpress/9780262042482.001.0001",
+    "reason": "Compare software that controls movement with the physical infrastructure that carries people."
+  },
+  "P26": {
+    "parent": "H19",
+    "locator": "Crossref key20201104040024_B26",
+    "citation": "Kukutai, T., & Walter, M. (2015). Recognition and indigenizing official statistics: Reflections from Aotearoa New Zealand and Australia. Statistical Journal of the IAOS, 31(2), 317–326.",
+    "url": "https://doi.org/10.3233/sji-150896",
+    "reason": "Ask what official statistics would count if Indigenous communities helped choose the categories."
+  },
+  "P27": {
+    "parent": "H19",
+    "locator": "Crossref key20201104040024_B54",
+    "citation": "Tsosie, R. (1997). Indigenous Peoples' Claims to Cultural Property: A Legal Perspective. Museum Anthropology, 21(3), 5–11.",
+    "url": "https://doi.org/10.1525/mua.1997.21.3.5",
+    "reason": "Distinguish competing legal claims to cultural knowledge from a general permission to publish."
+  },
+  "P28": {
+    "parent": "H20",
+    "locator": "Crossref e_1_3_4_16_1",
+    "citation": "Beinart, W. (2021). Restitution and Land Rights in the Eastern Cape: The Hlolweni, Mgungundlovu and Xolobeni Cases. Land, Law and Chiefs in Rural South Africa, 247–265.",
+    "url": "https://doi.org/10.18772/22021056796.18",
+    "reason": "Compare local histories of land restitution in the Eastern Cape with the territory shown on a digital map."
+  },
+  "P29": {
+    "parent": "H20",
+    "locator": "Crossref e_1_3_4_56_1",
+    "citation": "Mbembe, A. (2003). Necropolitics. Public Culture, 15(1), 11–40.",
+    "url": "https://doi.org/10.1215/08992363-15-1-11",
+    "reason": "Ask how control over a territory can determine whose safety authorities protect."
+  },
+  "P30": {
+    "parent": "H22",
+    "locator": "Crossref S0021853714000395_ref12",
+    "citation": "Isaacman, A., & Isaacman, B. (2013). Dams, Displacement and the Delusion of Development. Ohio University Press.",
+    "url": "https://doi.org/10.1353/book.22451",
+    "reason": "Compare displacement around Mozambique’s Cahora Bassa dam with the different pressures on households in Cabo Delgado."
+  },
+  "P31": {
+    "parent": "H22",
+    "locator": "Crossref S0021853714000395_ref3",
+    "citation": "Ferguson, J. (1990). The Anti-Politics Machine: “Development,” Depoliticization, and Bureaucratic Power in Lesotho. Cambridge University Press. University of Minnesota Press edition, 1994.",
+    "url": "https://www.upress.umn.edu/9781452965765/anti-politics-machine/",
+    "reason": "Examine how a project can expand administrative authority even if its stated development goals go unmet."
+  },
+  "P32": {
+    "parent": "H27",
+    "locator": "Crossref bibr7-a3698",
+    "citation": "Butler, D. L. (2001). Technogeopolitics and the struggle for control of world air routes, 1910–1928. Political Geography, 20(5), 635–658.",
+    "url": "https://doi.org/10.1016/S0962-6298%2801%2900006-3",
+    "reason": "Compare the contest over air routes with military and commercial uses of railways."
+  },
+  "P33": {
+    "parent": "H27",
+    "locator": "Crossref bibr21-a3698",
+    "citation": "Graham, S. (1998). Spaces of Surveillant Simulation: New Technologies, Digital Representations, and Material Geographies. Environment and Planning D: Society and Space, 16(4), 483–504.",
+    "url": "https://doi.org/10.1068/d160483",
+    "reason": "Trace how a digital representation can change who is visible to an observer."
+  },
+  "P34": {
+    "parent": "H27",
+    "locator": "Crossref bibr23-a3698",
+    "citation": "Graham, S., & Wood, D. (2003). Digitizing Surveillance: Categorization, Space, Inequality. Critical Social Policy, 23(2), 227–248.",
+    "url": "https://doi.org/10.1177/0261018303023002006",
+    "reason": "Follow the step from surveillance to categories that distribute opportunities unequally."
+  },
+  "P35": {
+    "parent": "H28",
+    "locator": "Crossref CIT0002",
+    "citation": "Basta, L. A., Richmond, T. S., & Wiebe, D. J. (2010). Neighborhoods, daily activities, and measuring health risks experienced in urban environments. Social Science & Medicine, 71(11), 1943–1950.",
+    "url": "https://doi.org/10.1016/j.socscimed.2010.09.008",
+    "reason": "Compare an administrative neighbourhood with the places residents visit in a day."
+  },
+  "P36": {
+    "parent": "H28",
+    "locator": "Crossref CIT0008",
+    "citation": "Diez-Roux, A. V. (1998). Bringing context back into epidemiology: variables and fallacies in multilevel analysis. American Journal of Public Health, 88(2), 216–222.",
+    "url": "https://doi.org/10.2105/AJPH.88.2.216",
+    "reason": "Test whether an association between areas can support a claim about individual residents."
+  },
+  "P37": {
+    "parent": "H28",
+    "locator": "Crossref CIT0013",
+    "citation": "Fotheringham, A. S., & Wong, D. W. S. (1991). The Modifiable Areal Unit Problem in Multivariate Statistical Analysis. Environment and Planning A: Economy and Space, 23(7), 1025–1044.",
+    "url": "https://doi.org/10.1068/a231025",
+    "reason": "Ask how a change in county boundaries could alter a pattern on the exhibit map."
+  },
+  "P38": {
+    "parent": "H28",
+    "locator": "Crossref CIT0025",
+    "citation": "Kwan, M. P. (2009). From place-based to people-based exposure measures. Social Science & Medicine, 69(9), 1311–1313.",
+    "url": "https://doi.org/10.1016/j.socscimed.2009.07.013",
+    "reason": "Compare residence with daily mobility when deciding whom a geographic indicator represents."
+  },
+  "P39": {
+    "parent": "H29",
+    "locator": "Crossref 1059_CR4",
+    "citation": "Weiss, D. J. et al. (2018). A global map of travel time to cities to assess inequalities in accessibility in 2015. Nature, 553(7688), 333–336.",
+    "url": "https://doi.org/10.1038/nature25181",
+    "reason": "Compare travel time to urban centres with the more specific journeys needed to obtain health care."
+  },
+  "P40": {
+    "parent": "H29",
+    "locator": "Crossref 1059_CR10",
+    "citation": "Thaddeus, S., & Maine, D. (1994). Too far to walk: Maternal mortality in context. Social Science & Medicine, 38(8), 1091–1110.",
+    "url": "https://doi.org/10.1016/0277-9536%2894%2990226-7",
+    "reason": "Distinguish delays in seeking, reaching and receiving care when assessing a new alert system."
+  },
+  "P41": {
+    "parent": "H29",
+    "locator": "Crossref 1059_CR23",
+    "citation": "Gulliford, M. et al. (2002). What does 'access to health care' mean? Journal of Health Services Research & Policy, 7(3), 186–188.",
+    "url": "https://doi.org/10.1258/135581902760082517",
+    "reason": "Distinguish the availability of a service from a household’s ability to use it."
+  },
+  "P42": {
+    "parent": "H29",
+    "locator": "Crossref 1059_CR29",
+    "citation": "Goodchild, M. F. (2007). Citizens as sensors: the world of volunteered geography. GeoJournal, 69(4), 211–221.",
+    "url": "https://doi.org/10.1007/s10708-007-9111-y",
+    "reason": "Ask what recognition community contributors receive when their observations become map data."
+  },
+  "P43": {
+    "parent": "H30",
+    "locator": "Crossref ref10",
+    "citation": "Evangelisti, S. (2007). Nuns: A History of Convent Life 1450–1700. Oxford University Press.",
+    "url": "https://doi.org/10.1093/oso/9780192804358.001.0001",
+    "reason": "Compare daily life inside the Goa convent with the histories of women’s religious communities elsewhere."
+  },
+  "P44": {
+    "parent": "H30",
+    "locator": "Crossref ref15",
+    "citation": "Kinkaid, E. (2020). Re-encountering Lefebvre: Toward a critical phenomenology of social space. Environment and Planning D: Society and Space, 38(1), 167–186.",
+    "url": "https://doi.org/10.1177/0263775819854765",
+    "reason": "Read the convent through bodily experience as well as the formal design of a space."
+  },
+  "P45": {
+    "parent": "H30",
+    "locator": "Crossref ref23, journal lists 2021 online",
+    "citation": "Oliveira, R. M. V. (2021). Cartas de freiras: Os dois lados de uma crise conventual na Goa setecentista. Prajna: Revista de Culturas Orientais, 1(1), 149–176.",
+    "url": "https://doi.org/10.56120/prco.v1i1.8",
+    "reason": "Compare the competing accounts preserved in the sisters’ letters during the Goa convent crisis."
+  },
+  "P46": {
+    "parent": "H34",
+    "locator": "Crossref p_1",
+    "citation": "Alston, P. (1984). Conjuring Up New Human Rights: A Proposal For Quality Control. American Journal of International Law, 78(3), 607–621.",
+    "url": "https://doi.org/10.2307/2202599",
+    "reason": "Ask who can establish a new human rights claim and what evidence should justify it."
+  },
+  "P47": {
+    "parent": "H34",
+    "locator": "Crossref p_66",
+    "citation": "Whitehead, M., Scott-Samuel, A., & Dahlgren, G. (1998). Setting targets to address inequalities in health. The Lancet, 351(9111), 1279–1282.",
+    "url": "https://doi.org/10.1016/S0140-6736%2898%2903302-9",
+    "reason": "Compare success against a national health target with evidence that an inequality narrowed."
+  },
+  "P48": {
+    "parent": "H34",
+    "locator": "Crossref p_16",
+    "citation": "Farmer, P. (1992). AIDS and Accusation: Haiti and the Geography of Blame. University of California Press.",
+    "url": "https://www.ucpress.edu/books/aids-and-accusation/paper",
+    "reason": "Compare how stigma enters a person’s experience of illness in Haiti and in India."
+  },
+  "P49": {
+    "parent": "H34",
+    "locator": "Crossref p_19",
+    "citation": "Farmer, P. (1999). Infections and Inequalities: The Modern Plagues. University of California Press.",
+    "url": "https://www.ucpress.edu/books/infections-and-inequalities/paper",
+    "reason": "Trace how the availability of a treatment can diverge from a household’s ability to obtain it."
+  },
+  "D01": {
+    "parent": "I01",
+    "locator": "Reference 25",
+    "citation": "Obermeyer, N. J. (1998). The Evolution of Public Participation GIS. Cartography and Geographic Information Systems, 25(2), 65–66.",
+    "url": "https://doi.org/10.1559/152304098782594599",
+    "reason": "Trace the shift from consulting residents to giving them a role in making geographic information."
+  },
+  "D02": {
+    "parent": "I02",
+    "locator": "References, Klare et al. (2012), PDF p. 14",
+    "citation": "Klare, B. F., Burge, M. J., Klontz, J. C., Vorder Bruegge, R. W., & Jain, A. K. (2012). Face Recognition Performance: Role of Demographic Information. IEEE Transactions on Information Forensics and Security, 7(6), 1789–1801.",
+    "url": "https://doi.org/10.1109/TIFS.2012.2214212",
+    "reason": "A face recognition study provides a comparison for subgroup gaps in classification accuracy."
+  },
+  "D03": {
+    "parent": "I02",
+    "locator": "References, Angwin et al. (2016), PDF p. 13",
+    "citation": "Angwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016, May 23). Machine Bias. ProPublica.",
+    "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing",
+    "reason": "Compare how commercial classifiers and court risk scores distribute errors across groups."
+  },
+  "D04": {
+    "parent": "I03",
+    "locator": "Crossref reference key e_1_3_2_33_2",
+    "citation": "Alsan, M., Garrick, O., & Graziani, G. (2018). Does Diversity Matter for Health? Experimental Evidence from Oakland. National Bureau of Economic Research, Working Paper 24787.",
+    "url": "https://doi.org/10.3386/w24787",
+    "reason": "The Oakland experiment offers a way to study how the relationship between a clinician and a patient affects care."
+  },
+  "D05": {
+    "parent": "I03",
+    "locator": "Crossref reference key e_1_3_2_39_2 (preprint, published version linked)",
+    "citation": "Passi, S., & Barocas, S. (2019). Problem Formulation and Fairness. Proceedings of the Conference on Fairness, Accountability, and Transparency, 39–48.",
+    "url": "https://doi.org/10.1145/3287560.3287567",
+    "reason": "Examine who chooses the outcome a model predicts and who can challenge that choice."
+  },
+  "D06": {
+    "parent": "I04",
+    "locator": "References, Pires et al. (2019), p. 6291",
+    "citation": "Pires, T., Schlinger, E., & Garrette, D. (2019). How Multilingual is Multilingual BERT? Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 4996–5001.",
+    "url": "https://doi.org/10.18653/v1/p19-1493",
+    "reason": "A multilingual benchmark helps test whether a shared model works equally well across languages."
+  },
+  "D07": {
+    "parent": "I05",
+    "locator": "References, de Brauw et al. (2014), p. 30",
+    "citation": "de Brauw, A., Gilligan, D. O., Hoddinott, J., & Roy, S. (2014). The Impact of Bolsa Família on Women’s Decision-Making Power. World Development, 59, 487–504.",
+    "url": "https://doi.org/10.1016/j.worlddev.2013.02.003",
+    "reason": "Brazil’s transfer programme raises a second question about household authority after money reaches a recipient."
+  },
+  "D08": {
+    "parent": "I05",
+    "locator": "References, Aiken et al. (2021), p. 30",
+    "citation": "Aiken, E. L., Thakur, V., & Blumenstock, J. E. (2021). Phone Sharing and Cash Transfers in Togo: Quantitative Evidence from Mobile Phone Data. arXiv, 2111.00175.",
+    "url": "https://arxiv.org/abs/2111.00175",
+    "reason": "Phone sharing in Togo complicates the assumption that each device identifies one person entitled to support."
+  },
+  "D09": {
+    "parent": "I06",
+    "locator": "Crossref reference key 4484_CR12",
+    "citation": "Jean, N., Burke, M., Xie, M., Davis, W. M., Lobell, D. B., & Ermon, S. (2016). Combining satellite imagery and machine learning to predict poverty. Science, 353(6301), 790–794.",
+    "url": "https://doi.org/10.1126/science.aaf7894",
+    "reason": "Compare what a satellite proxy for poverty makes visible with what an administrative survey records."
+  },
+  "D10": {
+    "parent": "I06",
+    "locator": "Crossref reference key 4484_CR17",
+    "citation": "Blumenstock, J., Cadamuro, G., & On, R. (2015). Predicting poverty and wealth from mobile phone metadata. Science, 350(6264), 1073–1076.",
+    "url": "https://doi.org/10.1126/science.aac4420",
+    "reason": "Examine how the authors check phone-based predictions against independent measures of household resources."
+  },
+  "D11": {
+    "parent": "I06",
+    "locator": "Crossref reference key 4484_CR23",
+    "citation": "Alderman, H. (2002). Do local officials know something we don’t? Decentralization of targeted transfers in Albania. Journal of Public Economics, 83(3), 375–404.",
+    "url": "https://doi.org/10.1016/s0047-2727%2800%2900145-6",
+    "reason": "A study of local discretion in transfer allocation asks when district officials know more than a central office."
+  },
+  "D12": {
+    "parent": "I06",
+    "locator": "Crossref reference key 4484_CR25",
+    "citation": "Alatas, V., Banerjee, A., Hanna, R., Olken, B. A., & Tobias, J. (2012). Targeting the Poor: Evidence from a Field Experiment in Indonesia. American Economic Review, 102(4), 1206–1240.",
+    "url": "https://doi.org/10.1257/aer.102.4.1206",
+    "reason": "The Indonesian field experiment compares community selection with formal rules for identifying poverty."
+  },
+  "D13": {
+    "parent": "I06",
+    "locator": "Crossref reference key 4484_CR27",
+    "citation": "Brown, C., Ravallion, M., & van de Walle, D. (2018). A poor means test? Econometric targeting in Africa. Journal of Development Economics, 134, 109–124.",
+    "url": "https://doi.org/10.1016/j.jdeveco.2018.05.004",
+    "reason": "Compare the families an econometric means test misses with those excluded by a phone requirement."
+  },
+  "D14": {
+    "parent": "I06",
+    "locator": "Crossref reference key 4484_CR37",
+    "citation": "de Montjoye, Y. A., Hidalgo, C. A., Verleysen, M., & Blondel, V. D. (2013). Unique in the Crowd: The privacy bounds of human mobility. Scientific Reports, 3(1), 1376.",
+    "url": "https://doi.org/10.1038/srep01376",
+    "reason": "Mobility records raise privacy risks even when analysts remove names before sharing data."
+  },
+  "D15": {
+    "parent": "I06",
+    "locator": "Crossref reference key 4484_CR40",
+    "citation": "Abebe, R., et al. (2021). Narratives and Counternarratives on Data Sharing in Africa. Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency, 329–341.",
+    "url": "https://doi.org/10.1145/3442188.3445897",
+    "reason": "Compare competing arguments for data sharing in Africa and ask who sets the terms of reuse."
+  },
+  "D16": {
+    "parent": "I07",
+    "locator": "Crossref reference key 10.1016/j.jdeveco.2025.103477_b1",
+    "citation": "Aiken, E. L., Bedoya, G., Blumenstock, J. E., & Coville, A. (2023). Program targeting with machine learning and mobile phone data: Evidence from an anti-poverty intervention in Afghanistan. Journal of Development Economics, 161, 103016.",
+    "url": "https://doi.org/10.1016/j.jdeveco.2022.103016",
+    "reason": "An anti-poverty programme in Afghanistan offers a second setting for testing phone-based targeting."
+  },
+  "D17": {
+    "parent": "I07",
+    "locator": "Crossref reference key 10.1016/j.jdeveco.2025.103477_b10",
+    "citation": "Barriga-Cabanillas, O., Blumenstock, J. E., Lybbert, T. J., & Putman, D. S. (2025). Probing the limits of mobile phone metadata for poverty prediction and impact evaluation. Journal of Development Economics, 174, 103462.",
+    "url": "https://doi.org/10.1016/j.jdeveco.2025.103462",
+    "reason": "Compare using phone data to estimate poverty at one point in time with using them to detect a later change."
+  },
+  "D18": {
+    "parent": "I07",
+    "locator": "Crossref reference key 10.1016/j.jdeveco.2025.103477_b27",
+    "citation": "Hjelm, L., Mathiassen, A., & Wadhwa, A. (2016). Measuring Poverty for Food Security Analysis: Consumption Versus Asset-Based Approaches. Food and Nutrition Bulletin, 37(3), 275–289.",
+    "url": "https://doi.org/10.1177/0379572116653509",
+    "reason": "Compare food security estimates based on consumption with estimates based on assets."
+  },
+  "D19": {
+    "parent": "I07",
+    "locator": "Crossref reference key 10.1016/j.jdeveco.2025.103477_b38",
+    "citation": "Tadesse, G., Abate, G. T., & Zewdie, T. (2020). Biases in self-reported food insecurity measurement: A list experiment approach. Food Policy, 92, 101862.",
+    "url": "https://doi.org/10.1016/j.foodpol.2020.101862",
+    "reason": "A list experiment highlights how the wording and setting of food security questions can affect responses."
+  },
+  "D20": {
+    "parent": "I08",
+    "locator": "References, Bhatt et al. (2024), p. 24",
+    "citation": "Bhatt, M., Guryan, J., Khan, S., LaForest-Tucker, M., & Mishra, B. (2024). Can Technology Facilitate Scale? Evidence from a Randomized Evaluation of High Dosage Tutoring. National Bureau of Economic Research, Working Paper 32510.",
+    "url": "https://doi.org/10.3386/w32510",
+    "reason": "Compare proposals to expand tutoring with the amount of individual attention that students actually receive."
+  },
+  "D21": {
+    "parent": "I08",
+    "locator": "References, Banerjee et al. (2008), p. 24",
+    "citation": "Banerjee, A., Banerji, R., Duflo, E., Glennerster, R., & Khemani, S. (2008). Pitfalls of Participatory Programs: Evidence From a Randomized Evaluation in Education in India. National Bureau of Economic Research, Working Paper 14311.",
+    "url": "https://doi.org/10.3386/w14311",
+    "reason": "The Indian experiment asks what prevents participation in decisions about local schooling."
+  },
+  "D22": {
+    "parent": "I08",
+    "locator": "References, Angrist et al. (2025), p. 24",
+    "citation": "Angrist, N., Evans, D. K., Filmer, D., Glennerster, R., Rogers, H., & Sabarwal, S. (2025). How to improve education outcomes most efficiently? A review of the evidence using a unified metric. Journal of Development Economics, 172, 103382.",
+    "url": "https://doi.org/10.1016/j.jdeveco.2024.103382",
+    "reason": "A common outcome measure helps compare AI tutoring with other investments in learning."
+  },
+  "D23": {
+    "parent": "I09",
+    "locator": "Crossref reference key 405_CR32",
+    "citation": "Costanza-Chock, S. (2018). Design Justice, A.I., and Escape from the Matrix of Domination. Journal of Design and Science.",
+    "url": "https://doi.org/10.21428/96c8d426",
+    "reason": "Design justice asks which people have authority to change an exclusionary process."
+  },
+  "D24": {
+    "parent": "I09",
+    "locator": "Crossref reference key 405_CR34",
+    "citation": "Couldry, N., & Mejias, U. A. (2019). Data Colonialism: Rethinking Big Data’s Relation to the Contemporary Subject. Television & New Media, 20(4), 336–349.",
+    "url": "https://doi.org/10.1177/1527476418796632",
+    "reason": "Compare routine collection of personal data with earlier systems for making populations visible to authorities."
+  },
+  "D25": {
+    "parent": "I09",
+    "locator": "Crossref reference key 405_CR37",
+    "citation": "D'Ignazio, C., & Klein, L. F. (2020). Data Feminism. The MIT Press.",
+    "url": "https://doi.org/10.7551/mitpress/11805.001.0001",
+    "reason": "Examine how the choice of categories and the work behind a chart affect whose experience it represents."
+  },
+  "D26": {
+    "parent": "I09",
+    "locator": "Crossref reference key 405_CR58",
+    "citation": "Forsythe, D. E. (1993). Engineering Knowledge: The Construction of Knowledge in Artificial Intelligence. Social Studies of Science, 23(3), 445–477.",
+    "url": "https://doi.org/10.1177/0306312793023003002",
+    "reason": "An ethnography of AI work asks how professional routines determine what counts as knowledge."
+  },
+  "D27": {
+    "parent": "I09",
+    "locator": "Crossref reference key 405_CR93",
+    "citation": "Keyes, O. (2018). The Misgendering Machines: Trans/HCI Implications of Automatic Gender Recognition. Proceedings of the ACM on Human-Computer Interaction, 2(CSCW), 1–22.",
+    "url": "https://doi.org/10.1145/3274357",
+    "reason": "Ask whose identity a classification scheme can misrepresent even when it matches the benchmark label."
+  },
+  "D28": {
+    "parent": "I09",
+    "locator": "Crossref reference key 405_CR112",
+    "citation": "Milan, S., & Treré, E. (2019). Big Data from the South(s): Beyond Data Universalism. Television & New Media, 20(4), 319–335.",
+    "url": "https://doi.org/10.1177/1527476419837739",
+    "reason": "Compare locally grounded accounts of data with claims that a single framework travels across all settings."
+  },
+  "D29": {
+    "parent": "I09",
+    "locator": "Crossref reference key 405_CR138",
+    "citation": "Ricaurte, P. (2019). Data Epistemologies, The Coloniality of Power, and Resistance. Television & New Media, 20(4), 350–365.",
+    "url": "https://doi.org/10.1177/1527476419831640",
+    "reason": "Data politics offers a contemporary comparison for disputes about which forms of local knowledge count."
+  },
+  "D30": {
+    "parent": "I09",
+    "locator": "Crossref reference key 405_CR147",
+    "citation": "Selbst, A. D., boyd, d., Friedler, S. A., Venkatasubramanian, S., & Vertesi, J. (2019). Fairness and Abstraction in Sociotechnical Systems. Proceedings of the Conference on Fairness, Accountability, and Transparency, 59–68.",
+    "url": "https://doi.org/10.1145/3287560.3287598",
+    "reason": "Examine which institutional decisions disappear when analysts reduce fairness to a mathematical property."
+  },
+  "D31": {
+    "parent": "I10",
+    "locator": "Crossref reference key e_1_2_8_31_1",
+    "citation": "O'Meally, S. (2014). The Contradictions of Pro‐poor Participation and Empowerment: The World Bank in East Africa. Development and Change, 45(6), 1248–1283.",
+    "url": "https://doi.org/10.1111/dech.12126",
+    "reason": "Participation in development projects can mean different things to administrators and the people making claims on them."
+  },
+  "D32": {
+    "parent": "I11",
+    "locator": "Crossref reference key 10.1016/j.worlddev.2025.107260_bib0050",
+    "citation": "Czernich, N., Falck, O., Kretschmer, T., & Woessmann, L. (2011). Broadband Infrastructure and Economic Growth. The Economic Journal, 121(552), 505–532.",
+    "url": "https://doi.org/10.1111/j.1468-0297.2011.02420.x",
+    "reason": "Compare investments in broadband infrastructure with estimates of their economic consequences."
+  },
+  "D33": {
+    "parent": "I12",
+    "locator": "Reference 39, p. 31",
+    "citation": "Aghion, P., Bunel, S., Jaravel, X., Mikaelsen, T., Roulet, A., & Søgaard, J. (2025). How Different Uses of AI Shape Labor Demand: Evidence from France. AEA Papers and Proceedings, 115, 62–67.",
+    "url": "https://doi.org/10.1257/pandp.20251047",
+    "reason": "Evidence from France distinguishes different uses of AI when examining changes in labour demand."
+  },
+  "D34": {
+    "parent": "I13",
+    "locator": "For more information, link to Digitalisation in Europe",
+    "citation": "Eurostat. (2026). Digitalisation in Europe – 2026 edition. European Commission.",
+    "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+    "reason": "Compare the populations and time periods behind European indicators of digital participation."
+  },
+  "D35": {
+    "parent": "I14",
+    "locator": "Crossref reference key 1824_CR3",
+    "citation": "Anwar, M. A., & Graham, M. (2020). Digital labour at economic margins: African workers and the global information economy. Review of African Political Economy, 47(163), 95–105.",
+    "url": "https://doi.org/10.1080/03056244.2020.1728243",
+    "reason": "Accounts from African digital workers put pay and bargaining power alongside promises of remote work."
+  },
+  "D36": {
+    "parent": "I14",
+    "locator": "Crossref reference key 1824_CR23",
+    "citation": "Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2018, revised 2021). Datasheets for Datasets. arXiv, 1803.09010.",
+    "url": "https://arxiv.org/abs/1803.09010",
+    "reason": "Dataset documentation can identify who collected and labelled the material that a benchmark relies on."
+  },
+  "D37": {
+    "parent": "I14",
+    "locator": "Crossref reference key 1824_CR62",
+    "citation": "Stokes, K., & De Coss-Corzo, A. (2023). Doing the work: Locating labour in infrastructural geography. Progress in Human Geography, 47(3), 427–446.",
+    "url": "https://doi.org/10.1177/03091325231174186",
+    "reason": "An infrastructure geography of labour asks whose daily maintenance work keeps a network operating."
+  },
+  "D38": {
+    "parent": "I15",
+    "locator": "Crossref reference key 51714_CR12",
+    "citation": "Seyyed-Kalantari, L., Zhang, H., McDermott, M. B. A., Chen, I. Y., & Ghassemi, M. (2021). Underdiagnosis bias of artificial intelligence algorithms applied to chest radiographs in under-served patient populations. Nature Medicine, 27(12), 2176–2182.",
+    "url": "https://doi.org/10.1038/s41591-021-01595-0",
+    "reason": "A medical imaging study offers a separate test of unequal errors in clinical algorithms."
+  },
+  "D39": {
+    "parent": "I16",
+    "locator": "Reference 11, p. 32",
+    "citation": "André, C., Bétin, M., Gal, P., & Peltier, P. (2025). Developments in Artificial Intelligence markets: New indicators based on model characteristics, prices and providers. OECD Artificial Intelligence Papers, 37.",
+    "url": "https://doi.org/10.1787/9302bf46-en",
+    "reason": "Compare the location of cloud infrastructure with the prices and market structure of model provision."
+  },
+  "D40": {
+    "parent": "I17",
+    "locator": "Crossref reference key 1681_CR17",
+    "citation": "Mytton, D. (2021). Data centre water consumption. npj Clean Water, 4(1), 11.",
+    "url": "https://doi.org/10.1038/s41545-021-00101-w",
+    "reason": "Consider where data centres draw water when assessing the local costs of computing."
+  },
+  "D41": {
+    "parent": "I17",
+    "locator": "Crossref reference key 1681_CR20",
+    "citation": "Masanet, E., Shehabi, A., Lei, N., Smith, S., & Koomey, J. (2020). Recalibrating global data center energy-use estimates. Science, 367(6481), 984–986.",
+    "url": "https://doi.org/10.1126/science.aba3758",
+    "reason": "Compare changes in computing activity with the energy use of the infrastructure supplying it."
+  },
+  "D42": {
+    "parent": "I18",
+    "locator": "Link to Ipsos global survey",
+    "citation": "Ipsos. (2025). Ipsos AI Monitor 2025. Ipsos.",
+    "url": "https://www.ipsos.com/sites/default/files/ct/publication/documents/2025-06/Ipsos-AI-Monitor-2025.pdf",
+    "reason": "Distinguish public expectations about the economy from reported personal use of AI."
+  },
+  "D43": {
+    "parent": "I19",
+    "locator": "Reference 1, p. 12",
+    "citation": "Misra, A., Wang, J., McCullers, S., White, K., & Lavista Ferres, J. (2025). Measuring AI Diffusion: A Population-Normalized Metric for Tracking Global AI Usage. arXiv, 2511.02781.",
+    "url": "https://arxiv.org/abs/2511.02781",
+    "reason": "The technical paper explains how usage records become estimates of the share of a country’s population using AI."
+  },
+  "D44": {
+    "parent": "I20",
+    "locator": "Link on local uses of river water",
+    "citation": "Akinyemi, J. O., Mobolaji, A. M., Odusanya, O. A., & Olumomi, E. A. (2025). Assessment of Anthropogenic Activities in Oyan Dam: Implication for Irrigation Agriculture. IOP Conference Series: Earth and Environmental Science, 1492(1), 012039.",
+    "url": "https://doi.org/10.1088/1755-1315/1492/1/012039",
+    "reason": "Local research on irrigation and livelihoods gives context for reading a photograph of a waterway in Ogun State."
+  },
+  "D45": {
+    "parent": "I21",
+    "locator": "Link on cross-country panel data",
+    "citation": "Ngepah, N., Saba, C. S., Mouteyica, A. E. N., & Ohonba, A. (2025). The impact of artificial intelligence (AI) on maternal mortality: evidence from global, developed and developing countries. Globalization and Health, 21(1), 41.",
+    "url": "https://doi.org/10.1186/s12992-025-01135-2",
+    "reason": "Compare cross-country associations with the evidence needed to evaluate one maternity ward’s experience."
+  },
+  "D46": {
+    "parent": "I22",
+    "locator": "Reference 11",
+    "citation": "Smith, H., Ameh, C., Roos, N., Mathai, M., & van den Broek, N. (2017). Implementing maternal death surveillance and response: a review of lessons from country case studies. BMC Pregnancy and Childbirth, 17(1), 233.",
+    "url": "https://doi.org/10.1186/s12884-017-1405-6",
+    "reason": "Compare organizational obstacles to acting on audit findings across country case studies."
+  },
+  "E01": {
+    "parent": "A01",
+    "locator": "Bibliography, p. 54",
+    "citation": "Chichava, S. (2020). Os primeiros sinais do “Al Shabaab” em Cabo Delgado: algumas histórias de Macomia e Ancuabe. IDeIAS 129, Instituto de Estudos Sociais e Económicos.",
+    "url": "https://www.iese.ac.mz/ideias-no-129/",
+    "reason": "Compare accounts from Macomia and Ancuabe with the date usually chosen for the beginning of the insurgency."
+  },
+  "E02": {
+    "parent": "A01",
+    "locator": "Bibliography, p. 54",
+    "citation": "Habibe, S., Forquilha, S., & Pereira, J. (2019). Islamic Radicalization in Northern Mozambique: The Case of Mocímboa da Praia. Cadernos IESE 17, Instituto de Estudos Sociais e Económicos.",
+    "url": "https://www.iese.ac.mz/cadernos-17-eng/",
+    "reason": "Use a local study published before the 2025 cuts to identify earlier disputes and avoid attributing the whole conflict to funding changes."
+  },
+  "E03": {
+    "parent": "A02",
+    "locator": "Crossref reference CIT0006",
+    "citation": "Declich, F. (2013). Transmission of Muslim practices and women's agency in Ibo Island and Pemba (Mozambique). Journal of Eastern African Studies, 7(4), 588–606.",
+    "url": "https://doi.org/10.1080/17531055.2013.842369",
+    "reason": "Consider how women transmit religious knowledge across two northern Mozambican communities before generalizing from accounts of armed groups."
+  },
+  "E04": {
+    "parent": "A04",
+    "locator": "Europe PMC, cited order 4",
+    "citation": "Gesicho, M. B., Were, M. C., & Babic, A. (2020). Data cleaning process for HIV-indicator data extracted from DHIS2 national reporting system: a case study of Kenya. BMC Medical Informatics and Decision Making, 20, 293.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33187520/",
+    "reason": "Use the Kenyan case to decide how to flag gaps and anomalies before comparing two provinces."
+  },
+  "E05": {
+    "parent": "A04",
+    "locator": "Europe PMC, cited order 5",
+    "citation": "Phillips, T. K., Orrell, C., Brittain, K., Zerbe, A., Abrams, E. J., & Myer, L. (2020). Measuring retention in HIV care: the impact of data sources and definitions using routine data. AIDS, 34(5), 749–759.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32004202/",
+    "reason": "Trace how different definitions of retention could change the interpretation of a decline at one reporting site."
+  },
+  "E06": {
+    "parent": "A05",
+    "locator": "Report, Closing Awards, PDF p. 22",
+    "citation": "USAID Office of Inspector General. (2026, July). Key Observations: Disposing of Assets for Foreign Assistance Awards. Report 4-000-26-001-A.",
+    "url": "https://oig.usaid.gov/node/8177",
+    "reason": "Check who inherits equipment when an award closes and whether the successor can use it to keep services running."
+  },
+  "E07": {
+    "parent": "A08",
+    "locator": "Cabo Delgado Armed Conflict, paragraph 1",
+    "citation": "Médecins Sans Frontières. (2025, July 16). Access to healthcare is being compromised by violence in Cabo Delgado. Press release.",
+    "url": "https://www.msf.org/access-healthcare-being-compromised-violence-cabo-delgado-mozambique",
+    "reason": "Compare the timing of interruptions linked to insecurity with the timing of cuts in funding."
+  },
+  "E08": {
+    "parent": "A08",
+    "locator": "Cabo Delgado Armed Conflict, paragraph 2",
+    "citation": "UNICEF. (2025, June 27). Mozambique Humanitarian Situation Report No. 5: May 2025.",
+    "url": "https://www.unicef.org/media/172981/file/UNICEF%20Mozambique%20Humanitarian%20Situation%20Report%20No.%205,%20%20May%202025.pdf",
+    "reason": "Compare the needs of displaced children with the services available to households in May."
+  },
+  "E09": {
+    "parent": "A10",
+    "locator": "September IPC analysis cited with the 1.84 million figure",
+    "citation": "Integrated Food Security Phase Classification. (2026, September 9). Mozambique: Acute Food Insecurity Situation for July–September 2026 and Projection for October 2026–March 2027.",
+    "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165444/?iso3=MOZ",
+    "reason": "Distinguish the 46-district assessment from the lean-season projection before comparing either figure with the size of a food grant."
+  },
+  "E10": {
+    "parent": "A11",
+    "locator": "Crossref reference 377_CR1",
+    "citation": "Addison, T., & McGillivray, M. (2004). Aid to conflict‐affected countries: lessons for donors. Conflict, Security & Development, 4(3), 347–367.",
+    "url": "https://doi.org/10.1080/1467880042000319926",
+    "reason": "Ask which lessons for donors in conflict zones would apply when a new food grant replaces only part of a shortfall."
+  },
+  "E11": {
+    "parent": "A11",
+    "locator": "Crossref reference 377_CR14",
+    "citation": "Böhnke, J. R., & Zürcher, C. (2013). Aid, minds and hearts: The impact of aid in conflict zones. Conflict Management and Peace Science, 30(5), 411–432.",
+    "url": "https://doi.org/10.1177/0738894213499486",
+    "reason": "Compare public attitudes toward aid in conflict zones with national surveys of opinion about the United States."
+  },
+  "E12": {
+    "parent": "A11",
+    "locator": "Crossref reference 377_CR46",
+    "citation": "Jablonski, R. S. (2014). How Aid Targets Votes: The Impact of Electoral Incentives on Foreign Aid Distribution. World Politics, 66(2), 293–330.",
+    "url": "https://doi.org/10.1017/s0043887114000045",
+    "reason": "Compare electoral incentives for distributing aid with a rule based on measured need."
+  },
+  "E13": {
+    "parent": "A11",
+    "locator": "Crossref reference 377_CR60",
+    "citation": "Nunn, N., & Qian, N. (2014). US Food Aid and Civil Conflict. American Economic Review, 104(6), 1630–1666.",
+    "url": "https://doi.org/10.1257/aer.104.6.1630",
+    "reason": "Ask what comparison could separate a change in food aid from a simultaneous change in violence."
+  },
+  "E14": {
+    "parent": "A12",
+    "locator": "Crossref reference key bib9",
+    "citation": "Saito, S., et al. (2025). Effects of Stop‐Work orders on HIV testing, treatment and programmes for prevention of vertical transmission in four sub‐Saharan African countries. Journal of the International AIDS Society, 28(9), e70034.",
+    "url": "https://doi.org/10.1002/jia2.70034",
+    "reason": "Compare changes in HIV testing with changes in treatment and maternal services across four countries."
+  },
+  "E15": {
+    "parent": "A12",
+    "locator": "Crossref reference key bib17",
+    "citation": "Lankiewicz, E., et al. (2025). Early impacts of the PEPFAR stop‐work order: a rapid assessment. Journal of the International AIDS Society, 28(2), e26423.",
+    "url": "https://doi.org/10.1002/jia2.26423",
+    "reason": "Compare an early rapid assessment with the later partner survey and examine which organizations could respond at each point."
+  },
+  "E16": {
+    "parent": "A12",
+    "locator": "Crossref reference key bib21",
+    "citation": "Mujugira, A., Muwonge, T., Aliganyira, B., & Okoboi, S. (2024). Uganda's Anti‐Homosexuality Act undermines public health. Journal of the International AIDS Society, 27(5), e26259.",
+    "url": "https://doi.org/10.1002/jia2.26259",
+    "reason": "Investigate how legal restrictions could limit access to services even where funding remains available."
+  },
+  "E17": {
+    "parent": "A13",
+    "locator": "Crossref reference key bib37",
+    "citation": "Keats, E. C., et al. (2021). Effective interventions to address maternal and child malnutrition: an update of the evidence. The Lancet Child & Adolescent Health, 5(5), 367–384.",
+    "url": "https://doi.org/10.1016/s2352-4642%2820%2930274-1",
+    "reason": "Distinguish the number of food deliveries from evidence that a nutrition programme reaches mothers and children."
+  },
+  "E18": {
+    "parent": "A13",
+    "locator": "Crossref reference key bib41",
+    "citation": "Osendarp, S., Ruel, M., Udomkesmalee, E., Tessema, M., & Haddad, L. (2025). The full lethal impact of massive cuts to international food aid. Nature, 640(8057), 35–37.",
+    "url": "https://doi.org/10.1038/d41586-025-00898-3",
+    "reason": "Examine which assumptions connect international food funding cuts to projected loss of life."
+  },
+  "E19": {
+    "parent": "A14",
+    "locator": "Crossref reference 2023071416251512000_bib16",
+    "citation": "Bleaney, M., & Dimico, A. (2011). How different are the correlates of onset and continuation of civil wars? Journal of Peace Research, 48(2), 145–155.",
+    "url": "https://doi.org/10.1177/0022343310394697",
+    "reason": "Distinguish factors associated with the start of conflict from those associated with its continuation."
+  },
+  "E20": {
+    "parent": "A14",
+    "locator": "Crossref reference 2023071416251512000_bib28",
+    "citation": "Crost, B., Felter, J., & Johnston, P. (2014). Aid Under Fire: Development Projects and Civil Conflict. American Economic Review, 104(6), 1833–1856.",
+    "url": "https://doi.org/10.1257/aer.104.6.1833",
+    "reason": "Examine whether the timing of a development project can itself influence the local pattern of violence."
+  },
+  "E21": {
+    "parent": "A14",
+    "locator": "Crossref reference 2023071416251512000_bib34",
+    "citation": "Findley, M. G. (2018). Does Foreign Aid Build Peace? Annual Review of Political Science, 21(1), 359–384.",
+    "url": "https://doi.org/10.1146/annurev-polisci-041916-015516",
+    "reason": "Compare definitions of peace before treating a reduction in recorded clashes as lasting stability."
+  },
+  "E22": {
+    "parent": "A14",
+    "locator": "Crossref reference 2023071416251512000_bib81",
+    "citation": "Zürcher, C. (2017). What Do We (Not) Know About Development Aid and Violence? A Systematic Review. World Development, 98, 506–522.",
+    "url": "https://doi.org/10.1016/j.worlddev.2017.05.013",
+    "reason": "Use this systematic review to ask when effects estimated for one type of aid could extend to another."
+  },
+  "E23": {
+    "parent": "A15",
+    "locator": "Frontline AIDS submission, p. 35, national reports",
+    "citation": "Frontline AIDS & Mozambican civil society partners. (2025). At a crossroads: Responding to a new AIDS emergency in Mozambique. National report.",
+    "url": "https://frontlineaids.org/wp-content/uploads/2025/11/MOZAMBIQUE-Accountability-report-2025_FINAL_DIGITAL.pdf",
+    "reason": "Compare the community account of services in Mozambique with the counts produced by facilities that continued to report."
+  },
+  "E24": {
+    "parent": "A18",
+    "locator": "Crossref reference e_1_3_2_14_2",
+    "citation": "Premand, P., & Rohner, D. (2024). Cash and Conflict: Large-Scale Experimental Evidence from Niger. American Economic Review: Insights, 6(1), 137–153.",
+    "url": "https://doi.org/10.1257/aeri.20230069",
+    "reason": "Compare evidence from a cash transfer experiment in Niger with the way Togo selected households."
+  },
+  "E25": {
+    "parent": "A18",
+    "locator": "Crossref reference e_1_3_2_23_2",
+    "citation": "Raleigh, C., Kishi, R., & Linke, A. (2023). Political instability patterns are obscured by conflict dataset scope conditions, sources, and coding choices. Humanities and Social Sciences Communications, 10(1), 74.",
+    "url": "https://doi.org/10.1057/s41599-023-01559-4",
+    "reason": "Check which types of events and reporting sources a conflict database omits."
+  },
+  "E26": {
+    "parent": "A18",
+    "locator": "Crossref reference e_1_3_2_54_2",
+    "citation": "Althaus, S., Peyton, B., & Shalmon, D. (2022). A Total Error Approach for Validating Event Data. American Behavioral Scientist, 66(5), 603–624.",
+    "url": "https://doi.org/10.1177/00027642211021635",
+    "reason": "Identify reporting and classification errors that could distort a before-and-after comparison of conflict events."
+  },
+  "E27": {
+    "parent": "A18",
+    "locator": "Crossref reference e_1_3_2_55_2",
+    "citation": "Cruzatti C., J., Dreher, A., & Matzat, J. (2023). Chinese aid and health at the country and local level. World Development, 167, 106214.",
+    "url": "https://doi.org/10.1016/j.worlddev.2023.106214",
+    "reason": "Compare national and local estimates of health effects from Chinese assistance before choosing how to assess another donor."
+  },
+  "E28": {
+    "parent": "A19",
+    "locator": "Crossref reference 2024050217594778500_R8",
+    "citation": "Bharali, I., Mao, W., Huffstetler, H., Hoole, A., Perera, P., & Ogbuoji, O. (2020). Perspectives on transitions away from donor assistance for health: a discrete choices experiment in Sri Lanka. The Lancet Global Health, 8, S25.",
+    "url": "https://doi.org/10.1016/s2214-109x%2820%2930166-2",
+    "reason": "Ask whose preferences count when national officials consider alternatives to donor financing."
+  },
+  "E29": {
+    "parent": "A19",
+    "locator": "Crossref reference 2024050217594778500_R45",
+    "citation": "Saxenian, H., Hecht, R., Kaddar, M., Schmitt, S., Ryckman, T., & Cornejo, S. (2015). Overcoming challenges to sustainable immunization financing: early experiences from GAVI graduating countries. Health Policy and Planning, 30(2), 197–205.",
+    "url": "https://doi.org/10.1093/heapol/czu003",
+    "reason": "Review the financing problems countries encountered as they prepared to take over vaccine purchases."
+  },
+  "E30": {
+    "parent": "A20",
+    "locator": "Reference 7",
+    "citation": "Jaupart, P., Dipple, L., & Dercon, S. (2019). Has Gavi lived up to its promise? Quasi-experimental evidence on country immunisation rates and child mortality. BMJ Global Health, 4(6), e001789.",
+    "url": "https://doi.org/10.1136/bmjgh-2019-001789",
+    "reason": "Distinguish the estimated benefits of joining Gavi from the consequences of leaving its support."
+  },
+  "E31": {
+    "parent": "A20",
+    "locator": "Reference 28",
+    "citation": "Kallenberg, J., et al. (2016). Gavi’s Transition Policy: Moving From Development Assistance To Domestic Financing Of Immunization Programs. Health Affairs, 35(2), 250–258.",
+    "url": "https://doi.org/10.1377/hlthaff.2015.1079",
+    "reason": "Reconstruct the financing obligations countries faced before assessing vaccination outcomes after transition."
+  },
+  "E32": {
+    "parent": "A20",
+    "locator": "Reference 53",
+    "citation": "Musa, S., et al. (2020). Identifying barriers and drivers to vaccination: A qualitative interview study with health workers in the Federation of Bosnia and Herzegovina. Vaccine, 38(8), 1906–1914.",
+    "url": "https://doi.org/10.1016/j.vaccine.2020.01.025",
+    "reason": "Compare the national vaccination benchmark with interview evidence from health workers in the Federation of Bosnia and Herzegovina."
+  },
+  "E33": {
+    "parent": "A22",
+    "locator": "Rakai cohort, link on orphanhood prevalence",
+    "citation": "Khalifa, A., et al. (2026). Incidence and prevalence of orphanhood in Rakai, Uganda: a population-based cohort study, 1995–2022. The Lancet Global Health, 14(2), e251–e260.",
+    "url": "https://doi.org/10.1016/S2214-109X%2825%2900440-1",
+    "reason": "Consider how a household outcome tracked over decades can broaden a discussion focused on annual treatment totals."
+  },
+  "E34": {
+    "parent": "A23",
+    "locator": "Endnote 2",
+    "citation": "The White House. (2025, January 20). Reevaluating and Realigning United States Foreign Aid. Executive Order 14169.",
+    "url": "https://www.whitehouse.gov/presidential-actions/2025/01/reevaluating-and-realigning-united-states-foreign-aid/",
+    "reason": "Read the scope and timing of the review before dating any interruption at a particular clinic."
+  },
+  "E35": {
+    "parent": "A23",
+    "locator": "Endnote 3, timeline updated since citation",
+    "citation": "Kates, J., Rouw, A., & Oum, S. (2026, October 7 update). U.S. Foreign Aid Freeze & Dissolution of USAID: Timeline of Events. KFF.",
+    "url": "https://www.kff.org/global-health-policy/u-s-foreign-aid-freeze-dissolution-of-usaid-timeline-of-events/",
+    "reason": "Distinguish the review, waivers, cancellations and transfer of responsibility in a dated policy sequence."
+  },
+  "E36": {
+    "parent": "A23",
+    "locator": "Endnote 9",
+    "citation": "Ford, N., Newman, M., Malumo, S., Chitembo, L., & Gaffield, M. E. (2021). Integrating sexual and reproductive health services within HIV services: WHO guidance. Frontiers in Global Women’s Health, 2, 735281.",
+    "url": "https://doi.org/10.3389/fgwh.2021.735281",
+    "reason": "Ask which services may disappear together when a site delivering several forms of care closes."
+  },
+  "E37": {
+    "parent": "A23",
+    "locator": "Endnote 14",
+    "citation": "Hontelez, J. A. C., Goymann, H., Berhane, Y., et al. (2025). The impact of the PEPFAR funding freeze on HIV deaths and infections: a mathematical modelling study of seven countries in sub-Saharan Africa. eClinicalMedicine, 83, 103233.",
+    "url": "https://doi.org/10.1016/j.eclinm.2025.103233",
+    "reason": "Compare the model’s seven-country scope with the tracker’s assumptions before comparing estimates."
+  },
+  "E38": {
+    "parent": "A24",
+    "locator": "Methodology, References",
+    "citation": "Hendrickson, C., et al. (2025). Costs and outcomes of routine HIV oral pre-exposure prophylaxis implementation across different service delivery models and key populations in South Africa: a retrospective cohort study. The Lancet HIV, 12(2), e130–e142.",
+    "url": "https://doi.org/10.1016/s2352-3018%2824%2900295-9",
+    "reason": "Ask how delivery costs and outcomes differ across prevention programmes and populations in South Africa."
+  },
+  "E39": {
+    "parent": "A27",
+    "locator": "Data quality assessment guidance, p. 176",
+    "citation": "World Health Organization. (2018, July 31). Data quality assessment of national and partner HIV treatment and patient monitoring data and systems implementation tool. WHO/CDS/HIV/18.43.",
+    "url": "https://www.who.int/publications/i/item/WHO-CDS-HIV-18.43",
+    "reason": "Identify where an error could enter the chain from facility registers to national totals."
+  },
+  "E40": {
+    "parent": "A28",
+    "locator": "Endnote 56",
+    "citation": "Cluver, L., et al. (2025). Protecting Africa’s children from extreme risk: a runway of sustainability for PEPFAR programmes. The Lancet, 405(10490), 1700–1712.",
+    "url": "https://doi.org/10.1016/S0140-6736%2825%2900401-5",
+    "reason": "Ask which commitments a planned handover would have needed to protect prevention work."
+  },
+  "E41": {
+    "parent": "A28",
+    "locator": "Endnote 88",
+    "citation": "Mpondo, B. C. T., Gunda, D. W., & Kilonzo, S. B. (2017). HIV epidemic in Tanzania: The possible role of the key populations. AIDS Research and Treatment, 2017, 7089150.",
+    "url": "https://doi.org/10.1155/2017/7089150",
+    "reason": "Use Tanzania as a comparison for what a national total can conceal about the needs of specific populations."
+  },
+  "E42": {
+    "parent": "A30",
+    "locator": "Opening paragraph, broader foreign aid review",
+    "citation": "KFF. (2026, August 6 update). The Trump Administration’s Foreign Aid Review: Reorganization of U.S. Global Health Programs.",
+    "url": "https://www.kff.org/global-health-policy/the-trump-administrations-foreign-aid-review-proposed-reorganization-of-u-s-global-health-programs/",
+    "reason": "Trace which federal responsibilities moved and which services would still require a local implementing partner."
+  },
+  "E43": {
+    "parent": "A30",
+    "locator": "Opening paragraph, limits on services",
+    "citation": "U.S. Department of State. (2025, February 10 update). HIV Care & Treatment and Prevention of Mother to Child Transmission Activities Approved Under PEPFAR Limited Waiver. Guidance hosted by UNAIDS.",
+    "url": "https://www.unaids.org/sites/default/files/media_asset/GHSD_PEPFAR-Limited-Waiver-Approved-Activities.pdf",
+    "reason": "Compare what the waiver permitted with what staff reported they could actually deliver."
+  },
+  "E44": {
+    "parent": "A33",
+    "locator": "Reference 17",
+    "citation": "Brazier, E., et al. (2026). Impact of US government funding freezes on the HIV response: findings from a rapid survey in 32 countries. Health Affairs Scholar, 4(2), qxag020.",
+    "url": "https://doi.org/10.1093/haschl/qxag020",
+    "reason": "Compare a 32-country survey with the Pulse Study and ask how the sampling frame changes the picture of disruption."
+  },
+  "B01": {
+    "parent": "A21",
+    "locator": "ref. 1",
+    "citation": "Abimbola, S., Pai, M. (2020). Will global health survive its decolonisation? The Lancet 396, 1627-1628.",
+    "url": "https://doi.org/10.1016/s0140-6736%2820%2932417-x",
+    "reason": "Can an institution relinquish the authority to define expertise?"
+  },
+  "B02": {
+    "parent": "A21",
+    "locator": "ref. 6",
+    "citation": "Ottersen, O.P., Dasgupta, J., Blouin, C., Buss, P., et al. (2014). The political origins of health inequity: prospects for change. The Lancet 383, 630-667.",
+    "url": "https://doi.org/10.1016/s0140-6736%2813%2962407-1",
+    "reason": "Trace a health inequality to political decisions beyond the clinic."
+  },
+  "B03": {
+    "parent": "A21",
+    "locator": "ref. 22",
+    "citation": "Popay, J., Whitehead, M., Ponsford, R., Egan, M., et al. (2021). Power, control, communities and health inequalities I: theories, concepts and analytical frameworks. Health Promotion International 36, 1253-1263.",
+    "url": "https://doi.org/10.1093/heapro/daaa133",
+    "reason": "Ask whether participation includes control over resources."
+  },
+  "B04": {
+    "parent": "A21",
+    "locator": "ref. 24",
+    "citation": "Fricker, M. (2007). Epistemic Injustice: Power and the Ethics of Knowing. Oxford University Press.",
+    "url": "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001",
+    "reason": "Consider what happens when a listener discounts a speaker’s credibility."
+  },
+  "B05": {
+    "parent": "A21",
+    "locator": "ref. 25",
+    "citation": "Shiffman, J. (2014). Knowledge, moral claims and the exercise of power in global health. International Journal of Health Policy and Management 3, 297-299.",
+    "url": "https://doi.org/10.15171/ijhpm.2014.120",
+    "reason": "Separate technical expertise from the moral claim to speak for others."
+  },
+  "B06": {
+    "parent": "A21",
+    "locator": "ref. 27",
+    "citation": "Kentikelenis, A., Rochford, C. (2019). Power asymmetries in global governance for health: a conceptual framework for analyzing the political-economic determinants of health inequities. Globalization and Health 15, 70.",
+    "url": "https://doi.org/10.1186/s12992-019-0516-4",
+    "reason": "Compare bargaining power across institutions that control different resources."
+  },
+  "B07": {
+    "parent": "A21",
+    "locator": "ref. 56",
+    "citation": "Michener, J. (2023). Racism, Power, And Health Equity: The Case Of Tenant Organizing. Health Affairs 42, 1318-1324.",
+    "url": "https://doi.org/10.1377/hlthaff.2023.00509",
+    "reason": "Follow a housing dispute from the tenant’s complaint to collective action."
+  },
+  "B08": {
+    "parent": "A21",
+    "locator": "ref. 61",
+    "citation": "Haas, P.M. (1992). Introduction: epistemic communities and international policy coordination. International Organization 46, 1-35.",
+    "url": "https://doi.org/10.1017/s0020818300001442",
+    "reason": "Examine how experts define the range of choices governments consider."
+  },
+  "B09": {
+    "parent": "A21",
+    "locator": "ref. 69",
+    "citation": "Khan, S.A. (2022). Decolonising global health by decolonising academic publishing. BMJ Global Health 7, e007811.",
+    "url": "https://doi.org/10.1136/bmjgh-2021-007811",
+    "reason": "Ask how editorial control shapes which knowledge travels."
+  },
+  "B10": {
+    "parent": "A21",
+    "locator": "ref. 73",
+    "citation": "Kerasidou, A. (2019). The role of trust in global health research collaborations. Bioethics 33, 495-501.",
+    "url": "https://doi.org/10.1111/bioe.12536",
+    "reason": "Ask how research partners can challenge one another while maintaining trust."
+  },
+  "B11": {
+    "parent": "A21",
+    "locator": "ref. 85",
+    "citation": "Ciccone, D.K., Vian, T., Maurer, L., Bradley, E.H. (2014). Linking governance mechanisms to health outcomes: A review of the literature in low- and middle-income countries. Social Science & Medicine 117, 86-95.",
+    "url": "https://doi.org/10.1016/j.socscimed.2014.07.010",
+    "reason": "Test the steps between an institutional reform and a change in health."
+  },
+  "B12": {
+    "parent": "A21",
+    "locator": "ref. 92",
+    "citation": "Gonçalves, S. (2014). The Effects of Participatory Budgeting on Municipal Expenditures and Infant Mortality in Brazil. World Development 53, 94-110.",
+    "url": "https://doi.org/10.1016/j.worlddev.2013.01.009",
+    "reason": "Compare municipal spending priorities with the decisions residents can influence."
+  },
+  "B13": {
+    "parent": "A21",
+    "locator": "ref. 96",
+    "citation": "Gagnon, M.L., Labonté, R. (2011). Human Rights in Global Health Diplomacy: A Critical Assessment. Journal of Human Rights 10, 189-213.",
+    "url": "https://doi.org/10.1080/14754835.2011.569295",
+    "reason": "Examine where human rights enter health negotiations."
+  },
+  "B14": {
+    "parent": "A21",
+    "locator": "ref. 111",
+    "citation": "Doetsch, J.N., Schlösser, C., Barros, H., Shaw, D., et al. (2023). A scoping review on the impact of austerity on healthcare access in the European Union: rethinking austerity for the most vulnerable. International Journal for Equity in Health 22, 3.",
+    "url": "https://doi.org/10.1186/s12939-022-01806-1",
+    "reason": "Compare loss of access after spending cuts with the costs shifted to households."
+  },
+  "B15": {
+    "parent": "A35",
+    "locator": "ref. 3",
+    "citation": "Cornwall, A. (2007). Buzzwords and fuzzwords: deconstructing development discourse. Development in Practice 17, 471-484.",
+    "url": "https://doi.org/10.1080/09614520701469302",
+    "reason": "Compare how a donor and a community might use the same development term."
+  },
+  "B16": {
+    "parent": "A35",
+    "locator": "ref. 55",
+    "citation": "Kruk, M.E., Myers, M., Varpilah, S.T., Dahn, B.T. (2015). What is a resilient health system? Lessons from Ebola. The Lancet 385, 1910-1912.",
+    "url": "https://doi.org/10.1016/s0140-6736%2815%2960755-3",
+    "reason": "Distinguish maintaining a service through a shock from rebuilding it afterward."
+  },
+  "B17": {
+    "parent": "A35",
+    "locator": "ref. 60",
+    "citation": "Ager, A.K., Lembani, M., Mohammed, A., Mohammed Ashir, G., et al. (2015). Health service resilience in Yobe state, Nigeria in the context of the Boko Haram insurgency: a systems dynamics analysis using group model building. Conflict and Health 9, 30.",
+    "url": "https://doi.org/10.1186/s13031-015-0056-3",
+    "reason": "Compare conflict accounts from officials, staff and local service providers."
+  },
+  "B18": {
+    "parent": "A35",
+    "locator": "ref. 65",
+    "citation": "Topp, S.M. (2020). Power and politics: the case for linking resilience to health system governance. BMJ Global Health 5, e002891.",
+    "url": "https://doi.org/10.1136/bmjgh-2020-002891",
+    "reason": "Identify who bears the cost of keeping a service open."
+  },
+  "B19": {
+    "parent": "A35",
+    "locator": "ref. 70",
+    "citation": "Gilson, L., Barasa, E., Nxumalo, N., Cleary, S., et al. (2017). Everyday resilience in district health systems: emerging insights from the front lines in Kenya and South Africa. BMJ Global Health 2, e000224.",
+    "url": "https://doi.org/10.1136/bmjgh-2016-000224",
+    "reason": "Examine the routine decisions district teams make under pressure."
+  },
+  "B20": {
+    "parent": "A35",
+    "locator": "ref. 85",
+    "citation": "Lal, P. (2012). Self-reliance and the state: The multiple meanings of development in early post-colonial Tanzania. Africa 82, 212–234.",
+    "url": "https://doi.org/10.1017/s0001972012000022",
+    "reason": "Follow the different meanings of self-reliance in early postcolonial Tanzania."
+  },
+  "B21": {
+    "parent": "A35",
+    "locator": "ref. 92",
+    "citation": "Kentikelenis, A.E., Stubbs, T.H., King, L.P. (2015). Structural adjustment and public spending on health: Evidence from IMF programs in low-income countries. Social Science & Medicine 126, 169-176.",
+    "url": "https://doi.org/10.1016/j.socscimed.2014.12.027",
+    "reason": "Ask how financing conditions constrain domestic health budgets."
+  },
+  "B22": {
+    "parent": "A35",
+    "locator": "ref. 100",
+    "citation": "Voller, S., Chitalu, C.M., Nyondo-Mipando, A.L., Opobo, T., et al. (2022). “We should be at the table together from the beginning”: perspectives on partnership from stakeholders at four research institutions in sub-Saharan Africa. International Journal for Equity in Health 21, 111.",
+    "url": "https://doi.org/10.1186/s12939-022-01707-3",
+    "reason": "Compare participation at the proposal stage with consultation near publication."
+  },
+  "B23": {
+    "parent": "A35",
+    "locator": "ref. 101",
+    "citation": "Craveiro, I., Carvalho, A., Ferrinho, P. (2020). “Get us partnerships!” - a qualitative study of Angolan and Mozambican health academics’ experiences with North/South partnerships. Globalization and Health 16, 33.",
+    "url": "https://doi.org/10.1186/s12992-020-00562-7",
+    "reason": "Consider how Angolan and Mozambican academics describe the value of collaboration."
+  },
+  "B24": {
+    "parent": "A36",
+    "locator": "ref. 21",
+    "citation": "Richardson, E.T. (2019). On the coloniality of global public health. Medicine Anthropology Theory 6.",
+    "url": "https://doi.org/10.17157/mat.6.4.761",
+    "reason": "Locate colonial assumptions in present-day professional authority."
+  },
+  "B25": {
+    "parent": "A36",
+    "locator": "ref. 22",
+    "citation": "Turshen, M. (1977). The Impact of Colonialism on Health and Health Services in Tanzania. International Journal of Health Services 7, 7-35.",
+    "url": "https://doi.org/10.2190/l9g4-kjvk-aw7a-q9jd",
+    "reason": "Compare colonial service geography with later attempts to widen access."
+  },
+  "B26": {
+    "parent": "A37",
+    "locator": "Crossref reference e_1_3_3_4_1",
+    "citation": "Ayres, A. (2020, May 12). India’s New Self-Reliance: What Does Modi Mean? Council on Foreign Relations.",
+    "url": "https://www.cfr.org/blog/indias-new-self-reliance-what-does-modi-mean",
+    "reason": "Compare national industrial policy with donor definitions of self-reliance."
+  },
+  "B27": {
+    "parent": "A38",
+    "locator": "ref. 8",
+    "citation": "Wang, Z., Liang, Z., Dong, X., Gao, L., et al. (2024). Health policy competencies in regional organizations: a retrospective analysis for 76 regional organizations from 1945 to 2015. Globalization and Health 20, 17.",
+    "url": "https://doi.org/10.1186/s12992-024-01023-1",
+    "reason": "Ask which regional bodies can actually make health policy."
+  },
+  "B28": {
+    "parent": "A38",
+    "locator": "ref. 13",
+    "citation": "Pushkaran, A., Chattu, V.K., Narayanan, P. (2023). A critical analysis of COVAX alliance and corresponding global health governance and policy issues: a scoping review. BMJ Global Health 8, e012168.",
+    "url": "https://doi.org/10.1136/bmjgh-2023-012168",
+    "reason": "Examine how vaccine suppliers and public institutions share authority."
+  },
+  "B29": {
+    "parent": "A38",
+    "locator": "ref. 14",
+    "citation": "Rasanathan, K., Beltran, M.M., Biritwum-Nyarko, A.A., Blecher, M.S., et al. (2025). Navigating health financing cliffs: a new era in global health. The Lancet 405, 1893-1895.",
+    "url": "https://doi.org/10.1016/s0140-6736%2825%2900720-2",
+    "reason": "Trace the timing of a financing gap after a transition."
+  },
+  "B30": {
+    "parent": "A38",
+    "locator": "ref. 17",
+    "citation": "Boniol, M., Kunjumen, T., Nair, T.S., Siyam, A., et al. (2022). The global health workforce stock and distribution in 2020 and 2030: a threat to equity and ‘universal’ health coverage? BMJ Global Health 7, e009316.",
+    "url": "https://doi.org/10.1136/bmjgh-2022-009316",
+    "reason": "Compare national workforce totals with local availability."
+  },
+  "B31": {
+    "parent": "A39",
+    "locator": "link to the Pew survey on American attitudes",
+    "citation": "Wike, R., Fetterolf, J., Clancy, L., & Lippert, J. (2025, May 1). Majorities of Americans Support Several – But Not All – Types of Foreign Aid. Pew Research Center.",
+    "url": "https://www.pewresearch.org/global/2025/05/01/majorities-of-americans-support-several-but-not-all-types-of-foreign-aid/",
+    "reason": "Compare donor-country opinion with opinion in countries receiving support."
+  },
+  "B32": {
+    "parent": "A39",
+    "locator": "link to the Abuja Declaration",
+    "citation": "Organization of African Unity. (2001, April 27). Abuja Declaration on HIV/AIDS, Tuberculosis and Other Related Infectious Diseases. OAU/SPS/ABUJA/3.",
+    "url": "https://au.int/sites/default/files/pages/32894-file-2001-abuja-declaration.pdf",
+    "reason": "Trace the promise to allocate a share of public spending to health."
+  },
+  "B33": {
+    "parent": "A40",
+    "locator": "ref. 10",
+    "citation": "Bendavid, E., Holmes, C.B., Bhattacharya, J., Miller, G. (2012). HIV Development Assistance and Adult Mortality in Africa. JAMA 307.",
+    "url": "https://doi.org/10.1001/jama.2012.2001",
+    "reason": "Compare a mortality outcome with a measure of public opinion."
+  },
+  "B34": {
+    "parent": "A40",
+    "locator": "ref. 17",
+    "citation": "Lipsitch, M., Tchetgen Tchetgen, E., Cohen, T. (2010). Negative Controls. Epidemiology 21, 383-388.",
+    "url": "https://doi.org/10.1097/ede.0b013e3181d61eeb",
+    "reason": "Look for an outcome the intervention should leave unchanged."
+  },
+  "B35": {
+    "parent": "A40",
+    "locator": "ref. 25",
+    "citation": "Walensky, R.P., Borre, E.D., Bekker, L., Hyle, E.P., et al. (2017). Do Less Harm: Evaluating HIV Programmatic Alternatives in Response to Cutbacks in Foreign Aid. Annals of Internal Medicine 167, 618-629.",
+    "url": "https://doi.org/10.7326/m17-1358",
+    "reason": "Compare which HIV services a budget scenario protects first."
+  },
+  "B36": {
+    "parent": "A40",
+    "locator": "ref. 27",
+    "citation": "Wagner, Z., Barofsky, J., Sood, N. (2015). PEPFAR Funding Associated With An Increase In Employment Among Males in Ten Sub-Saharan African Countries. Health Affairs 34, 946-953.",
+    "url": "https://doi.org/10.1377/hlthaff.2014.1006",
+    "reason": "Look beyond a clinical outcome to employment and ask whose work was measured."
+  },
+  "B37": {
+    "parent": "A45",
+    "locator": "link to preliminary 2025 aid figures",
+    "citation": "OECD. (2026). A historic decline in foreign aid: Preliminary 2025 ODA data.",
+    "url": "https://www.oecd.org/en/data/insights/data-explainers/2026/04/a-historic-decline-in-foreign-aid-preliminary-2025-oda-data.html",
+    "reason": "Compare the international aid total with a single bilateral commitment."
+  },
+  "B38": {
+    "parent": "A45",
+    "locator": "link to GAO’s review of the cuts",
+    "citation": "US Government Accountability Office. (2026, September 30). Foreign Assistance: Agencies Made Broad Changes, but State Lacked Guidance for Decisions. GAO-26-108607.",
+    "url": "https://www.gao.gov/products/gao-26-108607",
+    "reason": "Check what guidance governed the review of individual awards."
+  },
+  "B39": {
+    "parent": "A47",
+    "locator": "roughly",
+    "citation": "Faust, L., Ranjan, A., Jha, N., Pai, M., et al. (2024). Case fatality among people with drug-susceptible TB enrolled in a private health sector TB treatment support program in Bihar, India during the first year of the COVID-19 pandemic. PLOS Global Public Health 4, e0003277.",
+    "url": "https://doi.org/10.1371/journal.pgph.0003277",
+    "reason": "Compare a defined treatment cohort during the pandemic with later accounts of outreach cuts."
+  },
+  "B40": {
+    "parent": "A47",
+    "locator": "modeling study",
+    "citation": "Mandal, S., Nair, S., Sahu, S., Ditiu, L., et al. (2025). A deadly equation: The global toll of US TB funding cuts. PLOS Global Public Health 5, e0004899.",
+    "url": "https://doi.org/10.1371/journal.pgph.0004899",
+    "reason": "Separate a global projection of TB deaths from a household’s account."
+  },
+  "B41": {
+    "parent": "A48",
+    "locator": "was praised",
+    "citation": "Perry, H.B., Chowdhury, A.M.R. (2024). Bangladesh: 50 Years of Advances in Health and Challenges Ahead. Global Health: Science and Practice 12, e2300419.",
+    "url": "https://doi.org/10.9745/ghsp-d-23-00419",
+    "reason": "Place recent disruptions against a longer history of public investment in Bangladesh."
+  },
+  "B42": {
+    "parent": "A48",
+    "locator": "COVID‑19 pandemic",
+    "citation": "Raqib, R., Rahman, M. (2026). Measles is resurging in Bangladesh—but this outbreak was entirely preventable. BMJ 393, s819.",
+    "url": "https://doi.org/10.1136/bmj.s819",
+    "reason": "Compare explanations of the outbreak with a chronology of policy decisions."
+  },
+  "B43": {
+    "parent": "A48",
+    "locator": "link to the April campaign launch",
+    "citation": "UNICEF Bangladesh. (2026, April 5). Bangladesh launches emergency measles-rubella campaign with UNICEF, WHO and Gavi to protect over 1.2 million children in 30 upazilas.",
+    "url": "https://www.unicef.org/bangladesh/en/press-releases/bangladesh-launches-emergency-measles-rubella-campaign-unicef-who-and-gavi-protect",
+    "reason": "Compare the geographic scope of the first campaign phase with the later national target."
+  },
+  "B44": {
+    "parent": "G03",
+    "locator": "version 7 documentation link",
+    "citation": "Johansson, K., & Lindgren, M. (2014). Documentation for Life Expectancy at Birth (Years) for Countries and Territories. Gapminder Documentation 004, version 7.",
+    "url": "https://www.gapminder.org/documentation/documentation/gapdoc004_v7.pdf",
+    "reason": "Inspect how historical estimates change with the available records."
+  },
+  "B45": {
+    "parent": "G09",
+    "locator": "Nepal photograph and linked field report",
+    "citation": "Dhakal, T., & Pandit, B. (2026, September 29). Trauma, Destruction, Disruption: Nepal’s Health Workers Struggle in Aftermath of Floods. Think Global Health.",
+    "url": "https://www.thinkglobalhealth.org/article/trauma-destruction-disruption-nepals-health-workers-struggle-in-aftermath-of-floods",
+    "reason": "Consider what happens when health workers themselves are among the people displaced or missing."
+  }
+}

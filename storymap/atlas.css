@@ -22,15 +22,16 @@ select {display:block;margin-top:.2rem;background:var(--paper);padding:.4rem}
 #timeline button[aria-current],#timeline button:hover {color:var(--accent);font-weight:700}
 #timeline button[aria-current]::before {background:var(--accent);outline:1px solid var(--accent);outline-offset:4px}
 .spread {display:grid;grid-template-columns:43% 57%;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fffdf7}
-article {padding:clamp(1.35rem,3vw,3.4rem);display:flex;flex-direction:column}
-.steps {margin-bottom:clamp(1.4rem,3vw,3.5rem)}
+article {min-width:0;padding:clamp(1.1rem,2vw,2rem);display:flex;flex-direction:column}
+.steps {margin-bottom:clamp(.9rem,1.4vw,1.35rem)}
 #next,article button:enabled:hover {background:var(--ink);color:white;border-color:var(--ink)}
 #next:hover {background:var(--teal)}
 .kicker {color:var(--accent);line-height:1.6}
-h1 {font:normal clamp(2rem,3.65vw,3.9rem)/1.06 Georgia,serif;letter-spacing:-.035em;margin:.75rem 0 1rem}
-#story {line-height:1.63;font-size:clamp(1rem,1.25vw,1.18rem)}
-blockquote {margin:1.4rem 0 2rem;border-left:3px solid var(--accent);padding-left:1rem;font:italic 1.17rem/1.45 Georgia,serif}
-#sources {display:flex;align-items:center;gap:.65rem;margin-top:auto;font-size:.85rem;flex-wrap:wrap}
+h1 {font:normal clamp(1.55rem,2.25vw,2.15rem)/1.1 Georgia,serif;letter-spacing:-.022em;margin:.45rem 0 .8rem}
+#story,#context {line-height:1.5;font-size:clamp(.94rem,1.09vw,1.025rem);margin:.65em 0;overflow-wrap:anywhere}
+#context a,#sources .featured {font-size:.85rem;color:var(--accent);font-weight:650}
+blockquote {margin:1rem 0 1.15rem;border-left:3px solid var(--accent);padding-left:.85rem;font:italic 1.025rem/1.4 Georgia,serif}
+#sources {display:flex;align-items:center;gap:.35rem .65rem;margin-top:auto;font-size:.82rem;line-height:1.65;flex-wrap:wrap}
 .collection {min-width:0;display:flex;flex-direction:column;background:#fcf9f0;border-left:1px solid var(--line)}
 .tabs {flex:none;display:flex;background:#122f40;color:white;padding:0 .5rem;gap:2px}
 .tabs button {flex:1;min-width:0;padding:1rem .15rem;border:0;border-radius:0;border-bottom:4px solid transparent;font:650 clamp(.8rem,1.13vw,1rem) system-ui}
@@ -70,6 +71,8 @@ blockquote {margin:1.4rem 0 2rem;border-left:3px solid var(--accent);padding-lef
 .item summary {margin-top:1rem;color:var(--teal);font-weight:650;cursor:pointer}
 .citation {display:grid;grid-template-columns:3.2rem 1fr;border-bottom:1px solid var(--line);padding:.9rem 0}
 .citation>a {font-weight:700}
+.citation .reading-note {display:block;font-size:.9rem;line-height:1.5;margin-top:.55rem;color:#365057}
+.citation.selected-reading {border-left:3px solid var(--accent);padding-left:.75rem;background:#f6f0e1}
 figure {margin:0;position:relative;min-height:550px;overflow:hidden;background:radial-gradient(ellipse at center,#1a4e5b,#102939 85%);color:var(--paper)}
 canvas {position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
 canvas:active {cursor:grabbing}
@@ -91,7 +94,8 @@ footer {font-size:.78rem;padding:1.3rem 0 2rem;line-height:1.6;color:#395765}
   .collection section[role=tabpanel] {overflow-y:visible}
   figure {min-height:0;height:clamp(360px,58vw,500px)}
   .steps {margin-bottom:1rem}
-  article {padding:1.3rem}
+  article {padding:1.12rem}
+  #story,#context {font-size:.96rem}
   blockquote {margin:1rem 0 1.2rem}
   footer {align-items:flex-start;flex-direction:column;gap:.7rem}
 }

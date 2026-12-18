@@ -1,4 +1,6 @@
 """Check the local site after a build, without contacting any upstream service."""
+import csv
+from functools import cache
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -6,9 +8,9 @@ import re
 from urllib.parse import parse_qsl, urlsplit
 
 if __package__:
-    from .sync_citations import collections, credit_media, synchronize
+    from .sync_citations import cite_readings, collections, credit_media, reading_paths, synchronize
 else:
-    from sync_citations import collections, credit_media, synchronize
+    from sync_citations import cite_readings, collections, credit_media, reading_paths, synchronize
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_build" / "site"
@@ -38,6 +40,7 @@ def check_resources(stops, refs):
     assert set(guides) == ids
     for stop in stops:
         guide = guides[stop["id"]]
+        assert set(guide.get("sources", [])) <= set(stop["refs"]), stop["id"]
         for kind in ("recording", "photo"):
             item = guide.get(kind)
             if not item:
@@ -70,19 +73,41 @@ def check_resources(stops, refs):
 
 
 def check():
+    # Hundreds of fragment links share the same bibliography and chapter pages.
+    page = cache(Page)
     refs = (ROOT / "REFERENCES.md").read_text(encoding="utf-8")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert refs == credit_media(refs), "Run python scripts/sync_citations.py to refresh media credits"
+    assert refs == cite_readings(refs), "Run python scripts/sync_citations.py to refresh readings"
     assert readme == synchronize(readme, refs), "Run python scripts/sync_citations.py before building"
     keys = re.findall(r'<a id="([A-Z]\d\d)">', refs)
     assert len(keys) == len(set(keys)) and keys
-    assert set(keys) <= Page(SITE / "REFERENCES.html").ids
-    assert {f"REFERENCES.html#{key}" for key in keys} <= set(Page(SITE / "README.html").links)
+    assert set(keys) <= page(SITE / "REFERENCES.html").ids
+    assert {f"REFERENCES.html#{key}" for key in keys} <= set(page(SITE / "README.html").links)
     records = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
+    readings = reading_paths()
+    with (ROOT / "content/source-review.csv").open(encoding="utf-8", newline="") as stream:
+        audit = list(csv.DictReader(stream))
+    original = {row["original_key"] for row in audit}
+    assert len(original) == len(audit) == 184 and original <= set(keys)
+    assert len(readings) >= len(original) and original.isdisjoint(readings)
+    for row in audit:
+        key = row["original_key"]
+        assert row["review"].strip() and row["original_entry"] == f"{PUBLIC_SITE}REFERENCES.html#{key}", key
+        assert set(row["retained_readings"].split()) == {k for k, v in readings.items() if v["parent"] == key}, key
+    assert len(readings) == len({x["url"].lower() for x in readings.values()})
+    assert set(readings) == {k for s in records for k in s["refs"] if k[0] in "PDEB"}
+    for key, item in readings.items():
+        assert item["parent"] in original, key
+        assert all(item[x].strip() for x in ("locator", "reason", "citation")), key
+        assert item["url"].startswith("https://"), key
     check_resources(records, refs)
     assert len({s["id"] for s in records}) == len(records)
     assert records == sorted(records, key=lambda s: s["year"])
     for stop in records:
+        assert stop["context"].strip() and stop["reading"] in readings, stop["id"]
+        assert stop["reading"] in stop["refs"] and len(set(stop["refs"]) & readings.keys()) >= 2, stop["id"]
+        assert len(set(stop["refs"])) == len(stop["refs"]), stop["id"]
         assert stop["refs"] and set(stop["refs"]) <= set(keys), stop["id"]
         assert -90 <= stop["lat"] <= 90 and -180 <= stop["lon"] <= 180
         assert (stop["year"] > 2026) == (stop["theme"] == "Futures") == (stop["type"] == "Scenario")
@@ -91,14 +116,14 @@ def check():
         assert (SITE / "lite/files" / path.name).read_bytes() == path.read_bytes(), path
         if path.suffix == ".ipynb":
             chapter = SITE / "book" / path.with_suffix(".html").name
-            assert f"../lite/lab/index.html?path={path.name}" in Page(chapter).links
-            sources = re.findall(r"\b[HAIGR]\d\d\b", path.read_text(encoding="utf-8"))
+            assert f"../lite/lab/index.html?path={path.name}" in page(chapter).links
+            sources = re.findall(r"\b[HAIGRMPDEB]\d\d\b", path.read_text(encoding="utf-8"))
             assert set(sources) <= set(keys), path
     assert (SITE / "lite/files/REFERENCES.md").read_text(encoding="utf-8") == refs
 
     tours = {s["theme"] for s in records} | {"All"}
     for path in [SITE / "README.html", SITE / "REFERENCES.html", *SITE.glob("storymap/*.html")]:
-        for href in Page(path).links:
+        for href in page(path).links:
             url = urlsplit(href.removeprefix(PUBLIC_SITE))
             if url.scheme or url.netloc:
                 continue
@@ -121,7 +146,7 @@ def check():
                     assert any(s["id"] == params["stop"] and
                                (tour == "All" or s["theme"] == tour) for s in records), href
             elif url.fragment:
-                assert url.fragment in Page(target).ids, (path, href)
+                assert url.fragment in page(target).ids, (path, href)
     print(f"Checked {len(keys)} reference keys, {len(records)} stops, lab inputs and local links.")
 
 

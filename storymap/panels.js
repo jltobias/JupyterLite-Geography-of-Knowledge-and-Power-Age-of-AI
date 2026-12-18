@@ -193,6 +193,7 @@ async function references(panel,s,related) {
   panel.append(entries);
   for (const key of s.refs) {
     const item = node("div",null,"citation");
+    if (key===s.reading) item.classList.add("selected-reading");
     item.append(source(key),node("div","Open annotated source"));
     entries.append(item);
   }
@@ -215,6 +216,12 @@ async function references(panel,s,related) {
       out.replaceChildren();
       for (let x=anchor.nextElementSibling?.nextSibling; x && x.nodeName!=="BR"; x=x.nextSibling) {
         out.append(x.cloneNode(true));
+      }
+      const path = anchor.parentElement.querySelector(".reading-note");
+      if (path) {
+        const note = path.cloneNode(true);
+        for (const a of note.querySelectorAll('a[href^="#"]')) a.href = "../REFERENCES.html"+a.hash;
+        out.append(note);
       }
     });
   } catch {

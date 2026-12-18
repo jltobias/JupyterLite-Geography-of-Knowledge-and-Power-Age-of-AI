@@ -63,7 +63,11 @@ def main():
                       [read("scripts/maki-paths.json"), read("assets/ne_110m_land.geojson")])
         for stop in data:
             if not ids or stop["id"] in ids:
-                render(page, {**stop, **evidence[stop["id"]]})
+                # The artwork credits the evidence rows. The narrative's additional
+                # reading list stays in the interactive References tab.
+                guide = evidence[stop["id"]]
+                sources = guide.get("sources") or [k for k in stop["refs"] if k[0] in "HAIG"]
+                render(page, {**stop, **guide, "refs": sources})
         browser.close()
 
 
