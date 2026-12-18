@@ -1,0 +1,189 @@
+// The timeline and map share one selection. Only that selection is a marker.
+const $ = id => document.getElementById(id);
+const canvas = document.querySelector("canvas");
+const ctx = canvas.getContext("2d");
+const rad = Math.PI / 180;
+const wrap = x => ((x + 180) % 360 + 360) % 360 - 180;
+const clamp = x => Math.max(-89, Math.min(89, x));
+let stops, route, active, grid, globe = true, lon, lat, frame;
+
+async function readJSON(path) {
+  const result = await fetch(path);
+  if (!result.ok) throw new Error("Cannot load " + path);
+  return result.json();
+}
+
+// Paint land and the graticule once, then sample this texture for both views.
+function texture(land) {
+  const t = document.createElement("canvas");
+  t.width = 3600;
+  t.height = 1800;
+  const c = t.getContext("2d");
+  c.fillStyle = "#235867";
+  c.fillRect(0, 0, t.width, t.height);
+  c.fillStyle = "#c9d7bd";
+  for (const {geometry} of land.features) {
+    const polys = geometry.type === "Polygon" ? [geometry.coordinates] : geometry.coordinates;
+    for (const rings of polys) {
+      c.beginPath();
+      for (const ring of rings) {
+        c.moveTo((ring[0][0] + 180) * 10, (90 - ring[0][1]) * 10);
+        for (const [x, y] of ring) c.lineTo((x + 180) * 10, (90 - y) * 10);
+        c.closePath();
+      }
+      c.fill("evenodd");
+    }
+  }
+  c.fillStyle = "#75a7a65e";
+  for (let x = 0; x < t.width; x += 150) c.fillRect(x, 0, 2, t.height);
+  for (let y = 0; y < t.height; y += 150) c.fillRect(0, y, t.width, 2);
+  return c.getImageData(0, 0, t.width, t.height).data;
+}
+
+function draw() {
+  frame = null;
+  if (!active) return;
+  const density = Math.min(devicePixelRatio, 1.6);
+  const w = canvas.width = Math.round(canvas.clientWidth * density);
+  const h = canvas.height = Math.round(canvas.clientHeight * density);
+  const cx = w / 2, cy = h / 2 - 4 * density;
+  const r = Math.min(w * .45, (h - 154 * density) / 2);
+  const scale = Math.min(w / 90, (h - 155 * density) / 55);
+  const sin = Math.sin(lat * rad), cos = Math.cos(lat * rad);
+  const pixels = ctx.createImageData(w, h);
+  const buf = pixels.data;
+  // Invert an orthographic or plate carrée projection. Pixels outside the
+  // sphere stay transparent. Shade with the visible surface normal.
+  for (let j = 0; j < h; j++) {
+    const y = (cy - j) / r;
+    if (globe && Math.abs(y) > 1) continue;
+    for (let i = 0; i < w; i++) {
+      let north, east, light = 1;
+      if (globe) {
+        const x = (i - cx) / r, zz = 1 - x*x - y*y;
+        if (zz < 0) continue;
+        const z = Math.sqrt(zz);
+        north = Math.asin(Math.max(-1, Math.min(1, y*cos + z*sin))) / rad;
+        east = lon + Math.atan2(x, z*cos - y*sin) / rad;
+        light = .65 + .37*z + .09*(y-x);
+      } else {
+        north = lat + (cy-j) / scale;
+        if (Math.abs(north) > 90) continue;
+        east = lon + (i-cx) / scale;
+      }
+      const p = 4 * (Math.min(1799, Math.floor((90-north)*10))*3600 +
+        Math.floor((wrap(east)+180)*10));
+      const k = 4 * (j*w+i);
+      buf[k] = grid[p]*light;
+      buf[k+1] = grid[p+1]*light;
+      buf[k+2] = grid[p+2]*light;
+      buf[k+3] = 255;
+    }
+  }
+  ctx.putImageData(pixels, 0, 0);
+  function circle(x,y,radius,color,fill=false) {
+    ctx.beginPath();
+    ctx.arc(x,y,radius,0,2*Math.PI);
+    ctx.lineWidth = density*1.5;
+    if (fill) { ctx.fillStyle=color; ctx.fill(); }
+    else { ctx.strokeStyle=color; ctx.stroke(); }
+  }
+  if (globe) circle(cx,cy,r,"#94b6b3");
+  const a = active.lat*rad, b = wrap(active.lon-lon)*rad;
+  if (globe && sin*Math.sin(a) + cos*Math.cos(a)*Math.cos(b) < 0) return;
+  const x = cx + (globe ? r*Math.cos(a)*Math.sin(b) : b/rad*scale);
+  const y = cy - (globe ? r*(cos*Math.sin(a)-sin*Math.cos(a)*Math.cos(b)) : (active.lat-lat)*scale);
+  circle(x,y,13*density,"#992b10");
+  circle(x,y,8*density,"#fff5d7",true);
+  circle(x,y,5.5*density,"#c84022",true);
+}
+
+function redraw() { if (!frame) frame = requestAnimationFrame(draw); }
+function center() { lat = active.lat; lon = active.lon; redraw(); }
+
+function update() {
+  const query = new URLSearchParams(location.hash.slice(1));
+  let theme = query.get("tour") || "All";
+  if (![...$("theme").options].some(o => o.value === theme)) theme = "All";
+  const id = query.get("stop");
+  if (stops.some(s => s.id === id && s.theme === "Futures")) theme = "Futures";
+  $("theme").value = theme;
+  route = stops.filter(s => theme === "All" ? s.theme !== "Futures" : s.theme === theme);
+  const i = Math.max(0, route.findIndex(s => s.id === id));
+  active = route[i];
+  globe = query.get("view") !== "map";
+  $("flat").setAttribute("aria-pressed", !globe);
+  $("globe").setAttribute("aria-pressed", globe);
+  $("count").textContent = "Stop " + (i+1) + " of " + route.length;
+  $("back").disabled = i === 0;
+  $("next").disabled = i === route.length-1;
+  $("back").onclick = () => go(route[i-1].id);
+  $("next").onclick = () => go(route[i+1].id);
+  const hadFocus = $("timeline").contains(document.activeElement);
+  $("timeline").replaceChildren(...route.map((s,index) => {
+    const btn = document.createElement("button");
+    btn.textContent = s.date;
+    btn.title = s.title;
+    btn.setAttribute("aria-label", s.date + " · " + s.title);
+    if (i === index) btn.setAttribute("aria-current","step");
+    btn.onclick = () => go(s.id);
+    return btn;
+  }));
+  const tick = $("timeline").children[i];
+  $("timeline").scrollLeft = tick.offsetLeft - $("timeline").children[0].offsetLeft -
+    ($("timeline").clientWidth - tick.offsetWidth)/2;
+  if (hadFocus) tick.focus({preventScroll:true});
+  $("kind").textContent = active.date + " · " + (theme === "Futures" ? "Imagined scenario" : active.type);
+  for (const field of ["title","story","question","place"]) $(field).textContent = active[field];
+  document.title = active.title + " · Geography of Knowledge and Power";
+  $("sources").textContent = theme === "Futures" ? "Background" : "Sources";
+  for (const id of active.refs) {
+    const a = document.createElement("a");
+    a.href = "../REFERENCES.html#" + id;
+    a.textContent = id;
+    $("sources").append(a);
+  }
+  $("position").textContent = "Approximate location · Drag or use arrow keys to " + (globe ? "rotate" : "pan");
+  canvas.setAttribute("aria-label", (globe ? "Globe" : "Map") + " of " + active.place);
+  center();
+}
+
+function go(id, view = globe, tour = $("theme").value) {
+  location.hash = new URLSearchParams({tour,stop:id,view:view ? "globe" : "map"});
+}
+let drag;
+canvas.onpointerdown = e => {
+  drag = {x:e.clientX,y:e.clientY,lon,lat};
+  canvas.setPointerCapture(e.pointerId);
+};
+canvas.onpointermove = e => {
+  if (!drag) return;
+  lon = wrap(drag.lon - (e.clientX-drag.x)*(globe ? .4 : .16));
+  lat = clamp(drag.lat + (e.clientY-drag.y)*(globe ? .4 : .16));
+  redraw();
+};
+canvas.onlostpointercapture = () => { drag = null; };
+canvas.onkeydown = e => {
+  const step = {ArrowUp:[0,8],ArrowDown:[0,-8],ArrowLeft:[-8,0],ArrowRight:[8,0]}[e.key];
+  if (!step) return;
+  e.preventDefault();
+  lon = wrap(lon+step[0]);
+  lat = clamp(lat+step[1]);
+  redraw();
+};
+
+try {
+  const [data, land] = await Promise.all([readJSON("../content/stops.json"),readJSON("../assets/ne_110m_land.geojson")]);
+  stops = data;
+  grid = texture(land);
+  $("theme").onchange = () => go("");
+  $("reset").onclick = center;
+  $("globe").onclick = () => go(active.id,true);
+  $("flat").onclick = () => go(active.id,false);
+  window.addEventListener("hashchange",update);
+  new ResizeObserver(redraw).observe(canvas);
+  update();
+} catch (err) {
+  $("title").textContent = "The atlas could not load";
+  $("story").textContent = "Use the local preview instructions in README.md. " + err.message;
+}

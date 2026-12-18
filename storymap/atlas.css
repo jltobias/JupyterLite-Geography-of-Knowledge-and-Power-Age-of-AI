@@ -1,0 +1,65 @@
+* {box-sizing:border-box}
+:root {--ink:#122f40;--paper:#f8f5ec;--accent:#b83c23;--teal:#086963;--line:#c6cec6}
+body {background:var(--paper);color:var(--ink);font:16px system-ui,sans-serif;margin:auto;max-width:1520px;padding:0 4vw}
+header,nav,.brand,.steps,.route,footer {display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header {padding:1.45rem 0;border-bottom:2px solid var(--ink)}
+.brand {font:bold clamp(17px,2vw,26px) Georgia,serif;gap:.65rem}
+.brand svg {flex:none;color:var(--teal)}
+small,.kicker,label,#count {display:block;font:700 .72rem system-ui,sans-serif;letter-spacing:.105em;text-transform:uppercase}
+small {font-size:.62rem;margin-top:.35rem;letter-spacing:.16em}
+nav {flex-wrap:wrap;gap:1.4rem;font-size:.9rem;font-weight:600}
+a {color:var(--teal);text-underline-offset:4px}
+nav a {text-decoration:none}
+nav a:hover {text-decoration:underline}
+button,select {font:600 .9rem system-ui;cursor:pointer;background:transparent;color:inherit;padding:.55rem .85rem;border:1px solid var(--line);border-radius:4px}
+button:disabled {cursor:default;opacity:.45}
+button:focus-visible,select:focus-visible,a:focus-visible,canvas:focus-visible {outline:3px solid #da8551;outline-offset:2px}
+.route {margin:1.2rem 0}
+select {display:block;margin-top:.2rem;background:var(--paper);padding:.4rem}
+#timeline {display:flex;flex:1;overflow:auto;scrollbar-color:var(--teal) transparent;scrollbar-width:thin;gap:0;padding:6px 0 10px}
+#timeline button {background:linear-gradient(var(--line),var(--line)) center 9px/100% 1px no-repeat;border:0;white-space:nowrap;font-weight:500;padding:0 .95rem .2rem;font-size:.84rem}
+#timeline button::before {display:block;content:"";width:9px;height:9px;border-radius:100%;background:var(--teal);margin:5px auto 9px;box-shadow:0 0 0 3px var(--paper)}
+#timeline button[aria-current],#timeline button:hover {color:var(--accent);font-weight:700}
+#timeline button[aria-current]::before {background:var(--accent);outline:1px solid var(--accent);outline-offset:4px}
+.spread {display:grid;grid-template-columns:43% 57%;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fffdf7}
+article {padding:clamp(1.35rem,3vw,3.4rem);display:flex;flex-direction:column}
+.steps {margin-bottom:clamp(1.4rem,3vw,3.5rem)}
+#next,article button:enabled:hover {background:var(--ink);color:white;border-color:var(--ink)}
+#next:hover {background:var(--teal)}
+.kicker {color:var(--accent);line-height:1.6}
+h1 {font:normal clamp(2rem,3.65vw,3.9rem)/1.06 Georgia,serif;letter-spacing:-.035em;margin:.75rem 0 1rem}
+#story {line-height:1.63;font-size:clamp(1rem,1.25vw,1.18rem)}
+blockquote {margin:1.4rem 0 2rem;border-left:3px solid var(--accent);padding-left:1rem;font:italic 1.17rem/1.45 Georgia,serif}
+#sources {display:flex;align-items:center;gap:.65rem;margin-top:auto;font-size:.85rem;flex-wrap:wrap}
+figure {margin:0;position:relative;min-height:550px;overflow:hidden;background:radial-gradient(ellipse at center,#1a4e5b,#102939 85%);color:var(--paper)}
+canvas {position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+canvas:active {cursor:grabbing}
+.switch,#reset {position:absolute;top:1rem;z-index:1}
+.switch {left:1rem;display:flex;gap:4px}
+#reset {right:1rem}
+figure button {background:#122f40;color:var(--paper);border-color:#70979d;font-size:.8rem}
+figure button[aria-pressed=true],figure button:hover {color:var(--ink);background:var(--paper)}
+figcaption {position:absolute;bottom:0;padding:1rem 1.3rem;left:0;right:0;background:linear-gradient(transparent,#0d2736 45%);pointer-events:none;text-align:center}
+figcaption strong {display:block;font:1.25rem Georgia,serif}
+#position {display:block;font-size:.76rem;color:#bcd9d9;margin-top:.35rem}
+footer {font-size:.78rem;padding:1.3rem 0 2rem;line-height:1.6;color:#395765}
+@media(max-width:900px) {
+  header {flex-wrap:wrap;gap:.9rem}
+  .spread {grid-template-columns:1fr}
+  figure {min-height:0;height:clamp(360px,58vw,500px)}
+  .steps {margin-bottom:1rem}
+  article {padding:1.3rem}
+  blockquote {margin:1rem 0 1.2rem}
+  footer {align-items:flex-start;flex-direction:column;gap:.7rem}
+}
+@media(max-width:540px){
+  .route {align-items:flex-start;flex-direction:column;gap:.4rem;margin:.8rem 0}
+  label {display:flex;align-items:center;gap:.7rem}
+  #timeline {width:100%;flex:auto}
+  .brand small {font-size:.52rem}
+  header {padding:1rem 0}
+  nav {gap:.87rem;font-size:.81rem}
+  button,select {font-size:.8rem;padding:.55rem}
+  figcaption strong {font-size:1.05rem}
+  #position {font-size:.68rem}
+}

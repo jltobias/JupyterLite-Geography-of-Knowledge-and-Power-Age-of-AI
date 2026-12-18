@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geography of Knowledge and Power · A field atlas</title>
+  <link rel="stylesheet" href="atlas.css">
+  <script type="module" src="atlas.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <circle cx="20" cy="20" r="18"/><ellipse cx="20" cy="20" rx="9" ry="18"/><path d="M2 20h36M5 10q15 8 30 0M5 30q15-8 30 0"/>
+      <circle cx="28" cy="12" r="5" fill="#b83c23" stroke="#f8f5ec"/>
+    </svg>
+    <span>Geography of Knowledge &amp; Power<small>In the age of artificial intelligence</small></span>
+  </div>
+  <nav aria-label="Resources">
+    <a href="relief.html">3D data map</a><a href="../book/index.html">Book</a>
+    <a href="../lite/lab/index.html">Python lab</a><a href="../REFERENCES.html">References</a>
+  </nav>
+</header>
+<main>
+  <section class="route" aria-label="Timeline">
+    <label>Tour
+      <select id="theme">
+        <option value="All">Full history</option><option value="Space">Space &amp; power</option>
+        <option value="Aid">Aid &amp; rights</option><option value="AI">AI &amp; inequality</option>
+        <option value="Futures">Future scenarios</option>
+      </select>
+    </label>
+    <div id="timeline" aria-label="Choose a stop"></div>
+  </section>
+  <div class="spread">
+    <article>
+      <div class="steps"><span id="count"></span><div><button id="back" aria-label="Previous stop">←</button>
+        <button id="next">Next →</button></div></div>
+      <div aria-live="polite" aria-atomic="true">
+        <div class="kicker" id="kind"></div>
+        <h1 id="title">Opening the atlas…</h1>
+        <p id="story"></p>
+        <blockquote id="question"></blockquote>
+      </div>
+      <div id="sources"></div>
+    </article>
+    <figure>
+      <div class="switch"><button id="globe">Globe</button><button id="flat">2D map</button></div>
+      <button id="reset">Recenter</button>
+      <canvas tabindex="0" role="img" aria-describedby="caption">Use the timeline to read each place and its evidence.</canvas>
+      <figcaption id="caption"><strong id="place"></strong><span id="position"></span></figcaption>
+    </figure>
+  </div>
+  <footer><span>Dates are ordered by stop. Distances on the timeline do not represent elapsed time.</span>
+    <span>Modern coastlines · Made with <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="../README.html#data-sources-and-attributions">Credits</a></span>
+  </footer>
+  <noscript>JavaScript is required for the map. Read the <a href="../REFERENCES.html">annotated review</a>.</noscript>
+</main>
+</body>
+</html>

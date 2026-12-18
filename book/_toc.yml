@@ -1,0 +1,9 @@
+format: jb-book
+root: index
+chapters:
+  - file: 01-archive
+  - file: 02-clinic
+  - file: 03-gaps
+  - file: 04-targeting
+  - file: 05-aid
+  - file: 06-futures

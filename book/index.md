@@ -1,0 +1,20 @@
+# Geography of Knowledge and Power in the Age of AI
+
+![An open atlas connects an inspection tower, a globe and a data center.](atlas-of-power.png)
+
+An ancient traveler receives food on the strength of a sealed order. A modern household qualifies for cash through a mobile phone. What can we learn from the records each system leaves behind? Who can question a decision? Who can go missing from the evidence?
+
+Read these six short chapters as worked examples. Each is also a Python notebook. Open the **Python lab** below, select the matching numbered file and choose **Run → Run All Cells**. Change one assumption at a time and write down what would change your interpretation.
+
+1. **A record has an address.** Trace a map from Georgia to Paris and distinguish places on a timeline.
+2. **Who can reach the clinic?** Compare a service district with journeys and booking rules.
+3. **How a starting year changes a gap.** Test a prediction against historical life expectancy estimates.
+4. **Who becomes eligible?** Compare exclusions under two fictional payment rules.
+5. **Aid, interruption and public authority.** Distinguish national financial records from local evidence in Mozambique.
+6. **When would you change your mind?** Challenge assumptions about two possible futures.
+
+## A question for the class
+
+Drawing on Paulo Freire’s *Pedagogy of the Oppressed* [H32], begin by asking each other which problem a map should help solve. One group might want a shorter journey to care. Another might want a way to contest a denied appointment. Compare how your choices change the evidence you would collect. Return to that question after running the notebook.
+
+Use the **Storymap** to locate the cases. The **References** page explains source keys and the limits of each claim. The cover is a conceptual illustration created with OpenAI image generation for this project.

@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Life expectancy at birth · Geography of Knowledge and Power</title>
+<style>
+  :root {
+    --paper:#f8f5ec; --ink:#122f40; --teal:#086963; --red:#b83c23;
+    --muted:#475d64; --rule:#b8c6be; --tint:#e5efea;
+    background:var(--paper); color:var(--ink); font:16px/1.5 system-ui,sans-serif;
+    font-variant-numeric:tabular-nums;
+  }
+  * {box-sizing:border-box}
+  body {max-width:1500px; margin:auto; padding:0 clamp(16px,4vw,64px) 30px}
+  h1,h2,p,figure,ol {margin:0}
+  h1,h2,.year,.value {font-family:Georgia,serif; font-weight:normal; line-height:1.12}
+  h1 {font-size:clamp(2.35rem,4.4vw,4.6rem); letter-spacing:-.035em; margin:18px 0 8px}
+  h2 {font-size:clamp(1.25rem,1.7vw,1.65rem)}
+  a {color:var(--teal); text-underline-offset:3px}
+  button {font:inherit; color:inherit; background:transparent; border:0; cursor:pointer}
+  :focus-visible {outline:3px solid var(--ink); outline-offset:3px}
+  header,.legend,.caption,.readout,.chooser {display:flex; align-items:center; justify-content:space-between; gap:12px}
+  header {border-bottom:1px solid var(--ink); padding:18px 0 13px}
+  header a {font-weight:650; display:flex; align-items:center; gap:7px; white-space:nowrap}
+  .eyebrow {font-size:.72rem; font-weight:750; text-transform:uppercase; letter-spacing:.13em; color:var(--teal)}
+  .subtitle {color:var(--muted); max-width:78ch}
+  .controls {display:grid; grid-template-columns:auto 1fr; align-items:center; gap:34px;
+    border-block:1px solid var(--rule); padding:14px 0; margin:22px 0}
+  .year {font-size:2.3rem; min-width:4ch; color:var(--red); text-align:center}
+  .step {border:1px solid var(--rule); border-radius:50%; display:grid; place-items:center; width:42px; height:42px}
+  .step:disabled {opacity:.38; cursor:default}
+  .step:enabled:hover {background:var(--teal); color:white; border-color:var(--teal)}
+  .rail {margin-inline:12px}
+  input {width:100%; height:30px; margin:0; accent-color:var(--teal); cursor:pointer; display:block}
+  #ticks {margin-inline:8px; height:19px; position:relative; font-size:.76rem; color:var(--muted)}
+  #ticks span {position:absolute; transform:translateX(-50%)}
+  #ticks .current {color:var(--red); font-weight:750}
+  .columns {display:grid; grid-template-columns:minmax(0,1fr) minmax(325px,29%); gap:clamp(22px,3vw,45px)}
+  .legend {margin-bottom:10px}
+  .legend span {color:var(--muted); font-size:.84rem}
+  .map {background:linear-gradient(#f2f2e7,#eaece3); border-block:1px solid var(--rule); container-type:inline-size}
+  #world {display:block; width:100%; height:auto}
+  .column {cursor:pointer; --lit:#2b9186; --shade:#07514e; --cap:#90d1b7}
+  .column.selected {--lit:#d55631; --shade:#96341c; --cap:#f8a562; color:var(--red)}
+  .column:hover {filter:brightness(.83)}
+  .label {font:650 19px system-ui,sans-serif; fill:currentColor; stroke:var(--paper); stroke-width:5; paint-order:stroke; stroke-linejoin:round}
+  .short {display:none}
+  @container (max-width:720px) {
+    .full {display:none}
+    .short {display:inline; font-size:30px; font-weight:750; stroke-width:7}
+    .scale {display:none}
+  }
+  .caption,footer {font-size:.82rem; color:var(--muted)}
+  .caption {padding:9px 0; flex-wrap:wrap; gap:3px 14px}
+  .readout {padding:15px 0 15px 18px; margin-top:7px; border-left:4px solid var(--red); justify-content:start; gap:clamp(12px,2vw,30px)}
+  .value {font-size:clamp(1.6rem,3vw,2.65rem); color:var(--red)}
+  #country {font-weight:700}
+  #change {font-size:.94rem; color:var(--muted)}
+  #list {list-style:none; padding:0}
+  .row {display:grid; grid-template-columns:8em minmax(0,1fr) 3.4em; text-align:left; align-items:center;
+    width:100%; min-height:33px; gap:7px; padding:4px 5px; font-size:.88rem}
+  .row strong {text-align:right; font-weight:650}
+  .row:hover {background:var(--tint)}
+  .row[aria-pressed=true] {background:#f5e5d9; color:#902d19; font-weight:700}
+  .track {background:#dce3d9; height:10px; display:block}
+  .bar {display:block; background:var(--teal); height:100%}
+  [aria-pressed=true] .bar {background:var(--red)}
+  .hint {margin-top:8px; font-size:.82rem; color:var(--muted)}
+  .notes {display:grid; grid-template-columns:1fr 1fr; gap:4vw; margin-top:25px; padding:18px 0; border-top:1px solid var(--ink)}
+  .notes p {margin-top:8px; font-size:.93rem; max-width:74ch}
+  footer {padding-top:14px; border-top:1px solid var(--rule)}
+  footer p + p {margin-top:6px}
+  #error {border-left:4px solid var(--red); padding:12px; margin:12px 0; background:#f5e5d9}
+  @media(max-width:980px) {
+    .columns {grid-template-columns:1fr}
+    .row {min-height:40px; font-size:.96rem}
+    .readout {padding-block:6px}
+  }
+  @media(max-width:720px) {
+    .controls,.notes {grid-template-columns:1fr; gap:14px}
+    .chooser {justify-content:center}
+    .legend {gap:6px; flex-wrap:wrap}
+    .controls {margin:16px 0}
+    .eyebrow {font-size:.66rem}
+    #ticks span:nth-child(even) {display:none}
+  }
+  @media(max-width:390px) {
+    .row {font-size:.85rem; min-height:42px}
+    #ticks span:not(:nth-child(3n + 1)) {display:none}
+    #ticks span:nth-child(3n + 1) {display:block}
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="eyebrow">Geography of Knowledge and Power</p>
+  <a href="./index.html"><span aria-hidden="true">←</span> Storymap</a>
+</header>
+<main>
+  <h1>Life expectancy at birth</h1>
+  <p class="subtitle">Compare twelve countries from 1800 to 2019. When did the gap between them widen, and when did it narrow?</p>
+  <noscript>This interactive graphic needs JavaScript. <a href="../content/life.csv">Open the data as CSV.</a></noscript>
+  <p id="error" role="alert" hidden></p>
+  <div class="controls" role="group" aria-label="Choose a sample year">
+    <div class="chooser">
+      <button class="step" id="prev" aria-label="Previous sample year" disabled>←</button>
+      <output id="year" class="year" for="slider">…</output>
+      <button class="step" id="next" aria-label="Next sample year" disabled>→</button>
+    </div>
+    <div class="rail">
+      <input id="slider" aria-label="Sample year" type="range" min="0" max="12" step="1" value="12" disabled>
+      <div id="ticks" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="columns">
+    <figure aria-labelledby="map-title">
+      <div class="legend"><h2 id="map-title">Life expectancy in 3D</h2><span>Column height in years</span></div>
+      <div class="map">
+        <svg id="world" viewBox="0 0 1200 530" role="img" aria-labelledby="map-title map-desc">
+          <desc id="map-desc">Oblique map with one vertical column per country. Compare values and select a country in the ranked chart.</desc>
+          <g id="base"></g>
+          <g id="prisms"></g>
+        </svg>
+      </div>
+      <figcaption class="caption">
+        <span>Choose a column or a country in the chart.</span>
+        <span>Year steps vary in length.</span>
+      </figcaption>
+      <div class="readout" aria-live="polite" aria-atomic="true">
+        <div><p id="country"></p><p class="value" id="value"></p></div>
+        <p id="change"></p>
+      </div>
+    </figure>
+    <section aria-labelledby="rank-title">
+      <div class="legend"><h2 id="rank-title">Country comparison</h2><span>0–90 years</span></div>
+      <ol id="list" aria-label="Life expectancy at birth, highest to lowest"></ol>
+      <p class="hint" id="spread"></p>
+    </section>
+  </div>
+  <section class="notes" aria-label="How to interpret these estimates">
+    <div>
+      <h2>What does a column measure?</h2>
+      <p>Each height estimates how many years a newborn would live if that year’s age-specific death rates persisted. Both charts start at zero. The map places each column at an approximate point chosen for the country. It shows no historical borders.</p>
+    </div>
+    <div>
+      <h2>Whose experience is missing?</h2>
+      <p>Some early values are coarse reconstructions. Small differences in rank may be unreliable. National estimates can hide inequalities within countries. These twelve cases end in 2019 and cannot establish the effects of later changes in AI or foreign aid.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <p><a href="http://gapm.io/dlex">Free data from Gapminder.org</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Gapminder’s life expectancy series v14 combines Gapminder v7, IHME Global Burden of Disease 2019 and UN World Population Prospects 2022. This selection uses 13 sample years and displays values rounded to one decimal place. <a href="../content/life.csv">Download the CSV</a>.</p>
+  <p>Land from <a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/">Natural Earth, 1:110m</a> (public domain), projected here in the browser. <a href="../README.html#data-sources-and-attributions">Data sources and attributions</a>.</p>
+</footer>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const slider = byId("slider");
+const list = byId("list");
+const svgNS = "http://www.w3.org/2000/svg";
+const anchors = {
+  // Approximate display positions [longitude, latitude], then label offsets in SVG units.
+  aus:["Australia",134,-25,0,-24], bra:["Brazil",-53,-11,0,-24],
+  egy:["Egypt",31.5,26,24,0], ind:["India",79,22,24,-4],
+  jpn:["Japan",138,36,0,-24], mex:["Mexico",-103,24,-26,0],
+  moz:["Mozambique",36,-17.4,25,6], nga:["Nigeria",9.3,9,-58,-37],
+  swe:["Sweden",15,61,0,-24], tgo:["Togo",1,8.5,-30,12],
+  usa:["United States",-96,39,0,-24], zaf:["South Africa",27,-29,-28,24]
+};
+let selected = "moz";
+const samples = new Map();
+let years;
+
+function svg(parent, name, attributes, text) {
+  const element = document.createElementNS(svgNS, name);
+  for (const [key,value] of Object.entries(attributes)) element.setAttribute(key,value);
+  if (text !== undefined) element.textContent = text;
+  parent.append(element);
+  return element;
+}
+
+// A linear oblique projection keeps the vertical scale constant across the map.
+const heightScale = 1.26;
+function project(lon, lat, yearsHigh = 0) {
+  return [
+    600 + 2.68 * (lon + .30 * lat),
+    288 + 2.68 * (.055 * lon - .72 * lat) - yearsHigh * heightScale
+  ];
+}
+function points(corners) {
+  return corners.map(([x,y]) => x.toFixed(1) + "," + y.toFixed(1)).join(" ");
+}
+function face(parent, corners, fill) {
+  svg(parent, "polygon", {points:points(corners),fill});
+}
+function drawBase(land) {
+  const base = byId("base");
+  const corners = [[-180,90],[180,90],[180,-90],[-180,-90]].map(([lon,lat]) => project(lon,lat));
+  face(base,corners.map(([x,y]) => [x,y+7]),"#93b2aa");
+  face(base,corners,"#dbe8e4");
+  const grid = svg(base,"g",{stroke:"#b8cfca","stroke-width":1});
+  for (let lon=-180;lon<=180;lon+=30) {
+    svg(grid,"polyline",{points:points([project(lon,90),project(lon,-90)])});
+  }
+  for (let lat=-90;lat<=90;lat+=30) {
+    svg(grid,"polyline",{points:points([project(-180,lat),project(180,lat)])});
+  }
+  for (const feature of land.features) {
+    const {type,coordinates} = feature.geometry;
+    const polygons = type === "MultiPolygon" ? coordinates : [coordinates];
+    for (const polygon of polygons) {
+      const path = polygon.map(ring => "M" + points(ring.map(([lon,lat]) => project(lon,lat))) + "Z").join("");
+      svg(base,"path",{d:path,fill:"#f6ebd0",stroke:"#a29c82","stroke-width":.85,"fill-rule":"evenodd"});
+    }
+  }
+  const scale = svg(base,"g",{class:"scale",transform:"translate(100 370)"});
+  svg(scale,"line",{x1:0,x2:0,y1:0,y2:-80*heightScale,stroke:"#475d64","stroke-width":2});
+  for (const value of [0,40,80]) {
+    const y = -value * heightScale;
+    svg(scale,"line",{x1:-4,x2:7,y1:y,y2:y,stroke:"#475d64","stroke-width":2});
+    svg(scale,"text",{x:-11,y:y+6,"text-anchor":"end",fill:"#122f40","font-size":18},value);
+  }
+}
+
+function drawColumn({id,value}) {
+  const [name,lon,lat,dx,dy] = anchors[id];
+  const [x,y] = project(lon,lat);
+  const h = value * heightScale;
+  const group = svg(byId("prisms"),"g",{
+    transform:"translate(" + x + " " + y + ")",class:"column" + (id === selected ? " selected" : ""),
+    "data-country":id
+  });
+  svg(group,"title",{}, name + " · " + value.toFixed(1) + " years");
+  svg(group,"ellipse",{cx:4,cy:1,rx:15,ry:6,fill:"#122f40",opacity:.16});
+  // Three visible faces of a prism with a constant footprint on the land plane.
+  const bottom = [[-5,-5],[9,-4],[5,5],[-9,4]];
+  const top = bottom.map(([a,b]) => [a,b-h]);
+  face(group,[bottom[3],bottom[2],top[2],top[3]],"var(--lit)");
+  face(group,[bottom[2],bottom[1],top[1],top[2]],"var(--shade)");
+  face(group,top,"var(--cap)");
+  if (dx) {
+    const direction = Math.sign(dx);
+    const line = [[direction*8,-h],[direction*15,-h+Math.min(0,dy/2)],[dx-direction*5,-h+dy]];
+    svg(group,"polyline",{points:points(line),fill:"none",stroke:"currentColor","stroke-width":1.6});
+  }
+  const align = dx < 0 ? "end" : dx > 0 ? "start" : "middle";
+  const attrs = {x:dx,y:dy-h,"text-anchor":align,"dominant-baseline":"central"};
+  svg(group,"text",{...attrs,class:"label full"},name);
+  svg(group,"text",{...attrs,class:"label short"},id.toUpperCase());
+  svg(group,"rect",{x:-13,y:-h-6,width:26,height:h+12,fill:"transparent"});
+}
+
+function makeRow({id,value}) {
+  const item = document.createElement("li");
+  const button = document.createElement("button");
+  const country = document.createElement("span");
+  country.textContent = anchors[id][0];
+  const track = document.createElement("span");
+  track.className = "track";
+  const bar = document.createElement("span");
+  bar.className = "bar";
+  bar.style.width = (value / 90 * 100) + "%";
+  track.append(bar);
+  const number = document.createElement("strong");
+  number.textContent = value.toFixed(1);
+  button.className = "row";
+  button.dataset.country = id;
+  button.setAttribute("aria-label", country.textContent + ", " + number.textContent + " years");
+  button.append(country,track,number);
+  item.append(button);
+  list.append(item);
+}
+
+function selectCountry(id) {
+  selected = id;
+  for (const button of list.querySelectorAll("button")) {
+    button.setAttribute("aria-pressed",button.dataset.country === selected);
+  }
+  for (const column of byId("prisms").children) {
+    column.classList.toggle("selected", column.dataset.country === selected);
+  }
+  const i = Number(slider.value);
+  const value = samples.get(years[i]).get(id);
+  byId("country").textContent = anchors[id][0] + " · " + years[i];
+  byId("value").textContent = value.toFixed(1) + " years";
+  let change = "First year in this selection.";
+  if (i > 0) {
+    const delta = value - samples.get(years[i-1]).get(id);
+    const amount = Math.abs(delta).toFixed(1);
+    change = Math.abs(delta) < .05 ? "Nearly unchanged since " + years[i-1] + "." :
+      amount + (amount === "1.0" ? " year" : " years") +
+      (delta > 0 ? " higher" : " lower") + " than in " + years[i-1] + ".";
+  }
+  byId("change").textContent = change;
+}
+
+function showYear() {
+  const i = Number(slider.value);
+  const year = years[i];
+  byId("year").textContent = year;
+  slider.setAttribute("aria-valuetext",year);
+  byId("prev").disabled = i === 0;
+  byId("next").disabled = i === years.length-1;
+  [...byId("ticks").children].forEach((tick,n) => tick.classList.toggle("current",n === i));
+  const rows = [...samples.get(year)].map(([id,value]) => ({id,value}));
+  const ground = id => project(anchors[id][1],anchors[id][2])[1];
+  byId("prisms").replaceChildren();
+  rows.sort((a,b) => ground(a.id)-ground(b.id)).forEach(drawColumn);
+  list.replaceChildren();
+  rows.sort((a,b) => b.value-a.value).forEach(makeRow);
+  const first = rows[0], last = rows[rows.length-1];
+  const gap = (first.value-last.value).toFixed(1);
+  byId("spread").textContent = "The gap between the highest and lowest estimates in " + year +
+    " was " + gap + " years (" + anchors[first.id][0] + " and " + anchors[last.id][0] + ").";
+  selectCountry(selected);
+}
+
+function loadEstimates(csv) {
+  const lines = csv.trim().split(/\r?\n/);
+  if (lines.shift() !== "country,time,lex") throw Error("Unexpected columns");
+  for (const line of lines) {
+    const [id,time,lex] = line.split(",");
+    const year = Number(time), value = Number(lex);
+    if (!Object.hasOwn(anchors,id) || !Number.isInteger(year) || !(value>0 && value<=90)) {
+      throw Error("Unexpected estimate");
+    }
+    if (!samples.has(year)) samples.set(year,new Map());
+    if (samples.get(year).has(id)) throw Error("Repeated estimate");
+    samples.get(year).set(id,value);
+  }
+  years = [...samples.keys()].sort((a,b) => a-b);
+  if (years.length !== 13 || years.some(year => samples.get(year).size !== Object.keys(anchors).length)) {
+    throw Error("Incomplete sample");
+  }
+  years.forEach((year,i) => {
+    const tick = document.createElement("span");
+    tick.textContent = year;
+    tick.style.left = (100*i/(years.length-1)) + "%";
+    byId("ticks").append(tick);
+  });
+  slider.max = years.length-1;
+  slider.value = slider.max;
+  slider.disabled = false;
+  slider.addEventListener("input",showYear);
+  byId("prev").addEventListener("click",() => { slider.stepDown(); showYear(); });
+  byId("next").addEventListener("click",() => { slider.stepUp(); showYear(); });
+  for (const container of [byId("prisms"),list]) {
+    container.addEventListener("click",event => {
+      const target = event.target.closest("[data-country]");
+      if (target) selectCountry(target.dataset.country);
+    });
+  }
+  showYear();
+}
+
+async function localFile(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw Error("Could not read " + path);
+  return response;
+}
+async function start() {
+  try {
+    const [csv,land] = await Promise.all([
+      localFile("../content/life.csv").then(response => response.text()),
+      localFile("../assets/ne_110m_land.geojson").then(response => response.json())
+    ]);
+    drawBase(land);
+    loadEstimates(csv);
+  } catch (error) {
+    byId("error").hidden = false;
+    byId("error").textContent = "The map could not load its local data. Open the project through its web server and check that the CSV and GeoJSON are available.";
+    console.error(error);
+  }
+}
+start();
+</script>
+</body>
+</html>

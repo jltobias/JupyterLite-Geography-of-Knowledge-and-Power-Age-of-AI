@@ -1,0 +1,21 @@
+title: Geography of Knowledge and Power in the Age of AI
+author: Geography of Knowledge and Power project
+copyright: "2026"
+execute:
+  execute_notebooks: force
+  timeout: 90
+  allow_errors: false
+  raise_on_error: true
+html:
+  extra_footer: |
+    <a href="../storymap/index.html">Storymap</a> ·
+    <a href="../lite/lab/index.html">Python lab</a> ·
+    <a href="../REFERENCES.html">References</a> ·
+    <a href="../README.html#data-sources-and-attributions">Data credits</a>
+sphinx:
+  config:
+    # The interactive runtime is JupyterLite. Keep the static book independent of Thebe.
+    extensions: [myst_nb, jupyter_book, sphinx_external_toc, sphinx_copybutton, sphinx_togglebutton, sphinx_design, sphinx_book_theme, sphinx_comments, sphinx.ext.intersphinx]
+    html_context:
+      default_mode: auto
+    html_show_sourcelink: false

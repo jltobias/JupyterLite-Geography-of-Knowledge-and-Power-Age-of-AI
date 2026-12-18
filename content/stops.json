@@ -1,0 +1,782 @@
+[
+  {
+    "id": "rations",
+    "year": -500,
+    "date": "c. 500 BCE",
+    "place": "Persepolis · present-day Iran",
+    "lat": 29.93,
+    "lon": 52.89,
+    "theme": "Space",
+    "type": "Archive",
+    "title": "A road, a seal, a ration",
+    "story": "A traveler with an official order could collect food along a route. Suppliers recorded what they distributed on clay tablets. Officials used these records to account for provisions.",
+    "question": "Who needed food but left no transaction?",
+    "refs": [
+      "H01"
+    ]
+  },
+  {
+    "id": "sicily",
+    "year": 1154,
+    "date": "1154",
+    "place": "Sicily · Mediterranean",
+    "lat": 37.5,
+    "lon": 14,
+    "theme": "Space",
+    "type": "Completion",
+    "title": "Whose world reaches the court?",
+    "story": "In the geography al-Idrisi prepared for Roger II, accounts from across the world came together at a royal court. Later copies and reconstructions have their own histories.",
+    "question": "Who decided which traveler to trust?",
+    "refs": [
+      "H02"
+    ]
+  },
+  {
+    "id": "oaxaca",
+    "year": 1580,
+    "date": "Jan 1580",
+    "place": "Teozacoalco · Oaxaca, Mexico",
+    "lat": 17,
+    "lon": -97.3,
+    "theme": "Space",
+    "type": "Map",
+    "title": "Boundaries in two political languages",
+    "story": "In response to a colonial inquiry, a mapmaker recorded Mixtec boundary knowledge using glyphs. A document for the viceroy also preserves claims to land that a modern municipal outline would miss.",
+    "question": "Which claims survive translation into a single boundary?",
+    "refs": [
+      "H03",
+      "H17"
+    ]
+  },
+  {
+    "id": "goa",
+    "year": 1606,
+    "date": "1606",
+    "place": "Old Goa · India",
+    "lat": 15.5,
+    "lon": 73.91,
+    "theme": "Space",
+    "type": "Foundation",
+    "title": "What the walls were for",
+    "story": "The convent of Santa Mónica was founded in Portuguese-ruled Goa. Daniel Michon reads its design alongside accounts of collective worship. A shared daily routine could give the enclosed space a sense of refuge.",
+    "question": "What could a floor plan show about this community, and what would you need to ask the sisters?",
+    "refs": [
+      "H30",
+      "H23"
+    ]
+  },
+  {
+    "id": "departure",
+    "year": 1732,
+    "date": "12 May 1732",
+    "place": "Old Goa · India",
+    "lat": 15.5,
+    "lon": 73.91,
+    "theme": "Space",
+    "type": "Documented departure",
+    "title": "The same walls, a different meaning",
+    "story": "During a struggle with the archbishop over authority, some sisters experienced the convent as a prison. A group of nuns, lay sisters and servants left for the former viceregal palace. Their exact route is unknown.",
+    "question": "How might the prioress and a servant describe the same departure differently?",
+    "refs": [
+      "H30",
+      "H31"
+    ]
+  },
+  {
+    "id": "survey",
+    "year": 1765,
+    "date": "1765–1843",
+    "place": "South Asia · regional view",
+    "lat": 23,
+    "lon": 80,
+    "theme": "Space",
+    "type": "Study period",
+    "title": "Surveying an empire",
+    "story": "British surveyors assembled a territorial picture of India. Edney asks how the act of measuring helped colonial authorities justify their rule.",
+    "question": "Where might control on the ground have fallen short of the survey?",
+    "refs": [
+      "H21"
+    ]
+  },
+  {
+    "id": "inspection",
+    "year": 1791,
+    "date": "1791",
+    "place": "Dublin · Ireland",
+    "lat": 53.35,
+    "lon": -6.26,
+    "theme": "Space",
+    "type": "Publication",
+    "title": "The inspector out of sight",
+    "story": "Bentham proposed a prison in which occupants could never be sure when someone was watching. Dublin locates the publication of the proposal. The pin marks no built prison.",
+    "question": "Could the possibility of observation change behavior on its own?",
+    "refs": [
+      "H04",
+      "H09"
+    ]
+  },
+  {
+    "id": "soho",
+    "year": 1854,
+    "date": "1854",
+    "place": "Soho · London, England",
+    "lat": 51.51,
+    "lon": -0.13,
+    "theme": "Space",
+    "type": "Investigation",
+    "title": "The map and the pump",
+    "story": "The familiar account of John Snow’s cholera investigation gives a map a decisive role. McLeod revisits the timing of the evidence, the intervention and the visual argument.",
+    "question": "What would you need to date before assigning the map credit?",
+    "refs": [
+      "H05"
+    ]
+  },
+  {
+    "id": "georgia",
+    "year": 1890,
+    "date": "1890",
+    "place": "Georgia · United States",
+    "lat": 33,
+    "lon": -83.5,
+    "theme": "Space",
+    "type": "Data year",
+    "title": "Who appears in a county count?",
+    "story": "Population counts for Black Georgians became the basis for a map that W. E. B. Du Bois exhibited a decade later. Counties do not all have the same population.",
+    "question": "How would changing counts to shares alter the image?",
+    "refs": [
+      "H06"
+    ]
+  },
+  {
+    "id": "exhibit",
+    "year": 1900,
+    "date": "1900",
+    "place": "Paris · France",
+    "lat": 48.86,
+    "lon": 2.35,
+    "theme": "Space",
+    "type": "Exhibition",
+    "title": "A map travels to Paris",
+    "story": "Du Bois brought evidence of African American life to an international exhibition. The people described by the Georgia map and the audience viewing it occupied different places.",
+    "question": "Where would you put the pin for a dataset shown to a distant audience?",
+    "refs": [
+      "H06",
+      "H14"
+    ]
+  },
+  {
+    "id": "poitiers",
+    "year": 1926,
+    "date": "15 Oct 1926",
+    "place": "Poitiers · France",
+    "lat": 46.6,
+    "lon": 0.34,
+    "theme": "Space",
+    "type": "Biography",
+    "title": "Michel Foucault’s itinerary begins",
+    "story": "Born in Poitiers, Foucault later held posts in Uppsala, Warsaw and Hamburg. Mapping his movements gives us a second geography alongside the institutions he studied.",
+    "question": "How would a map of a scholar’s career differ from a map of their subjects?",
+    "refs": [
+      "H07"
+    ]
+  },
+  {
+    "id": "rights",
+    "year": 1948,
+    "date": "10 Dec 1948",
+    "place": "Paris · France",
+    "lat": 48.86,
+    "lon": 2.35,
+    "theme": "Aid",
+    "type": "Declaration",
+    "title": "A standard for asking about access",
+    "story": "The UN General Assembly adopted the Universal Declaration of Human Rights in Paris. Read its treatment of food and medical care alongside access to information and the benefits of scientific progress.",
+    "question": "Whose access would you measure to evaluate an aid programme?",
+    "refs": [
+      "G04"
+    ]
+  },
+  {
+    "id": "lesotho",
+    "year": 1960,
+    "date": "1960–75",
+    "place": "Lesotho",
+    "lat": -29.5,
+    "lon": 28.5,
+    "theme": "Aid",
+    "type": "Study period",
+    "title": "When the scale of aid changes",
+    "story": "A history of development in Lesotho traces village initiatives and the centralization of decisions as donor involvement grew. Domestic political changes complicate the comparison.",
+    "question": "Who could choose a project and who could redirect its funds?",
+    "refs": [
+      "H22"
+    ]
+  },
+  {
+    "id": "clinic",
+    "year": 1963,
+    "date": "1963",
+    "place": "France · national view",
+    "lat": 46.5,
+    "lon": 2,
+    "theme": "Space",
+    "type": "Publication",
+    "title": "What the clinic can see",
+    "story": "Foucault traced how clinical spaces shaped medical observation. Think about a register of visits. Each row depends on someone reaching the clinic and someone else recording the visit.",
+    "question": "How could a clinic closure change what appears to be an illness trend?",
+    "refs": [
+      "H08",
+      "A04"
+    ]
+  },
+  {
+    "id": "tunis",
+    "year": 1966,
+    "date": "1966",
+    "place": "Tunis · Tunisia",
+    "lat": 36.8,
+    "lon": 10.18,
+    "theme": "Space",
+    "type": "Biography",
+    "title": "A teaching post in Tunis",
+    "story": "Foucault took up a post in Tunis. He would later be elected to the Collège de France in 1970. A change of workplace establishes a connection between places.",
+    "question": "What further evidence would show which ideas crossed with him?",
+    "refs": [
+      "H07"
+    ]
+  },
+  {
+    "id": "dialogue",
+    "year": 1968,
+    "date": "1968",
+    "place": "Santiago · Chile",
+    "lat": -33.45,
+    "lon": -70.67,
+    "theme": "Space",
+    "type": "Manuscript",
+    "title": "Who gets to pose the problem?",
+    "story": "The Paulo Freire archive places parts of the manuscript of Pedagogy of the Oppressed in Santiago. Freire’s approach invites learners to help define a problem and question how others have framed it.",
+    "question": "If people excluded from aid were designing the map, what would they ask it to show?",
+    "refs": [
+      "H32"
+    ]
+  },
+  {
+    "id": "produced",
+    "year": 1974,
+    "date": "1974",
+    "place": "Paris · France",
+    "lat": 48.86,
+    "lon": 2.35,
+    "theme": "Space",
+    "type": "Publication",
+    "title": "A service area on paper",
+    "story": "Henri Lefebvre’s account of the production of space invites a comparison. Picture a planning office drawing a clinic catchment and a patient navigating roads, fares and opening hours.",
+    "question": "Which of those distances can an administrative polygon express?",
+    "refs": [
+      "H23"
+    ]
+  },
+  {
+    "id": "discipline",
+    "year": 1975,
+    "date": "1975",
+    "place": "France · national view",
+    "lat": 46.5,
+    "lon": 2,
+    "theme": "Space",
+    "type": "Publication",
+    "title": "Observation becomes a routine",
+    "story": "In Discipline and Punish, Foucault revisited Bentham’s design to examine how institutions organize observation, comparison and discipline. Knowing which features of a person are recorded is only the first step.",
+    "question": "Who can use a record to reward, correct or exclude?",
+    "refs": [
+      "H09",
+      "H04"
+    ]
+  },
+  {
+    "id": "geography",
+    "year": 1976,
+    "date": "1976",
+    "place": "France · national view",
+    "lat": 46.5,
+    "lon": 2,
+    "theme": "Space",
+    "type": "Interview",
+    "title": "Geographers question Foucault",
+    "story": "The editors of Hérodote pressed Foucault on his use of geographical terms. Try reading a territory as the outcome of decisions about who can exercise authority where.",
+    "question": "Who maintains a border after a surveyor draws it?",
+    "refs": [
+      "H10",
+      "H13"
+    ]
+  },
+  {
+    "id": "government",
+    "year": 1978,
+    "date": "Jan–Apr 1978",
+    "place": "Paris · France",
+    "lat": 48.86,
+    "lon": 2.35,
+    "theme": "Space",
+    "type": "Lectures",
+    "title": "Governing a population",
+    "story": "At the Collège de France, Foucault examined the techniques authorities use to guide conduct. A percentage of a target population can help decide where resources go next.",
+    "question": "Who gets left out when a programme chooses the denominator?",
+    "refs": [
+      "H11",
+      "A09"
+    ]
+  },
+  {
+    "id": "railways",
+    "year": 1982,
+    "date": "Mar 1982",
+    "place": "Bordeaux · France",
+    "lat": 44.84,
+    "lon": -0.58,
+    "theme": "Space",
+    "type": "Interview example",
+    "title": "A railway can carry an army",
+    "story": "In conversation with Paul Rabinow, Foucault considered how railways changed encounters and military movement. Bordeaux is an example in the conversation. The venue is unspecified.",
+    "question": "What different powers can travel over the same fiber network?",
+    "refs": [
+      "H12"
+    ]
+  },
+  {
+    "id": "los-angeles",
+    "year": 1989,
+    "date": "1989",
+    "place": "Los Angeles · United States",
+    "lat": 34.05,
+    "lon": -118.24,
+    "theme": "Space",
+    "type": "Study area",
+    "title": "Where a city changes",
+    "story": "Edward Soja’s account of Los Angeles puts the organization of urban space at the center of social change. A timeline can hide how differently restructuring affects neighboring places.",
+    "question": "Which neighborhoods gain access to new work and which face a longer commute?",
+    "refs": [
+      "H24",
+      "H23"
+    ]
+  },
+  {
+    "id": "forests",
+    "year": 1995,
+    "date": "1995",
+    "place": "Kalimantan · Indonesia",
+    "lat": -1,
+    "lon": 114,
+    "theme": "Space",
+    "type": "Study area",
+    "title": "A competing forest map",
+    "story": "In Peluso’s study, communities used maps to assert claims to forest territory. The tools of official surveys can also serve people contesting state boundaries.",
+    "question": "What uses of a forest become hard to show with fixed lines?",
+    "refs": [
+      "H15"
+    ]
+  },
+  {
+    "id": "rosling",
+    "year": 2004,
+    "date": "2004",
+    "place": "Stockholm · Sweden",
+    "lat": 59.33,
+    "lon": 18.07,
+    "theme": "Space",
+    "type": "Author affiliation",
+    "title": "Redrawing the health divide",
+    "story": "Hans Rosling challenged the use of broad geographical blocs to describe health and wealth. Compare trajectories over time. Even the size of the gap between two countries depends on the years you choose.",
+    "question": "Does the Sweden–Mozambique life expectancy gap widen or narrow if you start in 1950 instead of 1800?",
+    "refs": [
+      "G01",
+      "G02",
+      "G03"
+    ]
+  },
+  {
+    "id": "onset",
+    "year": 2017,
+    "date": "5 Oct 2017",
+    "place": "Mocímboa da Praia · Mozambique",
+    "lat": -11.5,
+    "lon": 40.3,
+    "theme": "Aid",
+    "type": "Conflict history",
+    "title": "The conflict predates the cuts",
+    "story": "Attacks on state institutions in Mocímboa da Praia mark the onset of the insurgency in Cabo Delgado. Researchers trace its roots further back. This history belongs in any baseline for the 2025 funding changes.",
+    "question": "What could explain shifts in violence before the aid review?",
+    "refs": [
+      "A01",
+      "A02"
+    ]
+  },
+  {
+    "id": "audit",
+    "year": 2018,
+    "date": "2018",
+    "place": "Rwanda · one of six sample countries",
+    "lat": -2,
+    "lon": 30,
+    "theme": "AI",
+    "type": "Model audit",
+    "title": "Who appears in a benchmark?",
+    "story": "Gender Shades evaluated three commercial gender classification systems using parliamentary portraits from six countries. Error rates were highest for darker-skinned women in the audit. Rwanda locates one source of portraits.",
+    "question": "What limits arise from using politicians and binary labels to evaluate these systems?",
+    "refs": [
+      "I02"
+    ]
+  },
+  {
+    "id": "care",
+    "year": 2018,
+    "date": "2018",
+    "place": "Gaborone · Botswana",
+    "lat": -24.66,
+    "lon": 25.91,
+    "theme": "AI",
+    "type": "Workshop",
+    "title": "Authority over data",
+    "story": "A workshop helped develop the CARE principles for Indigenous data governance. They ask how communities can exercise authority over data use and share in its benefits.",
+    "question": "Who should decide whether sensitive geography belongs in a training set?",
+    "refs": [
+      "H19"
+    ]
+  },
+  {
+    "id": "cost",
+    "year": 2019,
+    "date": "2019",
+    "place": "United States · national view",
+    "lat": 39,
+    "lon": -98,
+    "theme": "AI",
+    "type": "Model audit",
+    "title": "What does the score predict?",
+    "story": "A health algorithm used spending as a measure of need. At equal scores, Black patients were sicker than White patients in the system studied. Unequal spending could travel into a new decision.",
+    "question": "What would change if the target were illness itself?",
+    "refs": [
+      "I03"
+    ]
+  },
+  {
+    "id": "food",
+    "year": 2020,
+    "date": "2020",
+    "place": "Cabo Delgado · Mozambique",
+    "lat": -12.5,
+    "lon": 39.5,
+    "theme": "Aid",
+    "type": "Programme year",
+    "title": "Following food and transport",
+    "story": "WFP reported USAID support for food delivery to displaced people and for humanitarian air transport. This situates a programme in a conflict already underway. Other donors also provided support.",
+    "question": "Which records connect a national disbursement to a local distribution?",
+    "refs": [
+      "A03",
+      "A01"
+    ]
+  },
+  {
+    "id": "lome",
+    "year": 2020,
+    "date": "8 Apr 2020",
+    "place": "Greater Lomé · Togo",
+    "lat": 6.13,
+    "lon": 1.22,
+    "theme": "AI",
+    "type": "Rollout",
+    "title": "Who qualifies for a transfer?",
+    "story": "Novissi began emergency cash support for informal workers in areas including Greater Lomé. A later rural expansion changed how recipients were identified.",
+    "question": "What information would the original eligibility rules require?",
+    "refs": [
+      "I05"
+    ]
+  },
+  {
+    "id": "novissi",
+    "year": 2020,
+    "date": "2 Nov 2020",
+    "place": "Rural Togo · national view",
+    "lat": 8.5,
+    "lon": 1,
+    "theme": "AI",
+    "type": "Expansion",
+    "title": "A phone becomes part of the test",
+    "story": "For rural expansion, satellite estimates helped prioritize cantons and phone records helped rank subscribers. The model compared favorably with some geographic rules. A comprehensive registry would have done better in simulations.",
+    "question": "How would someone without phone access reach the payment system?",
+    "refs": [
+      "I05",
+      "I06"
+    ]
+  },
+  {
+    "id": "labour",
+    "year": 2023,
+    "date": "Apr–May 2023",
+    "place": "Nairobi, Kenya · paired with Gulu, Uganda",
+    "lat": -1.29,
+    "lon": 36.82,
+    "theme": "AI",
+    "type": "Fieldwork",
+    "title": "The people who label data",
+    "story": "Interviews in Nairobi and Gulu documented low pay and insecure work in parts of the AI supply chain. The experiences come from three offices, far from many applications of the resulting models.",
+    "question": "Would a map of corporate headquarters reveal these jobs?",
+    "refs": [
+      "I14"
+    ]
+  },
+  {
+    "id": "tutoring",
+    "year": 2024,
+    "date": "Jun–Jul 2024",
+    "place": "Benin City · Nigeria",
+    "lat": 6.34,
+    "lon": 5.63,
+    "theme": "AI",
+    "type": "Trial",
+    "title": "A chatbot enters a classroom",
+    "story": "Students in a trial made short-term gains in English with a package of guided tutoring, computers and extra learning time. The trial measured the package as a whole.",
+    "question": "Which supports would a school need to reproduce this experience?",
+    "refs": [
+      "I08"
+    ]
+  },
+  {
+    "id": "pause",
+    "year": 2025,
+    "date": "20 Jan 2025",
+    "place": "Washington, DC · United States",
+    "lat": 38.9,
+    "lon": -77.04,
+    "theme": "Aid",
+    "type": "Policy",
+    "title": "An aid review begins",
+    "story": "The US administration initiated a pause and review of foreign development assistance. Services relied on different awards, exemptions and implementation arrangements.",
+    "question": "What local evidence would establish when a particular service stopped?",
+    "refs": [
+      "A05"
+    ]
+  },
+  {
+    "id": "tests",
+    "year": 2025,
+    "date": "8 Apr 2025",
+    "place": "Mozambique · national view",
+    "lat": -18,
+    "lon": 35.5,
+    "theme": "Aid",
+    "type": "Country report",
+    "title": "A gap in testing capacity",
+    "story": "UNAIDS reported reduced testing capacity for pregnant women and HIV-exposed newborns in Mozambique. This evidence covers a country. Districts could have experienced different changes.",
+    "question": "How could you separate fewer tests from fewer reports?",
+    "refs": [
+      "A06",
+      "A04"
+    ]
+  },
+  {
+    "id": "displaced",
+    "year": 2025,
+    "date": "23 May 2025",
+    "place": "Cabo Delgado · Mozambique",
+    "lat": -12.5,
+    "lon": 39.5,
+    "theme": "Aid",
+    "type": "Field report",
+    "title": "Protection under pressure",
+    "story": "UNHCR reported new displacement in Ancuabe and Montepuez alongside constrained protection services. Violence and funding shortages could each reduce access.",
+    "question": "How can a population on the move be included in a service coverage estimate?",
+    "refs": [
+      "A07",
+      "A11"
+    ]
+  },
+  {
+    "id": "transfer",
+    "year": 2025,
+    "date": "1 Jul 2025",
+    "place": "Washington, DC · United States",
+    "lat": 38.9,
+    "lon": -77.04,
+    "theme": "Aid",
+    "type": "Policy",
+    "title": "Responsibility changes hands",
+    "story": "The State Department took over many USAID functions and ongoing awards. The inspector general later reported some active awards in 2026. Programme histories can include cancellation, continuation and transfer.",
+    "question": "Which replacement providers, if any, reached the same people?",
+    "refs": [
+      "A05"
+    ]
+  },
+  {
+    "id": "violence",
+    "year": 2025,
+    "date": "Jul–Sep 2025",
+    "place": "Cabo Delgado · Mozambique",
+    "lat": -12.5,
+    "lon": 39.5,
+    "theme": "Aid",
+    "type": "Rights report",
+    "title": "Who can still deliver?",
+    "story": "Human Rights Watch described fighting, abductions and barriers to relief. Armed violence can itself interrupt aid. A shift in control over services would require separate evidence.",
+    "question": "What independent accounts could distinguish coercion, service provision and a gap in coverage?",
+    "refs": [
+      "A08",
+      "A14"
+    ]
+  },
+  {
+    "id": "measuring",
+    "year": 2025,
+    "date": "2025",
+    "place": "Togo · national view",
+    "lat": 8.5,
+    "lon": 1,
+    "theme": "AI",
+    "type": "Publication",
+    "title": "What the phones missed",
+    "story": "After cash transfers, survey follow-up detected gains in food security and mental health that phone-based estimates generally failed to detect reliably. Choosing recipients and evaluating a programme are different tasks.",
+    "question": "If phones were the only evidence, how would the conclusion change?",
+    "refs": [
+      "I07",
+      "I06"
+    ]
+  },
+  {
+    "id": "deliveries",
+    "year": 2026,
+    "date": "Apr–May 2026",
+    "place": "Cabo Delgado · Mozambique",
+    "lat": -12.5,
+    "lon": 39.5,
+    "theme": "Aid",
+    "type": "Programme report",
+    "title": "Counting deliveries",
+    "story": "WFP reported reaching 247,800 people in April, equivalent to 58% of its two-month target while distributions continued. A target describes a plan. Total need requires a separate estimate.",
+    "question": "Could a programme meet its goal while many people remain unserved?",
+    "refs": [
+      "A09"
+    ]
+  },
+  {
+    "id": "xolobeni",
+    "year": 2026,
+    "date": "8 Jul 2026",
+    "place": "Xolobeni · South Africa",
+    "lat": -31,
+    "lon": 30,
+    "theme": "Space",
+    "type": "Publication",
+    "title": "Residents map a different future",
+    "story": "A study of participatory mapping describes residents and researchers documenting livelihoods and local development plans amid disputes over extraction. The map here stays at a regional scale.",
+    "question": "When could making a community map public expose people to harm?",
+    "refs": [
+      "H20",
+      "H19"
+    ]
+  },
+  {
+    "id": "japan",
+    "year": 2026,
+    "date": "15 Oct 2026",
+    "place": "Northern Mozambique",
+    "lat": -14,
+    "lon": 39.5,
+    "theme": "Aid",
+    "type": "Announcement",
+    "title": "A new contribution and an open question",
+    "story": "WFP announced Japanese support for assistance in Cabo Delgado and Nampula. A funding announcement tells us the intended reach. A comparison with earlier programmes needs actual delivery records.",
+    "question": "Which services, locations and time periods overlap?",
+    "refs": [
+      "A10",
+      "A03"
+    ]
+  },
+  {
+    "id": "connectivity",
+    "year": 2026,
+    "date": "3 Nov 2026",
+    "place": "Geneva · Switzerland",
+    "lat": 46.2,
+    "lon": 6.15,
+    "theme": "AI",
+    "type": "Global report",
+    "title": "Who can get online?",
+    "story": "ITU’s report from Geneva documents continuing gaps in internet use between rural and urban populations. Connectivity is one condition for reaching many AI services. Cost, language and institutional access also matter.",
+    "question": "Which barriers would a map of network coverage miss?",
+    "refs": [
+      "G05",
+      "I04",
+      "I12"
+    ]
+  },
+  {
+    "id": "monitoring",
+    "year": 2026,
+    "date": "3 Dec 2026",
+    "place": "Mozambique · one country in a submission",
+    "lat": -18,
+    "lon": 35.5,
+    "theme": "Aid",
+    "type": "Civil society account",
+    "title": "When monitoring is interrupted",
+    "story": "A civil society submission compiled by UNAIDS describes travel costs for rural women in Mozambique during 2025. Across countries, the authors also describe gaps in the monitoring needed to measure service losses.",
+    "question": "Which changes could escape the official reporting system?",
+    "refs": [
+      "A15",
+      "A04"
+    ]
+  },
+  {
+    "id": "survey-ai",
+    "year": 2026,
+    "date": "17 Dec 2026",
+    "place": "European Union · regional view",
+    "lat": 50,
+    "lon": 12,
+    "theme": "AI",
+    "type": "Statistical release",
+    "title": "What counts as using AI?",
+    "story": "Eurostat compared recent use of generative AI among people aged 16 to 74. Denmark and Italy differed substantially. A separate study counted visits to websites, where the same person can appear many times.",
+    "question": "Which denominator would make those measures comparable?",
+    "refs": [
+      "I13",
+      "I11"
+    ]
+  },
+  {
+    "id": "appeal",
+    "year": 2030,
+    "date": "2030",
+    "place": "Togo · imagined programme",
+    "lat": 8.5,
+    "lon": 1,
+    "theme": "Futures",
+    "type": "Scenario",
+    "title": "An appeal without a phone",
+    "story": "Imagine a district opening a staffed appeals desk alongside a digital aid register. People who share phones can now challenge exclusions. A longer queue could still deter applicants.",
+    "question": "Compare appeal completion, waiting time and successful inclusion by access to a device. Who could still be missing?",
+    "refs": [
+      "I06",
+      "I07"
+    ]
+  },
+  {
+    "id": "commons",
+    "year": 2040,
+    "date": "2040",
+    "place": "Northern Mozambique · imagined programme",
+    "lat": -14,
+    "lon": 39.5,
+    "theme": "Futures",
+    "type": "Scenario",
+    "title": "Who owns the next register?",
+    "story": "Imagine a local coalition maintaining a multilingual relief register after a donor exits. In a second version, a vendor alone can alter eligibility rules. Both systems face the same flood.",
+    "question": "Which version restores access faster, protects privacy and lets residents correct errors? What would refute your expectation?",
+    "refs": [
+      "H19",
+      "A15",
+      "I04"
+    ]
+  }
+]
