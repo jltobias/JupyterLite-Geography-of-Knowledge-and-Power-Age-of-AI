@@ -1,4 +1,5 @@
 """Copy the citation lines, without the review notes, into README.md."""
+import json
 from pathlib import Path
 import re
 
@@ -11,7 +12,29 @@ GROUPS = {
     "A": "Aid, health and public authority",
     "G": "Data, maps and human rights",
     "R": "Software, artwork and design",
+    "M": "CC0 images and videos",
 }
+
+
+def collections():
+    root = ROOT / "assets" / "media"
+    for name in ("history", "modern", "clips"):
+        yield from json.loads((root / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def credit_media(references):
+    start, end = "<!-- BEGIN MEDIA -->", "<!-- END MEDIA -->"
+    intro, rest = references.split(start)
+    _, tail = rest.split(end)
+    lines = []
+    for i, item in enumerate(collections(), 1):
+        key = f"M{i:02}"
+        kind = "video" if item["file"].endswith(".webm") else "image"
+        lines.append(f'- <a id="{key}"></a>**[{key}]** {item["creator"]}. '
+                     f'[{item["title"]}]({item["source"]}) [{kind}]. '
+                     f'[CC0 rights record]({item["rights"]}) · '
+                     f'[Atlas copy](assets/media/{item["file"]}).')
+    return intro + start + "\n\n" + "\n".join(lines) + "\n\n" + end + tail
 
 
 def synchronize(readme, references):
@@ -33,8 +56,13 @@ def synchronize(readme, references):
 
 
 if __name__ == "__main__":
+    refs = ROOT / "REFERENCES.md"
+    original = refs.read_text(encoding="utf-8")
+    revised = credit_media(original)
+    if original != revised:
+        refs.write_text(revised, encoding="utf-8")
     path = ROOT / "README.md"
     current = path.read_text(encoding="utf-8")
-    updated = synchronize(current, (ROOT / "REFERENCES.md").read_text(encoding="utf-8"))
+    updated = synchronize(current, revised)
     if current != updated:
         path.write_text(updated, encoding="utf-8")

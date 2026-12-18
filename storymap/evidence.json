@@ -1,0 +1,458 @@
+{
+  "rations": {
+    "rows": [
+      {"icon": "town-hall", "label": "Authorization", "value": "An official order entitled a traveler to provisions."},
+      {"icon": "grocery", "label": "Distribution", "value": "Suppliers issued food along the route."},
+      {"icon": "library", "label": "Record", "value": "A clay tablet accounted for the ration."}
+    ],
+    "limit": "The tablet documents an issue of food. Travelers turned away could leave no such receipt."
+  },
+  "sicily": {
+    "rows": [
+      {"icon": "globe", "label": "Accounts", "value": "Travelers supplied descriptions of distant places."},
+      {"icon": "castle", "label": "Commission", "value": "Roger II sponsored al-Idrisi’s geography in Sicily."},
+      {"icon": "library", "label": "Survival", "value": "Later copies transmit versions of that work."}
+    ],
+    "limit": "Check the date of the object in front of you before treating it as the 1154 original."
+  },
+  "oaxaca": {
+    "rows": [
+      {"icon": "town-hall", "label": "Request", "value": "A Spanish inquiry asked for local information."},
+      {"icon": "mountain", "label": "Boundary", "value": "Mixtec glyphs recorded territorial knowledge."},
+      {"icon": "landmark", "label": "Audience", "value": "The viceroy received a map carrying local claims."}
+    ],
+    "limit": "A modern municipal outline can conceal older ways of asserting a boundary."
+  },
+  "goa": {
+    "rows": [
+      {"icon": "place-of-worship", "label": "Foundation", "value": "Santa Mónica was founded in Old Goa in 1606."},
+      {"icon": "gate", "label": "Enclosure", "value": "The plan organized life within the convent."},
+      {"icon": "home", "label": "Experience", "value": "Collective worship could make this space a refuge."}
+    ],
+    "limit": "A building plan cannot tell us how every resident experienced its walls."
+  },
+  "departure": {
+    "rows": [
+      {"icon": "place-of-worship", "label": "Dispute", "value": "Some sisters contested the archbishop’s authority."},
+      {"icon": "entrance", "label": "Departure", "value": "Nuns, lay sisters and servants left on 12 May 1732."},
+      {"icon": "castle", "label": "Destination", "value": "The group went to the former viceregal palace."}
+    ],
+    "limit": "The accounts identify the destination but leave the precise route uncertain."
+  },
+  "survey": {
+    "rows": [
+      {"icon": "mountain", "label": "Observation", "value": "Survey teams measured parts of South Asia."},
+      {"icon": "globe", "label": "Compilation", "value": "British officials assembled a territorial picture."},
+      {"icon": "town-hall", "label": "Authority", "value": "A survey could help justify colonial rule."}
+    ],
+    "limit": "A uniform outline can hide uneven measurements and competing local claims."
+  },
+  "inspection": {
+    "rows": [
+      {"icon": "library", "label": "Publication", "value": "Dublin locates Bentham’s 1791 proposal."},
+      {"icon": "observation-tower", "label": "Design", "value": "A central observer could watch occupants."},
+      {"icon": "prison", "label": "Effect", "value": "Occupants could feel watched at any time."}
+    ],
+    "limit": "A published plan gives no evidence that a prison stood at this map pin."
+  },
+  "soho": {
+    "rows": [
+      {"icon": "town", "label": "Observation", "value": "Investigators gathered evidence in Soho."},
+      {"icon": "drinking-water", "label": "Intervention", "value": "The Broad Street pump handle was removed."},
+      {"icon": "library", "label": "Argument", "value": "Snow used mapping to communicate his case."}
+    ],
+    "limit": "Compare dates before crediting a published map with triggering the intervention."
+  },
+  "georgia": {
+    "rows": [
+      {"icon": "residential-community", "label": "Population", "value": "The counts describe Black residents of Georgia."},
+      {"icon": "landuse", "label": "Unit", "value": "Du Bois grouped the 1890 figures by county."},
+      {"icon": "art-gallery", "label": "Display", "value": "The map appeared at the 1900 Paris exhibition."}
+    ],
+    "limit": "County totals depend on the number of residents in each county."
+  },
+  "exhibit": {
+    "rows": [
+      {"icon": "town", "label": "Subject", "value": "The underlying counts concern Georgia in 1890."},
+      {"icon": "landuse", "label": "Representation", "value": "Du Bois organized the evidence by county."},
+      {"icon": "museum", "label": "Audience", "value": "Visitors saw the map in Paris in 1900."}
+    ],
+    "limit": "A pin for the exhibition answers a different question from a pin for the population."
+  },
+  "poitiers": {
+    "rows": [
+      {"icon": "home", "label": "Birth", "value": "Michel Foucault was born in Poitiers in 1926."},
+      {"icon": "college", "label": "Appointments", "value": "His posts included Uppsala, Warsaw and Hamburg."},
+      {"icon": "library", "label": "Research", "value": "His work examined institutions in other places."}
+    ],
+    "limit": "An itinerary locates a scholar. It cannot establish where a concept originated."
+  },
+  "rights": {
+    "rows": [
+      {"icon": "information", "label": "Article 19", "value": "People have a right to seek and share information."},
+      {"icon": "hospital", "label": "Article 25", "value": "An adequate standard of living includes food and care."},
+      {"icon": "college", "label": "Article 27", "value": "Everyone can share in scientific advances."}
+    ],
+    "limit": "The declaration sets standards. Evaluating a specific case requires evidence of access."
+  },
+  "lesotho": {
+    "rows": [
+      {"icon": "village", "label": "Local action", "value": "Villages pursued development initiatives."},
+      {"icon": "bank", "label": "Finance", "value": "Donors became more involved in development."},
+      {"icon": "town-hall", "label": "Decisions", "value": "Authority shifted toward the central government."}
+    ],
+    "limit": "Domestic political changes also mattered during 1960–75."
+  },
+  "clinic": {
+    "rows": [
+      {"icon": "bus", "label": "Access", "value": "A person first has to reach a clinic."},
+      {"icon": "doctor", "label": "Observation", "value": "A clinician chooses what to observe and record."},
+      {"icon": "library", "label": "Evidence", "value": "A visit becomes a row in a register."}
+    ],
+    "limit": "A model trained on visits may miss people who never reached care. This example illustrates the theory."
+  },
+  "tunis": {
+    "rows": [
+      {"icon": "college", "label": "1966", "value": "Foucault took a teaching post in Tunis."},
+      {"icon": "landmark", "label": "1970", "value": "He was elected to the Collège de France."},
+      {"icon": "globe", "label": "Geography", "value": "The appointments connect Tunis and Paris."}
+    ],
+    "limit": "A change of workplace alone cannot establish the influence of one institution on another."
+  },
+  "dialogue": {
+    "rows": [
+      {"icon": "library", "label": "Manuscript", "value": "Parts of Freire’s manuscript trace to Santiago."},
+      {"icon": "school", "label": "Teaching", "value": "Learners can help define the problem."},
+      {"icon": "information", "label": "Map exercise", "value": "Ask whose categories the class should use."}
+    ],
+    "limit": "The archive locates a manuscript. The classroom exercise is a proposed application."
+  },
+  "produced": {
+    "rows": [
+      {"icon": "landuse", "label": "Planned area", "value": "A map assigns a household to a clinic."},
+      {"icon": "bus", "label": "Daily journey", "value": "A bus route and fare shape the journey."},
+      {"icon": "watch", "label": "Opening hours", "value": "The clinic could close before the patient arrives."}
+    ],
+    "limit": "This classroom example separates an assigned service area from practical access."
+  },
+  "discipline": {
+    "rows": [
+      {"icon": "observation-tower", "label": "Observation", "value": "Bentham proposed a way to organize a watch."},
+      {"icon": "library", "label": "Comparison", "value": "Records make it possible to compare people."},
+      {"icon": "prison", "label": "Discipline", "value": "Foucault asks how observation shapes conduct."}
+    ],
+    "limit": "A record of a person’s conduct tells us little about who can correct the record."
+  },
+  "geography": {
+    "rows": [
+      {"icon": "library", "label": "Source", "value": "Hérodote’s editors interviewed Foucault in 1976."},
+      {"icon": "landuse", "label": "Concept", "value": "They challenged his use of geographical terms."},
+      {"icon": "town-hall", "label": "Application", "value": "Trace who can enforce a rule in a territory."}
+    ],
+    "limit": "Treat the boundary as a question about authority. The interview provides no border survey."
+  },
+  "government": {
+    "rows": [
+      {"icon": "college", "label": "Lectures", "value": "Foucault spoke in Paris from January to April 1978."},
+      {"icon": "residential-community", "label": "Population", "value": "Administrators define a population to count."},
+      {"icon": "grocery", "label": "Application", "value": "A coverage target can guide the next distribution."}
+    ],
+    "limit": "In a relief example, counting only registered households could hide unmet need."
+  },
+  "railways": {
+    "rows": [
+      {"icon": "rail", "label": "Infrastructure", "value": "A railway connects previously separated places."},
+      {"icon": "city", "label": "Example", "value": "Foucault discussed Bordeaux with Paul Rabinow."},
+      {"icon": "barrier", "label": "Power", "value": "A rail line can carry civilians or armed forces."}
+    ],
+    "limit": "Bordeaux is an example in the interview. The meeting venue is unspecified."
+  },
+  "los-angeles": {
+    "rows": [
+      {"icon": "city", "label": "Scale", "value": "Soja examines change across Los Angeles."},
+      {"icon": "industry", "label": "Work", "value": "Compare where jobs move within the city."},
+      {"icon": "bus", "label": "Access", "value": "Ask whose commute grows as workplaces move."}
+    ],
+    "limit": "A single citywide trend could conceal different neighborhood experiences."
+  },
+  "forests": {
+    "rows": [
+      {"icon": "park", "label": "Territory", "value": "People depend on forest land in Kalimantan."},
+      {"icon": "landuse", "label": "State claims", "value": "Official maps define land and its permitted uses."},
+      {"icon": "village", "label": "Community claims", "value": "Residents mapped competing claims to the forest."}
+    ],
+    "limit": "Publishing a counter-map can also expose resources a community wants to protect."
+  },
+  "farmer": {
+    "rows": [
+      {"icon": "pharmacy", "label": "Treatment", "value": "Medicine may be available free of charge."},
+      {"icon": "bus", "label": "Journey", "value": "Reaching care can require a fare and lost wages."},
+      {"icon": "hospital", "label": "Attendance", "value": "A clinic sees only the people who arrive."}
+    ],
+    "limit": "Farmer’s Haiti case shows why clinic attendance can underestimate the need for care."
+  },
+  "rosling": {
+    "rows": [
+      {"icon": "watch", "label": "1800", "value": "Sweden’s life expectancy exceeded Mozambique’s by 1.88 years."},
+      {"icon": "watch", "label": "1950", "value": "The estimated gap reached 28.39 years."},
+      {"icon": "watch", "label": "2019", "value": "The gap was 24.45 years in the later comparison."}
+    ],
+    "limit": "These Gapminder estimates are rounded. Early reconstructions carry considerable uncertainty."
+  },
+  "sri-lanka": {
+    "rows": [
+      {"icon": "bank", "label": "Preparation", "value": "The government shared vaccine costs in advance."},
+      {"icon": "town-hall", "label": "Handover", "value": "Sri Lanka took over financing after Gavi support."},
+      {"icon": "hospital", "label": "Continuity", "value": "Purchasing systems and clinics supported coverage."}
+    ],
+    "limit": "A planned financial handover may have different effects from an abrupt funding interruption."
+  },
+  "onset": {
+    "rows": [
+      {"icon": "town-hall", "label": "October 2017", "value": "Insurgents attacked in Mocímboa da Praia."},
+      {"icon": "grocery", "label": "2020", "value": "WFP documented US support for relief operations."},
+      {"icon": "watch", "label": "2025", "value": "Aid cuts coincided with renewed violence."}
+    ],
+    "limit": "Violence predates the aid cuts. To test a shift in authority, trace who controlled access before and after."
+  },
+  "audit": {
+    "rows": [
+      {"icon": "art-gallery", "label": "Benchmark", "value": "Portraits came from six countries including Rwanda."},
+      {"icon": "commercial", "label": "Systems", "value": "The audit tested three commercial classifiers."},
+      {"icon": "caution", "label": "Disparity", "value": "Error rates were highest for darker-skinned women."}
+    ],
+    "limit": "The study evaluates systems on a specific benchmark. Rwanda supplied a subset of portraits."
+  },
+  "care": {
+    "rows": [
+      {"icon": "residential-community", "label": "Participants", "value": "A workshop in Gaborone helped shape CARE."},
+      {"icon": "town-hall", "label": "Authority", "value": "Who can decide how Indigenous data are used?"},
+      {"icon": "gift", "label": "Benefit", "value": "Who shares the value produced with these data?"}
+    ],
+    "limit": "A data license alone cannot establish community consent for a particular use."
+  },
+  "cost": {
+    "rows": [
+      {"icon": "bank", "label": "Model input", "value": "A health system used spending to estimate need."},
+      {"icon": "doctor", "label": "Comparison", "value": "Researchers compared patients at equal scores."},
+      {"icon": "caution", "label": "Disparity", "value": "Black patients were sicker at the same score."}
+    ],
+    "limit": "Spending reflects access and prices as well as illness. Results concern the system studied."
+  },
+  "food": {
+    "rows": [
+      {"icon": "bank", "label": "Funding", "value": "USAID was one source of support in 2020."},
+      {"icon": "airfield", "label": "Transport", "value": "WFP reported support for humanitarian flights."},
+      {"icon": "grocery", "label": "Delivery", "value": "Operations included food for displaced people."}
+    ],
+    "limit": "A funding announcement cannot establish what arrived at a particular household."
+  },
+  "lome": {
+    "rows": [
+      {"icon": "town", "label": "Launch", "value": "Novissi began in April 2020 in areas including Lomé."},
+      {"icon": "shop", "label": "Eligibility", "value": "The programme targeted informal workers."},
+      {"icon": "mobile-phone", "label": "Transfer", "value": "Mobile payments delivered emergency support."}
+    ],
+    "limit": "The initial urban programme used different selection rules from the later rural expansion."
+  },
+  "novissi": {
+    "rows": [
+      {"icon": "globe", "label": "First selection", "value": "Satellite estimates helped prioritize cantons."},
+      {"icon": "mobile-phone", "label": "Second selection", "value": "Phone records informed subscriber rankings."},
+      {"icon": "library", "label": "Benchmark", "value": "A full registry performed better in simulations."}
+    ],
+    "limit": "The ranking covers subscribers. Households outside that group need a separate check."
+  },
+  "labour": {
+    "rows": [
+      {"icon": "city", "label": "Locations", "value": "Researchers interviewed workers in Nairobi and Gulu."},
+      {"icon": "commercial", "label": "Sample", "value": "The study covered workers in three offices."},
+      {"icon": "caution", "label": "Conditions", "value": "Workers described low pay and insecure employment."}
+    ],
+    "limit": "Three workplaces cannot represent an entire industry or every worker in either city."
+  },
+  "guyana": {
+    "rows": [
+      {"icon": "watch", "label": "Before exit", "value": "Researchers matched earlier vaccination trends."},
+      {"icon": "globe", "label": "Comparison", "value": "They weighted countries with continuing Gavi aid."},
+      {"icon": "hospital", "label": "After exit", "value": "Guyana’s coverage exceeded the estimated benchmark."}
+    ],
+    "limit": "The benchmark estimates a path with continued support. Other changes could explain the difference."
+  },
+  "bosnia": {
+    "rows": [
+      {"icon": "watch", "label": "Before exit", "value": "Researchers matched earlier vaccination trends."},
+      {"icon": "globe", "label": "Comparison", "value": "They constructed a benchmark with continued aid."},
+      {"icon": "hospital", "label": "Through 2020", "value": "Coverage fell below the estimated benchmark."}
+    ],
+    "limit": "The estimate depends on how well the comparison countries reproduce earlier trends."
+  },
+  "tutoring": {
+    "rows": [
+      {"icon": "school", "label": "Setting", "value": "Students took part in a trial in Benin City."},
+      {"icon": "watch", "label": "Intervention", "value": "Guidance, computers and extra practice came together."},
+      {"icon": "library", "label": "Outcome", "value": "The trial found short-term gains in English."}
+    ],
+    "limit": "The design cannot isolate how much of the gain came from the chatbot alone."
+  },
+  "pause": {
+    "rows": [
+      {"icon": "town-hall", "label": "Policy", "value": "Washington announced a pause on 20 January 2025."},
+      {"icon": "library", "label": "Award", "value": "Check the instructions for a particular grant."},
+      {"icon": "hospital", "label": "Service", "value": "Verify the last day a clinic offered the service."}
+    ],
+    "limit": "The policy date alone cannot date the interruption at an individual clinic."
+  },
+  "tests": {
+    "rows": [
+      {"icon": "hospital", "label": "Scope", "value": "UNAIDS reported on Mozambique in April 2025."},
+      {"icon": "doctor", "label": "Service", "value": "Testing capacity came under pressure."},
+      {"icon": "heart", "label": "Population", "value": "Pregnant women and exposed newborns faced risks."}
+    ],
+    "limit": "National reporting leaves the size of a particular district’s service gap uncertain."
+  },
+  "displaced": {
+    "rows": [
+      {"icon": "village", "label": "Locations", "value": "UNHCR reported on Ancuabe and Montepuez."},
+      {"icon": "shelter", "label": "Displacement", "value": "Families had to seek safety elsewhere."},
+      {"icon": "barrier", "label": "Access", "value": "Protection services faced funding constraints."}
+    ],
+    "limit": "Violence and limited funding can both reduce access. Precise routes are withheld."
+  },
+  "transfer": {
+    "rows": [
+      {"icon": "town-hall", "label": "Responsibility", "value": "Many USAID functions moved to State in July 2025."},
+      {"icon": "library", "label": "Award history", "value": "Some awards continued under new management."},
+      {"icon": "watch", "label": "Follow-up", "value": "The inspector general identified active awards in 2026."}
+    ],
+    "limit": "Trace the specific grant before inferring when a local service stopped."
+  },
+  "violence": {
+    "rows": [
+      {"icon": "bank", "label": "Funding", "value": "A programme can lose its delivery budget."},
+      {"icon": "roadblock", "label": "Access", "value": "Fighting can block a funded delivery route."},
+      {"icon": "grocery", "label": "Outcome", "value": "Both paths can leave a household without supplies."}
+    ],
+    "limit": "Compare payment records with local accounts of road access before inferring the cause."
+  },
+  "moz-treatment": {
+    "rows": [
+      {"icon": "hospital", "label": "Cabo Delgado", "value": "Reported treatment rose 9.8% from Q4 to Q4."},
+      {"icon": "hospital", "label": "Manica", "value": "Reported treatment fell 8.6% over the same year."},
+      {"icon": "library", "label": "Lost visibility", "value": "Five sites had previously counted 930 people in Cabo Delgado."}
+    ],
+    "limit": "Compare FY2024 with FY2025. People missing from reports may still receive care elsewhere."
+  },
+  "cabo": {
+    "rows": [
+      {"icon": "drinking-water", "label": "Service", "value": "Relief staff described water and food interruptions."},
+      {"icon": "shelter", "label": "Security", "value": "Families reported fleeing renewed ISIS attacks."},
+      {"icon": "town-hall", "label": "Authority", "value": "Who could enforce a decision about access to aid?"}
+    ],
+    "limit": "CNN’s interviews suggest an explanation. They cannot by themselves establish who took power."
+  },
+  "measuring": {
+    "rows": [
+      {"icon": "mobile-phone", "label": "Selection", "value": "Phone records informed eligibility for rural aid."},
+      {"icon": "residential-community", "label": "Follow-up", "value": "Surveys detected food and mental health gains."},
+      {"icon": "caution", "label": "Evaluation", "value": "Phone estimates often missed those gains."}
+    ],
+    "limit": "Performance when selecting recipients does not establish accuracy when measuring benefits."
+  },
+  "impact-estimates": {
+    "rows": [
+      {"icon": "watch", "label": "HIV scenario", "value": "The adult model assumes three months of interruption."},
+      {"icon": "globe", "label": "TB scenarios", "value": "Three recovery paths cover 26 countries."},
+      {"icon": "library", "label": "Output", "value": "Both models estimate additional deaths."}
+    ],
+    "limit": "The estimates depend on assumptions about disruption. Neither tracks individual deaths in real time."
+  },
+  "deliveries": {
+    "rows": [
+      {"icon": "grocery", "label": "April 2026", "value": "WFP reported reaching 247,800 people."},
+      {"icon": "watch", "label": "Time window", "value": "That represented 58% of a two-month target."},
+      {"icon": "residential-community", "label": "Need", "value": "Who still needed food after the distribution?"}
+    ],
+    "limit": "The target measures planned reach. An independent count is needed to estimate unmet need."
+  },
+  "conflict-study": {
+    "rows": [
+      {"icon": "globe", "label": "Sample", "value": "Researchers compared 870 African regions."},
+      {"icon": "bank", "label": "Exposure", "value": "Prior USAID support varied across regions."},
+      {"icon": "town-hall", "label": "Institutions", "value": "Stronger checks on executive power softened the effect."}
+    ],
+    "limit": "The outcome includes protests, riots and battles. A regional result cannot identify a local transfer of power."
+  },
+  "xolobeni": {
+    "rows": [
+      {"icon": "village", "label": "Participants", "value": "Residents worked with researchers in Xolobeni."},
+      {"icon": "landuse", "label": "Evidence", "value": "They mapped livelihoods and local priorities."},
+      {"icon": "industry", "label": "Decision", "value": "The maps informed competing development plans."}
+    ],
+    "limit": "A public map can expose sensitive locations. Communities should decide what to disclose."
+  },
+  "pulse": {
+    "rows": [
+      {"icon": "globe", "label": "Survey", "value": "166 partners in 46 countries responded."},
+      {"icon": "town", "label": "Local partners", "value": "21 of 90 reported at least one site closure."},
+      {"icon": "commercial", "label": "International", "value": "4 of 68 reported at least one site closure."}
+    ],
+    "limit": "The question counts organizations. It does not measure the share of patients who lost care."
+  },
+  "pepfar": {
+    "rows": [
+      {"icon": "library", "label": "Reporting", "value": "HIV testing totals remained in FY2025 Q1 and Q2."},
+      {"icon": "residential-community", "label": "Breakdowns", "value": "PEPFAR dropped key-population breakdowns."},
+      {"icon": "town-hall", "label": "Governance", "value": "Who decides whether records can train an AI model?"}
+    ],
+    "limit": "Stable totals can conceal changes in access for a particular community."
+  },
+  "japan": {
+    "rows": [
+      {"icon": "bank", "label": "Contributor", "value": "Japan announced support through WFP."},
+      {"icon": "landuse", "label": "Geography", "value": "The announcement covers Cabo Delgado and Nampula."},
+      {"icon": "grocery", "label": "Planned reach", "value": "The stated aim was food aid for 94,000 people."}
+    ],
+    "limit": "Compare deliveries, locations and dates before calling this a replacement for earlier support."
+  },
+  "connectivity": {
+    "rows": [
+      {"icon": "globe", "label": "ITU estimate", "value": "6.3 billion people were online in 2026."},
+      {"icon": "communications-tower", "label": "Geography", "value": "Internet use differed in urban and rural areas."},
+      {"icon": "mobile-phone", "label": "Application", "value": "Which connected residents actually used AI?"}
+    ],
+    "limit": "Internet use cannot measure the availability, cost or language coverage of an AI service."
+  },
+  "monitoring": {
+    "rows": [
+      {"icon": "bus", "label": "Access", "value": "Rural women faced travel costs in Mozambique."},
+      {"icon": "information", "label": "Observation", "value": "Civil society groups described monitoring gaps."},
+      {"icon": "library", "label": "Planning", "value": "Missing visits can lower a model’s forecast of need."}
+    ],
+    "limit": "The examples span several countries. Verify which interruptions occurred in each place."
+  },
+  "survey-ai": {
+    "rows": [
+      {"icon": "residential-community", "label": "Survey", "value": "Eurostat asked people about generative AI use."},
+      {"icon": "globe", "label": "Variation", "value": "Denmark and Italy differed in reported use."},
+      {"icon": "mobile-phone", "label": "Traffic", "value": "Other researchers counted visits to services."}
+    ],
+    "limit": "A person can visit a service many times. Visits and people require different denominators."
+  },
+  "appeal": {
+    "rows": [
+      {"icon": "mobile-phone", "label": "Scenario", "value": "Imagine several people sharing a phone in Togo."},
+      {"icon": "town-hall", "label": "Proposed change", "value": "A staffed desk accepts appeals in person."},
+      {"icon": "watch", "label": "Possible cost", "value": "Long waits could put a decision out of reach."}
+    ],
+    "limit": "Fictional 2030 exercise. Track unresolved requests as well as completed appeals."
+  },
+  "commons": {
+    "rows": [
+      {"icon": "water", "label": "Scenario", "value": "Imagine a flood in northern Mozambique."},
+      {"icon": "village", "label": "Local control", "value": "A coalition maintains a multilingual register."},
+      {"icon": "commercial", "label": "Vendor control", "value": "An outside vendor alone can change eligibility."}
+    ],
+    "limit": "Fictional 2040 exercise. Compare recovery time and who can correct a mistaken exclusion."
+  }
+}

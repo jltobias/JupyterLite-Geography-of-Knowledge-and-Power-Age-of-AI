@@ -45,12 +45,25 @@
       </div>
       <div id="sources"></div>
     </article>
-    <figure>
+    <section class="collection" aria-label="Stop resources">
+      <div class="tabs" role="tablist" aria-label="Explore this stop">
+        <button role="tab" id="tab-maps" aria-controls="maps" aria-selected="true">Maps</button>
+        <button role="tab" id="tab-data" aria-controls="data" aria-selected="false" tabindex="-1">Data</button>
+        <button role="tab" id="tab-video" aria-controls="video" aria-selected="false" tabindex="-1">Video</button>
+        <button role="tab" id="tab-images" aria-controls="images" aria-selected="false" tabindex="-1">Images</button>
+        <button role="tab" id="tab-references" aria-controls="references" aria-selected="false" tabindex="-1">References</button>
+      </div>
+      <figure id="maps" role="tabpanel" aria-labelledby="tab-maps">
       <div class="switch"><button id="globe">Globe</button><button id="flat">2D map</button></div>
       <button id="reset">Recenter</button>
       <canvas tabindex="0" role="img" aria-describedby="caption">Use the timeline to read each place and its evidence.</canvas>
       <figcaption id="caption"><strong id="place"></strong><span id="position"></span></figcaption>
-    </figure>
+      </figure>
+      <section id="data" role="tabpanel" aria-labelledby="tab-data" tabindex="0" hidden></section>
+      <section id="video" role="tabpanel" aria-labelledby="tab-video" tabindex="0" hidden></section>
+      <section id="images" role="tabpanel" aria-labelledby="tab-images" tabindex="0" hidden></section>
+      <section id="references" role="tabpanel" aria-labelledby="tab-references" tabindex="0" hidden></section>
+    </section>
   </div>
   <footer><span>Dates are ordered by stop. Distances on the timeline do not represent elapsed time.</span>
     <span>Modern coastlines · Made with <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="../README.html#data-sources-and-attributions">Credits</a></span>

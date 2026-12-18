@@ -1,0 +1,118 @@
+"""Exercise the built StoryMap with Playwright Chromium. Add --live to check Pages."""
+import argparse
+import csv
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import json
+from threading import Thread
+
+from playwright.sync_api import sync_playwright
+
+from check import PUBLIC_SITE, ROOT, SITE
+
+
+class LocalSite(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+    def handle(self):
+        try:
+            super().handle()
+        except ConnectionError:
+            # Browsers may cancel outstanding video range requests when leaving a tab.
+            pass
+
+
+def run(page, root):
+    url = root + "storymap/"
+    stops = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
+    problems = []
+    page.on("pageerror", lambda exc: problems.append(str(exc)))
+    page.on("response", lambda r: problems.append(f"{r.status} {r.url}") if r.status >= 400 else None)
+    page.set_default_timeout(15000)
+    page.goto(url + "#tour=Aid&stop=onset&tab=data")
+    assert page.get_by_role("tab").all_inner_texts() == ["Maps", "Data", "Video", "Images", "References"]
+    data = page.locator("#tab-data")
+    data.focus()
+    data.press("ArrowRight")
+    page.locator("#video video").first.wait_for()
+    page.locator("#tab-video").press("End")
+    page.locator("#references .citation a").first.wait_for()
+    page.locator("#tab-references").press("Home")
+    page.locator("#maps canvas").wait_for()
+    page.locator("#flat").click()
+    page.locator('#flat[aria-pressed="true"]').wait_for()
+    data.click()
+    page.locator("#next").click()
+    page.locator('#data a[download="food.csv"]').wait_for()
+    assert "tab=data" in page.url and "view=map" in page.url
+    with page.expect_download() as result:
+        page.locator('#data a[download="food.csv"]').click()
+    with result.value.path().open(encoding="utf-8-sig", newline="") as f:
+        assert [row["stop"] for row in csv.DictReader(f)] == ["food"] * 4
+
+    for index, stop in enumerate(stops):
+        key = stop["id"]
+        page.goto(url + "#stop=" + key)
+        page.locator("#maps canvas").wait_for()
+        assert page.locator("#title").inner_text() == stop["title"], key
+        assert page.locator("#place").inner_text() == stop["place"], key
+        data.click()
+        page.locator(f'#data a[download="{key}.csv"]').wait_for()
+        assert page.locator("#data dd").count() == 3
+        page.locator("#tab-references").click()
+        page.locator("#references .citation div a").first.wait_for()
+        assert page.locator(".citation > a").all_text_contents() == stop["refs"]
+        assert page.locator(".citation div").evaluate_all("els => els.every(x=>x.querySelector('a'))"), key
+        page.locator("#tab-images").click()
+        page.locator(f'#images img[src$="/atlas/{key}.png"]').wait_for(state="attached")
+        imgs = page.locator("#images img")
+        assert imgs.count() >= 2, key
+        for i, img in enumerate(imgs.all()):
+            page.locator("#images .item-nav button").nth(i).click()
+            img.wait_for()
+            img.evaluate("img => img.decode()")
+        page.locator("#tab-video").click()
+        page.locator(f'#video video[src$="/{key}.webm"]').wait_for()
+        assert page.locator("#video details").count() == 1
+        for i, v in enumerate(page.locator("#video video").all()):
+            if i:
+                page.locator("#video .item-nav button").nth(i).click()
+            v.wait_for()
+            v.evaluate("v => { v.muted=true; return v.play(); }")
+            page.wait_for_function("el => el.currentTime>0 && el.videoWidth>0", arg=v.element_handle())
+            v.evaluate("v => v.pause()")
+        if index % 10 == 0:
+            print("Checked", index + 1, key, flush=True)
+    page.set_viewport_size({"width": 360, "height": 780})
+    for btn in page.get_by_role("tab").all():
+        btn.click()
+        page.wait_for_function("() => !document.querySelector('[role=tabpanel]:not([hidden])').innerText.includes('Opening resources')")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    assert not problems, problems
+    print(f"All five tabs passed for {len(stops)} stops on {root}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--live", action="store_true")
+    args = parser.parse_args()
+    server = None
+    root = PUBLIC_SITE
+    if not args.live:
+        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(LocalSite, directory=str(SITE)))
+        Thread(target=server.serve_forever, daemon=True).start()
+        root = f"http://127.0.0.1:{server.server_port}/"
+    try:
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(headless=True)
+            run(browser.new_page(), root)
+            browser.close()
+    finally:
+        if server:
+            server.shutdown()
+            server.server_close()
+
+
+if __name__ == "__main__":
+    main()

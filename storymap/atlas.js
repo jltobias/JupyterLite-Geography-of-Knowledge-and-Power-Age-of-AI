@@ -1,4 +1,5 @@
 // The timeline and map share one selection. Only that selection is a marker.
+import {initTabs, showPanel, selectedTab} from "./panels.js";
 const $ = id => document.getElementById(id);
 const canvas = document.querySelector("canvas");
 const ctx = canvas.getContext("2d");
@@ -42,7 +43,7 @@ function texture(land) {
 
 function draw() {
   frame = null;
-  if (!active) return;
+  if (!active || $("maps").hidden) return;
   const density = Math.min(devicePixelRatio, 1.6);
   const w = canvas.width = Math.round(canvas.clientWidth * density);
   const h = canvas.height = Math.round(canvas.clientHeight * density);
@@ -110,6 +111,7 @@ function update() {
   $("theme").value = theme;
   route = stops.filter(s => theme === "All" ? s.theme !== "Futures" : s.theme === theme);
   const i = Math.max(0, route.findIndex(s => s.id === id));
+  const changed = active !== route[i];
   active = route[i];
   globe = query.get("view") !== "map";
   $("flat").setAttribute("aria-pressed", !globe);
@@ -145,11 +147,15 @@ function update() {
   }
   $("position").textContent = "Approximate location · Drag or use arrow keys to " + (globe ? "rotate" : "pan");
   canvas.setAttribute("aria-label", (globe ? "Globe" : "Map") + " of " + active.place);
-  center();
+  showPanel(query.get("tab"), active);
+  if (changed) center();
+  else redraw();
 }
 
 function go(id, view = globe, tour = $("theme").value) {
-  location.hash = new URLSearchParams({tour,stop:id,view:view ? "globe" : "map"});
+  const hash = new URLSearchParams({tour,stop:id,view:view ? "globe" : "map"});
+  if (selectedTab() !== "maps") hash.set("tab", selectedTab());
+  location.hash = hash;
 }
 let drag;
 canvas.onpointerdown = e => {
@@ -176,6 +182,7 @@ try {
   const [data, land] = await Promise.all([readJSON("../content/stops.json"),readJSON("../assets/ne_110m_land.geojson")]);
   stops = data;
   grid = texture(land);
+  initTabs();
   $("theme").onchange = () => go("");
   $("reset").onclick = center;
   $("globe").onclick = () => go(active.id,true);

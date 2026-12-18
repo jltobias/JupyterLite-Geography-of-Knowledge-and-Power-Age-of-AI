@@ -31,6 +31,38 @@ h1 {font:normal clamp(2rem,3.65vw,3.9rem)/1.06 Georgia,serif;letter-spacing:-.03
 #story {line-height:1.63;font-size:clamp(1rem,1.25vw,1.18rem)}
 blockquote {margin:1.4rem 0 2rem;border-left:3px solid var(--accent);padding-left:1rem;font:italic 1.17rem/1.45 Georgia,serif}
 #sources {display:flex;align-items:center;gap:.65rem;margin-top:auto;font-size:.85rem;flex-wrap:wrap}
+.collection {min-width:0;display:flex;flex-direction:column;background:#fcf9f0;border-left:1px solid var(--line)}
+.tabs {flex:none;display:flex;background:#122f40;color:white;padding:0 .5rem;gap:2px}
+.tabs button {flex:1;min-width:0;padding:1rem .15rem;border:0;border-radius:0;border-bottom:4px solid transparent;font:650 clamp(.8rem,1.13vw,1rem) system-ui}
+.tabs button:last-child {flex:1.35}
+.tabs button[aria-selected=true] {background:#235567;border-bottom-color:#efb86d;color:#fff3d8}
+.tabs button:hover {background:#296378}
+.tabs button:focus-visible {outline-offset:-4px}
+.collection [hidden] {display:none}
+.collection [role=tabpanel] {flex:1 1 0;height:0;min-height:538px}
+.collection section[role=tabpanel] {overflow-y:auto;overscroll-behavior:auto;scrollbar-color:var(--teal) transparent;padding:clamp(1.2rem,2.1vw,2rem);line-height:1.54;font-size:.96rem;overflow-wrap:anywhere}
+.collection section:focus-visible {outline:3px solid #da8551;outline-offset:-3px}
+.collection .eyebrow {font:bold .72rem/1.5 system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.collection h2 {font:normal clamp(1.32rem,1.9vw,1.87rem)/1.15 Georgia,serif;margin:.3rem 0 1rem}
+.collection h3 {font:normal 1.35rem Georgia,serif;margin:1.5rem 0 .6rem}
+.collection p {margin:.65rem 0}
+.collection dl {display:grid;grid-template-columns:minmax(8rem,30%) 1fr;margin:1.4rem 0 1rem}
+.collection dt,.collection dd {padding:.72rem 0;margin:0;border-top:1px solid var(--line)}
+.collection dt {font-weight:650;padding-right:.7rem;color:#205359}
+.collection .limit {border-left:3px solid var(--accent);padding:.6rem 1rem;background:#f0ede2;font:italic 1.04rem/1.45 Georgia,serif}
+.collection .fine {font-size:.86rem;color:#465d64}
+.collection .links {display:flex;flex-wrap:wrap;gap:.45rem 1.1rem;font-size:.865rem;font-weight:620;margin-top:.75rem}
+.item-nav {display:flex;gap:.5rem;margin:0 0 1.1rem}
+.item-nav button {font-size:.81rem;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;max-width:58%;padding:.42rem .65rem;color:var(--teal)}
+.item-nav button:last-child {flex-shrink:0;max-width:47%}
+.item-nav button:hover {border-color:var(--teal)}
+.item-nav button[aria-pressed=true] {color:white;background:var(--teal);border-color:var(--teal)}
+.item img,.item video {width:100%;display:block;object-fit:contain;background:#eee9db}
+.item img {max-height:min(46vh,380px);cursor:zoom-in}
+.item video {background:var(--ink);max-height:min(49vh,405px)}
+.item summary {margin-top:1rem;color:var(--teal);font-weight:650;cursor:pointer}
+.citation {display:grid;grid-template-columns:3.2rem 1fr;border-bottom:1px solid var(--line);padding:.9rem 0}
+.citation>a {font-weight:700}
 figure {margin:0;position:relative;min-height:550px;overflow:hidden;background:radial-gradient(ellipse at center,#1a4e5b,#102939 85%);color:var(--paper)}
 canvas {position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
 canvas:active {cursor:grabbing}
@@ -46,6 +78,10 @@ footer {font-size:.78rem;padding:1.3rem 0 2rem;line-height:1.6;color:#395765}
 @media(max-width:900px) {
   header {flex-wrap:wrap;gap:.9rem}
   .spread {grid-template-columns:1fr}
+  .collection {border-left:0}
+  .collection [role=tabpanel] {height:auto;min-height:0;flex:auto}
+  .collection #maps {height:clamp(375px,58vw,500px)}
+  .collection section[role=tabpanel] {overflow-y:visible}
   figure {min-height:0;height:clamp(360px,58vw,500px)}
   .steps {margin-bottom:1rem}
   article {padding:1.3rem}
@@ -53,6 +89,12 @@ footer {font-size:.78rem;padding:1.3rem 0 2rem;line-height:1.6;color:#395765}
   footer {align-items:flex-start;flex-direction:column;gap:.7rem}
 }
 @media(max-width:540px){
+  .tabs {gap:0;padding:0}
+  .tabs button {font-size:clamp(.68rem,3.25vw,.83rem);padding-inline:0}
+  .tabs button:last-child {flex:1.59}
+  .collection dl {display:block}
+  .collection dt {padding-bottom:.15rem}
+  .collection dd {padding-top:0;border:0}
   .route {align-items:flex-start;flex-direction:column;gap:.4rem;margin:.8rem 0}
   label {display:flex;align-items:center;gap:.7rem}
   #timeline {width:100%;flex:auto}

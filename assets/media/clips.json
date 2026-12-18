@@ -1,0 +1,41 @@
+[
+  {
+    "file": "clips/paris-sunset.webm",
+    "title": "Sunset on Eiffel Tower in Paris (2015)",
+    "creator": "Mythomen",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_on_Eiffel_Tower_in_Paris_-_Vimeo.webm",
+    "stops": [
+      "exhibit",
+      "produced"
+    ],
+    "alt": "The sun sets behind the Eiffel Tower as the roofs of Paris fall into silhouette.",
+    "caption": "Paris in 2015. A skyline makes a landmark easy to recognize. Which neighborhoods and journeys through the city stay out of sight?",
+    "rights": "https://commons.wikimedia.org/wiki/File:Sunset_on_Eiffel_Tower_in_Paris_-_Vimeo.webm#Licensing"
+  },
+  {
+    "file": "clips/zahna-railway.webm",
+    "title": "ICE-Vorüberfahrt bei Zahna im September 2017",
+    "creator": "Cmuelle8",
+    "source": "https://commons.wikimedia.org/wiki/File:ICE-Vor%C3%BCberfahrt_bei_Zahna_im_September_2017.webm",
+    "stops": [
+      "railways"
+    ],
+    "alt": "A high-speed passenger train crosses a rural road on a raised railway and disappears into the distance.",
+    "caption": "Near Zahna, Germany, in 2017. Compare the railway with the road below it. Who can move quickly through this place, and who can actually get on the train here?",
+    "rights": "https://commons.wikimedia.org/wiki/File:ICE-Vor%C3%BCberfahrt_bei_Zahna_im_September_2017.webm#Licensing"
+  },
+  {
+    "file": "clips/learning-network.webm",
+    "title": "MachineLearningLinearAssociativeNetwork (2022)",
+    "creator": "Jacopo Bertolotti",
+    "source": "https://commons.wikimedia.org/wiki/File:MachineLearningLinearAssociativeNetwork.webm",
+    "stops": [
+      "audit",
+      "cost",
+      "labour"
+    ],
+    "alt": "A diagram connects a noisy grid of pixels to an output grid. Two target patterns alternate as the network learns.",
+    "caption": "A simplified training demonstration. Pause to compare the output with the target. Who decided what the correct answer should look like? The systems discussed in the atlas have different inputs and tasks.",
+    "rights": "https://commons.wikimedia.org/wiki/File:MachineLearningLinearAssociativeNetwork.webm#Licensing"
+  }
+]

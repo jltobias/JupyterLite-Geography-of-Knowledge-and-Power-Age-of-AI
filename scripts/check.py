@@ -6,9 +6,9 @@ import re
 from urllib.parse import parse_qsl, urlsplit
 
 if __package__:
-    from .sync_citations import synchronize
+    from .sync_citations import collections, credit_media, synchronize
 else:
-    from sync_citations import synchronize
+    from sync_citations import collections, credit_media, synchronize
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_build" / "site"
@@ -30,15 +30,42 @@ class Page(HTMLParser):
             self.links.append(values.get("src") or values.get("href", ""))
 
 
+def check_resources(stops):
+    root = SITE / "assets/media"
+    ids = {s["id"] for s in stops}
+    guides = json.loads((SITE / "storymap/evidence.json").read_text(encoding="utf-8"))
+    symbols = json.loads((ROOT / "scripts/maki-paths.json").read_text(encoding="utf-8"))
+    assert set(guides) == ids
+    illustrated = set()
+    for item in collections():
+        assert item["stops"] and set(item["stops"]) <= ids
+        assert all(item[k].strip() for k in ("title", "alt", "creator", "caption"))
+        assert all(item[k].startswith("https://") for k in ("source", "rights"))
+        path = root / item["file"]
+        assert path.is_file() and path.stat().st_size > 0, path
+        if path.suffix in {".jpg", ".png"}:
+            illustrated.update(item["stops"])
+    assert illustrated == ids, ids - illustrated
+    for key, guide in guides.items():
+        assert guide["limit"] and len(guide["rows"]) == 3, key
+        for row in guide["rows"]:
+            assert row["label"] and row["value"] and row["icon"] in symbols, key
+        for ext, magic in ((".png", b"\x89PNG"), (".webm", b"\x1aE\xdf\xa3")):
+            with (root / "atlas" / (key + ext)).open("rb") as f:
+                assert f.read(4) == magic, key
+
+
 def check():
     refs = (ROOT / "REFERENCES.md").read_text(encoding="utf-8")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert refs == credit_media(refs), "Run python scripts/sync_citations.py to refresh media credits"
     assert readme == synchronize(readme, refs), "Run python scripts/sync_citations.py before building"
     keys = re.findall(r'<a id="([A-Z]\d\d)">', refs)
     assert len(keys) == len(set(keys)) and keys
     assert set(keys) <= Page(SITE / "REFERENCES.html").ids
     assert {f"REFERENCES.html#{key}" for key in keys} <= set(Page(SITE / "README.html").links)
     records = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
+    check_resources(records)
     assert len({s["id"] for s in records}) == len(records)
     assert records == sorted(records, key=lambda s: s["year"])
     for stop in records:
@@ -71,7 +98,8 @@ def check():
                 assert (SITE / "lite/files" / notebook).is_file(), href
             if target.resolve() == SITE / "storymap/index.html" and url.fragment:
                 params = dict(parse_qsl(url.fragment, strict_parsing=True, keep_blank_values=True))
-                assert params.keys() <= {"tour", "stop", "view"}, href
+                assert params.keys() <= {"tour", "stop", "view", "tab"}, href
+                assert params.get("tab", "maps") in {"maps", "data", "images", "video", "references"}, href
                 assert params.get("view", "globe") in {"map", "globe"}, href
                 tour = params.get("tour", "All")
                 assert tour in tours, href
