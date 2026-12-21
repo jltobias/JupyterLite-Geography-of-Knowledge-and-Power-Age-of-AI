@@ -106,7 +106,19 @@ def check():
         assert item["url"].startswith("https://"), key
     check_resources(records, refs)
     assert len({s["id"] for s in records}) == len(records)
-    assert records == sorted(records, key=lambda s: s["year"])
+    intro, *dated = records
+    assert (intro["id"], intro["theme"], intro["type"]) == ("intro", "All", "Overview")
+    assert all(intro[k] is None for k in ("year", "lat", "lon"))
+    assert len(intro["examples"]) == len(set(intro["examples"])) == 3
+    assert set(intro["examples"]) <= {s["id"] for s in dated if s["theme"] != "Futures"}
+    thinkers = intro["portrait"]["thinkers"]
+    assert len(thinkers) == len({p["stop"] for p in thinkers}) == 6
+    assert {p["stop"] for p in thinkers} <= {s["id"] for s in dated if "review" in s}
+    assert all(p["name"] in readme and p["concept"] and p["question"] for p in thinkers)
+    assert "R15" in intro["refs"]
+    banner = "assets/atlas-of-power-portraits-labeled.png"
+    assert f"]({banner})" in readme and "../" + banner in page(SITE / "storymap/index.html").links
+    assert dated == sorted(dated, key=lambda s: s["year"])
     for stop in records:
         if set(stop["refs"]) & primary:
             assert "review" in stop, stop["id"]
@@ -116,6 +128,8 @@ def check():
         assert stop["reading"] in stop["refs"] and len(set(stop["refs"]) & readings.keys()) >= 2, stop["id"]
         assert len(set(stop["refs"])) == len(stop["refs"]), stop["id"]
         assert stop["refs"] and set(stop["refs"]) <= set(keys), stop["id"]
+        if stop is intro:
+            continue
         assert -90 <= stop["lat"] <= 90 and -180 <= stop["lon"] <= 180
         assert (stop["year"] > 2026) == (stop["theme"] == "Futures") == (stop["type"] == "Scenario")
 

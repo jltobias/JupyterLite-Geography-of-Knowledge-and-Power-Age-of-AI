@@ -20,6 +20,13 @@ function setup(icons, land) {
 function prepare(s) {
   current=s;
   if (!s.rows.every(r=>paths[r.icon])) throw Error("Missing symbol for "+s.id);
+  if (s.examples.length) {
+    // Fit the comparison to the same viewing centers as the individual cases.
+    const mean = key => s.examples.reduce((sum,p)=>sum+p[key],0)/s.examples.length;
+    s.lon=mean("lon");
+    s.lat=mean("lat");
+    s.extent=Math.max(...s.examples.map(p=>Math.hypot(p.lon-s.lon,p.lat-s.lat)));
+  }
 }
 function rect(x,y,w,h,color) {
   c.fillStyle=color;
@@ -57,13 +64,13 @@ function text(value,x,y,size,color,wide,lines=1,face="bold Arial",align="left") 
   c.textBaseline="top";
   parts.forEach((p,i)=>c.fillText(p,x,y+Math.round(size*1.23)*i));
 }
-function map(x,y,r,t) {
+function map(x,y,r,t,part) {
   const s = current;
   circle(x,y,r,sea);
   c.save();
   c.clip();
   c.translate(x,y);
-  const scale = (0.85 + t*2.1)*r/120;
+  const scale = s.examples.length ? .76*r/s.extent : (0.85 + t*2.1)*r/120;
   c.scale(scale,scale);
   c.translate(-s.lon,s.lat);
   for (const dx of [-360,0,360]) {
@@ -88,8 +95,18 @@ function map(x,y,r,t) {
     rect(-.7,r+4,1.4,i%9===0?12:4,i%9===0?gold:"#628b90");
     c.restore();
   }
-  circle(x,y,14+(1-t)*40,null,coral,2);
-  circle(x,y,8,coral,paper,3);
+  if (s.examples.length) {
+    for (const [i,p] of s.examples.entries()) {
+      const px=x+(p.lon-s.lon)*scale, py=y-(p.lat-s.lat)*scale;
+      const focus=i===part, size=focus?16:12;
+      if (focus) circle(px,py,22+(1-t)*12,null,coral,2);
+      circle(px,py,size,focus || !s.examples[part] ? coral : navy,paper,2);
+      text(String(i+1),px,py-size*.65,size*1.2,paper,size*2,1,"bold Arial","center");
+    }
+  } else {
+    circle(x,y,14+(1-t)*40,null,coral,2);
+    circle(x,y,8,coral,paper,3);
+  }
 }
 function start(w,h) {
   canvas.width=w;
@@ -129,7 +146,7 @@ function frame(part,t) {
   rect(0,0,410,540,navy);
   rect(410,0,5,540,gold);
   text(s.date.toUpperCase(),205,33,19,gold,354,1,"bold Arial","center");
-  map(205,245,148,part===0?done:1);
+  map(205,245,148,s.examples.length || part===0 ? done : 1,part);
   text(s.place,205,444,23,paper,370,2,"normal Georgia","center");
   const row=s.rows[part];
   const last = part === 3;

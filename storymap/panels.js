@@ -52,7 +52,7 @@ export function initTabs() {
 function csv(s, evidence) {
   const rows = [["stop","date","place","latitude","longitude","location_type","field","value","sources"],
     ...[...evidence.rows,{label:"Interpretation",value:evidence.limit}].map(r =>
-      [s.id,s.date,s.place,s.lat,s.lon,"approximate viewing center",r.label,r.value,s.refs.join(" ")]
+      [s.id,s.date,s.place,s.lat ?? "",s.lon ?? "",s.examples ? "comparison" : "approximate viewing center",r.label,r.value,s.refs.join(" ")]
     )];
   const body = rows.map(row => row.map(x => '"'+String(x).replaceAll('"','""')+'"').join(",")).join("\r\n");
   csvURL = URL.createObjectURL(new Blob(["\uFEFF",body], {type:"text/csv;charset=utf-8"}));
@@ -95,7 +95,11 @@ function describe(panel,s,guide) {
   for (const item of guide.rows) dl.append(node("dt",item.label),node("dd",item.value));
   if (s.id==="dhaka-measles") panel.append(targetComparison());
   panel.append(dl,node("p",guide.limit,"limit"));
-  panel.append(node("p","Approximate map center · "+s.lat+"° latitude, "+s.lon+"° longitude","fine"));
+  if (s.examples) {
+    panel.append(links(...s.examples.map((id, i) => link(guide.rows[i].label,"#stop="+id+"&tab=data"))));
+  } else {
+    panel.append(node("p","Approximate map center · "+s.lat+"° latitude, "+s.lon+"° longitude","fine"));
+  }
   const files=links(csv(s,guide),link("All stops · JSON","../content/stops.json"),
     link("All evidence · JSON","evidence.json"));
   if (s.id==="rosling") files.append(link("Life expectancy · CSV","../content/life.csv","life.csv"),source("G03","Gapminder terms"));
@@ -157,8 +161,9 @@ function original(panel,s,guide,video) {
   card.append(video ? player(file,s.title) : image(file,s.title+". "+description));
   if (video) {
     const details = node("details");
-    details.append(node("summary","Read video transcript"),
-      node("p",s.date+" · "+s.place+". The locator map zooms in on the approximate viewing center."));
+    const action = s.examples ? "The map highlights each place in turn, then shows all three together."
+      : "The locator map zooms in on the approximate viewing center.";
+    details.append(node("summary","Read video transcript"),node("p",s.date+" · "+s.place+". "+action));
     for (const r of guide.rows) details.append(node("p",r.label+" · "+r.value));
     details.append(node("p",guide.limit));
     card.append(details);

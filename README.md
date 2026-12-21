@@ -2,7 +2,9 @@
 
 ![Illustrated portraits of W. E. B. Du Bois, Doreen Massey, Michel Foucault, Paul Farmer, Paulo Freire and Eleanor Roosevelt, labelled from left to right above a globe.](assets/atlas-of-power-portraits-labeled.png)
 
-**[Open the interactive StoryMap](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#tour=Aid&stop=onset)**
+**[Open the interactive StoryMap](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/)**
+
+The [introduction](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=intro) opens with the six thinkers pictured above. Imagine an AI model recommends moving nurses away from a district where clinic visits have fallen. What would you check first? Follow each thinker’s question, then compare a ration tablet from Persepolis, a community forest map in Kalimantan and phone-based aid decisions in Togo.
 
 [Jupyter Book](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/book/) · [JupyterLite Lab](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/lite/lab/index.html) · [2D maps](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#view=map) · [3D maps](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/relief.html) · [Globes](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#view=globe) · [Data visualizations](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/relief.html#rank-title)
 
@@ -52,7 +54,7 @@ Two fictional districts have equal need. One loses half its delivery records. A 
 
 **Whose access can a total hide?** [The Aid Report](https://www.theaidreport.us/as-a-result-of-us-foreign-aid-funding-cuts-pepfar-has-stopped-collecting) highlights a change in PEPFAR reporting. For October 2024 through March 2025, [PEPFAR’s guidance](REFERENCES.md#A27) retained HIV testing and treatment totals while dropping breakdowns by key population. A district could maintain its total even as fewer people in one community received care. An AI system assigning outreach staff from totals alone could miss that loss. Compare [field accounts](REFERENCES.md#A28) with [what the public could see](REFERENCES.md#A30) before drawing conclusions about access.
 
-**[Read the literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html)** · **[Citations and credits](#citations-and-resource-credits)** · **[Browse all 77 stops](content/stops.json)** · **[Run the atlas locally](#run-the-atlas-locally)**
+**[Read the literature review](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html)** · **[Citations and credits](#citations-and-resource-credits)** · **[Browse all 78 stops](content/stops.json)** · **[Run the atlas locally](#run-the-atlas-locally)**
 
 ## Explore the atlas
 
@@ -78,7 +80,7 @@ Switch tabs to compare the same evidence across stops. Use the left and right ar
 
 Where a stop has multiple images or videos, use the buttons at the top of the panel to switch between them. A collection image may show a related place or period. Check the caption before using it as evidence.
 
-- **Full history** visits 75 stops from about 500 BCE through Eurostat’s [17 December 2026 release](REFERENCES.md#I13). Use the tour menu to follow space and power, aid and power, or AI and inequality. Select a date to center the view. Drag the globe, use the arrow keys or switch to the flat map. The address preserves the tour, stop and view.
+- **Full history** opens with an undated introduction. Select a numbered place to jump to its story or choose **Next** to follow 75 dated stops from about 500 BCE through Eurostat’s [17 December 2026 release](REFERENCES.md#I13). Use the tour menu to follow space and power, aid and power, or AI and inequality. Select a date to center the view. Drag the globe, use the arrow keys or switch to the flat map. The address preserves the tour, stop and view.
 - **Future scenarios** opens separately. Imagine an appeals desk in Togo in 2030 or competing arrangements for control of a relief register in northern Mozambique in 2040. Both are classroom thought experiments. Their citations supply background only.
 - **[3D data map](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/relief.html)** compares life expectancy at birth across 12 countries at 13 dates. Column height represents years of life expectancy. The companion chart gives the values without perspective distortion.
 

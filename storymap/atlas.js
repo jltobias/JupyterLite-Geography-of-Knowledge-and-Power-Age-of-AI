@@ -1,4 +1,4 @@
-// The timeline and map share one selection. Only that selection is a marker.
+// The introduction compares three stops. Each dated stop has one viewing center.
 import {initTabs, showPanel, selectedTab} from "./panels.js";
 const $ = id => document.getElementById(id);
 const canvas = document.querySelector("canvas");
@@ -6,7 +6,7 @@ const ctx = canvas.getContext("2d");
 const rad = Math.PI / 180;
 const wrap = x => ((x + 180) % 360 + 360) % 360 - 180;
 const clamp = x => Math.max(-89, Math.min(89, x));
-let stops, route, active, grid, globe = true, lon, lat, frame;
+let stops, route, active, points, grid, globe = true, lon, lat, frame;
 
 async function readJSON(path) {
   const result = await fetch(path);
@@ -49,7 +49,8 @@ function draw() {
   const h = canvas.height = Math.round(canvas.clientHeight * density);
   const cx = w / 2, cy = h / 2 - 4 * density;
   const r = Math.min(w * .45, (h - 154 * density) / 2);
-  const scale = Math.min(w / 90, (h - 155 * density) / 55);
+  const scale = active.examples ? Math.min(w / 170, (h - 155 * density) / 105)
+    : Math.min(w / 90, (h - 155 * density) / 55);
   const sin = Math.sin(lat * rad), cos = Math.cos(lat * rad);
   const pixels = ctx.createImageData(w, h);
   const buf = pixels.data;
@@ -90,17 +91,67 @@ function draw() {
     else { ctx.strokeStyle=color; ctx.stroke(); }
   }
   if (globe) circle(cx,cy,r,"#94b6b3");
-  const a = active.lat*rad, b = wrap(active.lon-lon)*rad;
-  if (globe && sin*Math.sin(a) + cos*Math.cos(a)*Math.cos(b) < 0) return;
-  const x = cx + (globe ? r*Math.cos(a)*Math.sin(b) : b/rad*scale);
-  const y = cy - (globe ? r*(cos*Math.sin(a)-sin*Math.cos(a)*Math.cos(b)) : (active.lat-lat)*scale);
-  circle(x,y,13*density,"#992b10");
-  circle(x,y,8*density,"#fff5d7",true);
-  circle(x,y,5.5*density,"#c84022",true);
+  points.forEach((point, i) => {
+    const a = point.lat*rad, b = wrap(point.lon-lon)*rad;
+    const behind = globe && sin*Math.sin(a) + cos*Math.cos(a)*Math.cos(b) < 0;
+    const x = cx + (globe ? r*Math.cos(a)*Math.sin(b) : b/rad*scale);
+    const y = cy - (globe ? r*(cos*Math.sin(a)-sin*Math.cos(a)*Math.cos(b)) : (point.lat-lat)*scale);
+    if (active.examples) {
+      const pin = $("examples").children[i];
+      pin.hidden = behind || x < 0 || x > w || y < 0 || y > h;
+      pin.style.left = x/density + "px";
+      pin.style.top = y/density + "px";
+    } else if (!behind) {
+      circle(x,y,13*density,"#992b10");
+      circle(x,y,8*density,"#fff5d7",true);
+      circle(x,y,5.5*density,"#c84022",true);
+    }
+  });
 }
 
 function redraw() { if (!frame) frame = requestAnimationFrame(draw); }
-function center() { lat = active.lat; lon = active.lon; redraw(); }
+function center() {
+  const mean = key => points.reduce((sum, p) => sum + p[key], 0) / points.length;
+  lat = mean("lat");
+  lon = mean("lon");
+  redraw();
+}
+
+function mapExamples() {
+  const examples = $("examples");
+  examples.replaceChildren();
+  if (!active.examples) return;
+  points.forEach((point, i) => {
+    const pin = document.createElement("a");
+    pin.href = "#" + new URLSearchParams({stop:point.id, view:globe ? "globe" : "map"});
+    pin.textContent = i+1;
+    const label = document.createElement("span");
+    label.textContent = point.place.split(" · ")[0];
+    pin.append(label);
+    pin.setAttribute("aria-label", "Open " + point.place + " · " + point.title);
+    examples.append(pin);
+  });
+}
+
+function showPortrait(portrait) {
+  $("portrait").hidden = !portrait;
+  document.querySelector(".spread").classList.toggle("overview", !!portrait);
+  if (!portrait) return;
+  $("portrait-prompt").textContent = portrait.prompt;
+  $("thinkers").replaceChildren(...portrait.thinkers.map(person => {
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = "#stop=" + person.stop;
+    link.title = "Visit the stop for " + person.name;
+    const name = document.createElement("span");
+    name.textContent = person.name + " ";
+    const concept = document.createElement("strong");
+    concept.textContent = person.concept;
+    link.append(name, concept);
+    item.append(link, person.question);
+    return item;
+  }));
+}
 
 function update() {
   const query = new URLSearchParams(location.hash.slice(1));
@@ -112,8 +163,12 @@ function update() {
   route = stops.filter(s => theme === "All" ? s.theme !== "Futures" : s.theme === theme);
   const i = Math.max(0, route.findIndex(s => s.id === id));
   const changed = active !== route[i];
+  const leavingOverview = changed && active?.examples;
   active = route[i];
+  if (changed) showPortrait(active.portrait);
+  points = active.examples ? active.examples.map(key => stops.find(s => s.id === key)) : [active];
   globe = query.get("view") !== "map";
+  mapExamples();
   $("flat").setAttribute("aria-pressed", !globe);
   $("globe").setAttribute("aria-pressed", globe);
   $("count").textContent = "Stop " + (i+1) + " of " + route.length;
@@ -135,14 +190,17 @@ function update() {
   $("timeline").scrollLeft = tick.offsetLeft - $("timeline").children[0].offsetLeft -
     ($("timeline").clientWidth - tick.offsetWidth)/2;
   if (hadFocus) tick.focus({preventScroll:true});
-  $("kind").textContent = active.date + " · " + (theme === "Futures" ? "Imagined scenario" : active.type);
+  $("kind").textContent = active.examples ? active.date :
+    active.date + " · " + (theme === "Futures" ? "Imagined scenario" : active.type);
   for (const field of ["title","story","question","place"]) $(field).textContent = active[field];
   const citation = document.createElement("a");
   citation.href = "../REFERENCES.html#" + active.reading;
   citation.textContent = "[" + active.reading + "]";
   citation.setAttribute("aria-label", "Read source " + active.reading + " and its connection to this stop");
   $("context").replaceChildren(active.context + " ",citation);
-  document.title = active.title + " · Geography of Knowledge and Power";
+  document.title = active.title + " · Geography of Knowledge and Power in the Age of AI";
+  $("overview-reading").hidden = !active.examples;
+  if (active.examples) $("overview-reading").href = "../REFERENCES.html#" + active.review;
   $("sources").textContent = theme === "Futures" ? "Background" : "Sources";
   for (const id of active.refs) {
     const a = document.createElement("a");
@@ -151,11 +209,18 @@ function update() {
     if (id === active.reading) a.className = "featured";
     $("sources").append(a);
   }
-  $("position").textContent = "Approximate location · Drag or use arrow keys to " + (globe ? "rotate" : "pan");
+  $("position").textContent = (active.examples ? "Select a place to open its story" : "Approximate location") +
+    " · Drag or use arrow keys to " + (globe ? "rotate" : "pan");
   canvas.setAttribute("aria-label", (globe ? "Globe" : "Map") + " of " + active.place);
   showPanel(query.get("tab"), active);
   if (changed) center();
   else redraw();
+  // Bring the story into view after following a portrait or map link.
+  if (leavingOverview && selectedTab() === "maps" && $("title").getBoundingClientRect().top < 0) {
+    const story = document.querySelector("article");
+    story.focus({preventScroll:true});
+    story.scrollIntoView({block:"start"});
+  }
 }
 
 function go(id, view = globe, tour = $("theme").value) {

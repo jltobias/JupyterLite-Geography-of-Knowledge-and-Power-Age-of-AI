@@ -50,7 +50,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ids", nargs="*")
     ids = parser.parse_args().ids
-    data = read("content/stops.json")
+    stops = {s["id"]: s for s in read("content/stops.json")}
     evidence = read("storymap/evidence.json")
     if set(ids) - set(evidence):
         parser.error("Unknown stop ID")
@@ -61,13 +61,14 @@ def main():
         page.add_script_tag(path=str(ROOT / "scripts" / "render_media.js"))
         page.evaluate("([icons, land]) => setup(icons, land)",
                       [read("scripts/maki-paths.json"), read("assets/ne_110m_land.geojson")])
-        for stop in data:
+        for stop in stops.values():
             if not ids or stop["id"] in ids:
                 # The artwork credits the evidence rows. The narrative's additional
                 # reading list stays in the interactive References tab.
                 guide = evidence[stop["id"]]
                 sources = guide.get("sources") or [k for k in stop["refs"] if k[0] in "HAIG"]
-                render(page, {**stop, **guide, "refs": sources})
+                examples = [stops[key] for key in stop.get("examples", [])]
+                render(page, {**stop, **guide, "refs": sources, "examples": examples})
         browser.close()
 
 

@@ -1,5 +1,53 @@
 [
   {
+    "id": "intro",
+    "year": null,
+    "date": "Introduction",
+    "place": "Persepolis, Kalimantan and Togo",
+    "lat": null,
+    "lon": null,
+    "examples": ["rations", "forests", "novissi"],
+    "theme": "All",
+    "type": "Overview",
+    "title": "Who gets to describe a place?",
+    "portrait": {
+      "prompt": "Imagine a rural district loses its outreach grant. Clinic visits fall, and an AI model recommends moving nurses elsewhere. These six thinkers help us ask how a loss of access could be mistaken for a drop in need.",
+      "thinkers": [
+        {"name": "W. E. B. Du Bois", "stop": "exhibit", "concept": "Evidence", "question": "Whose lives do the numbers represent?"},
+        {"name": "Doreen Massey", "stop": "kilburn", "concept": "Distance", "question": "Which decisions made elsewhere changed care here?"},
+        {"name": "Michel Foucault", "stop": "clinic", "concept": "Classification", "question": "Who decides what counts as a visit?"},
+        {"name": "Paul Farmer", "stop": "farmer", "concept": "Access", "question": "Who could no longer afford the journey?"},
+        {"name": "Paulo Freire", "stop": "dialogue", "concept": "Participation", "question": "Can residents choose the problem the model should solve?"},
+        {"name": "Eleanor Roosevelt", "stop": "rights", "concept": "Human rights", "question": "Who can challenge a denial of care?"}
+      ]
+    },
+    "story": "The geography of knowledge asks where evidence comes from and whose experience it captures. Foucault asks what a clinic makes visible. Farmer asks who can afford to reach it. At Persepolis, officials recorded who received food. The tablets tell us little about who went hungry. In Kalimantan, communities challenged the power of official maps by drawing their own forest boundaries.",
+    "context": "With AI, a record of everyday activity can become a prediction about who needs help. In rural Togo, a model used patterns in phone use to rank subscribers for cash aid. People without phone access could still miss out. AI also has its own geography. Workers who label data, firms that supply computing power and communities affected by a decision can be continents apart.",
+    "question": "From forest boundaries to clinic visits and aid payments, whose knowledge counts, who goes unseen and who can change the decision?",
+    "refs": [
+      "H01",
+      "H15",
+      "H06",
+      "H25",
+      "H08",
+      "H33",
+      "H32",
+      "G10",
+      "G04",
+      "I03",
+      "I06",
+      "I08",
+      "I09",
+      "I14",
+      "I16",
+      "D35",
+      "D23",
+      "R15"
+    ],
+    "reading": "D35",
+    "review": "an-argument-for-the-atlas"
+  },
+  {
     "id": "rations",
     "year": -500,
     "date": "c. 500 BCE",

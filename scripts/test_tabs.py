@@ -49,6 +49,61 @@ def check_legend(page, root):
     assert page.locator("#classify[open]").count() == 0
 
 
+def check_introduction(page, url, stops):
+    intro, first = stops[:2]
+    page.goto(url)
+    pins = page.locator("#examples a")
+    pins.first.wait_for()
+    assert page.locator("#count").text_content() == f"Stop 1 of {sum(s['theme'] != 'Futures' for s in stops)}"
+    assert page.locator("#timeline [aria-current]").inner_text() == "Introduction"
+    assert page.locator("#title").inner_text() == intro["title"]
+    assert page.locator("#overview-reading").get_attribute("href") == "../REFERENCES.html#" + intro["review"]
+    assert page.locator("#back").is_disabled()
+    assert pins.count() == 3
+    banner = page.locator("#portrait img")
+    banner.wait_for()
+    banner.evaluate("el => el.decode()")
+    assert banner.get_attribute("src") == "../assets/atlas-of-power-portraits-labeled.png"
+    assert page.locator("#portrait .banner").get_attribute("href") == banner.get_attribute("src")
+    assert page.locator("#portrait-prompt").inner_text() == intro["portrait"]["prompt"]
+    for i, person in enumerate(intro["portrait"]["thinkers"]):
+        item = page.locator("#thinkers li").nth(i)
+        assert person["name"] in item.text_content() and person["question"] in item.inner_text()
+        item.get_by_text(person["concept"], exact=True).click()
+        banner.wait_for(state="hidden")
+        assert page.locator("#title").inner_text() == next(s["title"] for s in stops if s["id"] == person["stop"])
+        page.go_back()
+        banner.wait_for()
+    page.locator("#next").click()
+    page.locator("#examples a").first.wait_for(state="detached")
+    assert not banner.is_visible()
+    assert page.locator("#title").inner_text() == first["title"]
+    page.locator("#back").click()
+    pins.first.wait_for()
+    assert "stop=intro" in page.url
+    page.reload()
+    pins.first.wait_for()
+    original = page.viewport_size
+    page.set_viewport_size({"width": 360, "height": 780})
+    assert page.locator("#thinkers span").all_inner_texts() == [p["name"] for p in intro["portrait"]["thinkers"]]
+    assert banner.bounding_box()["width"] <= 360
+    for view in ("globe", "flat"):
+        page.locator("#" + view).click()
+        page.locator(f'#{view}[aria-pressed="true"]').wait_for()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        for i, key in enumerate(intro["examples"]):
+            assert pins.nth(i).is_visible() and "stop=" + key in pins.nth(i).get_attribute("href")
+    pins.last.click()
+    assert "stop=" + intro["examples"][-1] in page.url and "view=map" in page.url
+    page.locator("#examples a").first.wait_for(state="detached")
+    assert page.locator("#title").evaluate("e => e.getBoundingClientRect().top >= 0")
+    page.set_viewport_size(original)
+    for tour in ("Space", "Aid", "AI", "Futures"):
+        page.goto(url + "#tour=" + tour)
+        page.locator("#back:disabled").wait_for()
+        assert page.locator("#title").inner_text() == next(s["title"] for s in stops if s["theme"] == tour)
+
+
 def run(page, root):
     url = root + "storymap/"
     stops = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
@@ -58,6 +113,7 @@ def run(page, root):
     page.on("pageerror", lambda exc: problems.append(str(exc)))
     page.on("response", lambda r: problems.append(f"{r.status} {r.url}") if r.status >= 400 else None)
     page.set_default_timeout(30000)
+    check_introduction(page, url, stops)
     page.goto(url + "#tour=Aid&stop=onset&tab=data")
     page.locator('#data a[download="onset.csv"]').wait_for()
     assert page.get_by_role("tab").all_inner_texts() == ["Maps", "Data", "Video", "Images", "References"]
@@ -97,6 +153,13 @@ def run(page, root):
         data.click()
         page.locator(f'#data a[download="{key}.csv"]').wait_for()
         assert page.locator("#data dd").count() == 3
+        if key == "intro":
+            assert "null" not in page.locator("#data").inner_text()
+            with page.expect_download() as result:
+                page.locator('#data a[download="intro.csv"]').click()
+            with result.value.path().open(encoding="utf-8-sig", newline="") as f:
+                rows = list(csv.DictReader(f))
+            assert len(rows) == 4 and all(r["latitude"] == r["longitude"] == "" for r in rows)
         if key in ("georgia", "rosling"):
             assert page.locator('#data a[href="relief.html#classify"]').is_visible(), key
         if key == "dhaka-measles":

@@ -1,4 +1,13 @@
 {
+  "intro": {
+    "rows": [
+      {"icon": "library", "label": "Persepolis", "value": "A ration tablet records a distribution. Who needed food but received none?"},
+      {"icon": "landuse", "label": "Kalimantan", "value": "Residents mapped forest claims. Whose rights did official boundaries leave out?"},
+      {"icon": "mobile-phone", "label": "Togo", "value": "Phone records helped rank subscribers for aid. Who could apply without a phone?"}
+    ],
+    "limit": "These cases invite comparison. They do not establish a direct historical path from ancient archives to AI.",
+    "sources": ["H01", "H15", "I06"]
+  },
   "rations": {
     "rows": [
       {"icon": "town-hall", "label": "Authorization", "value": "An official order entitled a traveler to provisions."},

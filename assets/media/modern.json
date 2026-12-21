@@ -191,6 +191,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
     "rights": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg#Licensing",
     "stops": [
+      "intro",
       "water",
       "labour",
       "survey-ai",

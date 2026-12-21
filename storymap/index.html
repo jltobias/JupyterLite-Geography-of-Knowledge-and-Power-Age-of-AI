@@ -33,19 +33,36 @@
     </label>
     <div id="timeline" aria-label="Choose a stop"></div>
   </section>
-  <div class="spread">
-    <article>
+  <article class="spread" aria-labelledby="title" tabindex="-1">
+    <div class="opening">
       <div class="steps"><span id="count"></span><div><button id="back" aria-label="Previous stop">←</button>
         <button id="next">Next →</button></div></div>
       <div aria-live="polite" aria-atomic="true">
         <div class="kicker" id="kind"></div>
         <h1 id="title">Opening the atlas…</h1>
+      </div>
+    </div>
+    <section id="portrait" aria-label="Six thinkers on power and health" hidden>
+      <p id="portrait-prompt"></p>
+      <a class="banner" href="../assets/atlas-of-power-portraits-labeled.png" aria-label="View the full-size illustration of the six thinkers">
+        <img src="../assets/atlas-of-power-portraits-labeled.png" width="2172" height="724" loading="lazy"
+             alt="Illustrated portraits, left to right, of W. E. B. Du Bois, Doreen Massey, Michel Foucault, Paul Farmer, Paulo Freire and Eleanor Roosevelt above a globe.">
+      </a>
+      <ul id="thinkers"></ul>
+      <div class="portrait-links">
+        <a href="../REFERENCES.html#six-thinkers-on-power-and-health">Six thinkers on power and health →</a>
+        <a href="../REFERENCES.html#R15">AI-generated illustration · Credits</a>
+      </div>
+    </section>
+    <div class="narrative">
+      <div aria-live="polite" aria-atomic="true">
         <p id="story"></p>
         <p id="context"></p>
         <blockquote id="question"></blockquote>
+        <a id="overview-reading" hidden>Read the argument for the atlas →</a>
       </div>
       <div id="sources"></div>
-    </article>
+    </div>
     <section class="collection" aria-label="Stop resources">
       <div class="tabs" role="tablist" aria-label="Explore this stop">
         <button role="tab" id="tab-maps" aria-controls="maps" aria-selected="true">Maps</button>
@@ -58,6 +75,7 @@
       <div class="switch"><button id="globe">Globe</button><button id="flat">2D map</button></div>
       <button id="reset">Recenter</button>
       <canvas tabindex="0" role="img" aria-describedby="caption">Use the timeline to read each place and its evidence.</canvas>
+      <div id="examples"></div>
       <figcaption id="caption"><strong id="place"></strong><span id="position"></span></figcaption>
       </figure>
       <section id="data" role="tabpanel" aria-labelledby="tab-data" tabindex="0" hidden></section>
@@ -65,7 +83,7 @@
       <section id="images" role="tabpanel" aria-labelledby="tab-images" tabindex="0" hidden></section>
       <section id="references" role="tabpanel" aria-labelledby="tab-references" tabindex="0" hidden></section>
     </section>
-  </div>
+  </article>
   <footer><span>Dates are ordered by stop. Distances on the timeline do not represent elapsed time.</span>
     <span>Modern coastlines · Made with <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="../README.html#data-sources-and-attributions">Credits</a></span>
   </footer>

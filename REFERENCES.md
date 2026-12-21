@@ -5,7 +5,15 @@
 
 ## An argument for the atlas
 
-A relief register tells us who received food. Reconstructing who needed it requires different evidence. This distinction links the administrative tablets at Persepolis [H01], Foucault’s account of clinical observation [H08] and the evaluation of mobile cash transfers in Togo [I06–I07]. Each record reflects decisions about access and classification. The comparison is analytical. It implies no historical lineage from the ancient archive to machine learning.
+The [StoryMap introduction](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=intro) compares a ration record, a forest map and a prediction of poverty. Each raises a question about power. Whose account of a place can change what happens there?
+
+**Follow the knowledge.** A map can have several addresses. [W. E. B. Du Bois](#H06) mapped Black residents of Georgia using county counts from 1890 and exhibited the map in Paris in 1900. The people represented, the people making the map and the audience judging it each have a geography. [Doreen Massey](#H25) asks us to follow the relationships that connect them. Today, a map of where people use AI leaves out much of that geography. Compare the [workers who label data in Nairobi and Gulu](#I14) with the [regions where companies offer computing services](#I16).
+
+**Follow the decision.** A relief register tells us who received food. Reconstructing who needed it requires different evidence. [Michel Foucault](#H08) asks how institutions shape what an observer can see. [Paul Farmer](#H33) asks who can afford to reach those institutions. A clinic can keep meticulous records of every visit and still know very little about patients who cannot pay the bus fare.
+
+**What changes with AI?** A model can use patterns in past records to rank thousands of people for a future service. The choice of what to predict matters. In a [US health programme](#I03), an algorithm predicted spending to estimate need. At the same score, Black patients were sicker than White patients. In [rural Togo](#I06), researchers found that phone-based targeting could reach more of the poorest subscribers than some geographic rules. Access to a phone remained a separate barrier. Comparing these decisions with [ancient ration records](#H01) helps us ask who might be missing in each case. It implies no historical lineage from the ancient archive to machine learning.
+
+Generative AI also changes how people encounter knowledge. In [Benin City, Nigeria](#I08), students in an English programme worked with a chatbot, teachers and computers during extra study time. The trial found short-term gains for the programme as a whole. If another school could afford only the chatbot, what would it be buying? [Paulo Freire’s question about who defines a problem](#paulo-freire-and-who-defines-the-problem) gives students and teachers a place in that decision. They might start by asking whose language the tool supports and which errors they can correct.
 
 Three findings guide the lessons.
 

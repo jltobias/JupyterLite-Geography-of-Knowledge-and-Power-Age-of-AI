@@ -21,15 +21,48 @@ select {display:block;margin-top:.2rem;background:var(--paper);padding:.4rem}
 #timeline button::before {display:block;content:"";width:9px;height:9px;border-radius:100%;background:var(--teal);margin:5px auto 9px;box-shadow:0 0 0 3px var(--paper)}
 #timeline button[aria-current],#timeline button:hover {color:var(--accent);font-weight:700}
 #timeline button[aria-current]::before {background:var(--accent);outline:1px solid var(--accent);outline-offset:4px}
-.spread {display:grid;grid-template-columns:43% 57%;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fffdf7}
-article {min-width:0;padding:clamp(1.1rem,2vw,2rem);display:flex;flex-direction:column}
+.spread {--gutter:clamp(1.1rem,2vw,2rem);display:grid;grid-template-columns:43% 57%;grid-template-rows:auto 1fr;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fffdf7}
+.opening {min-width:0;padding:var(--gutter) var(--gutter) 0}
+.narrative {min-width:0;padding:0 var(--gutter) var(--gutter);display:flex;flex-direction:column}
+.narrative #story {margin-top:0}
 .steps {margin-bottom:clamp(.9rem,1.4vw,1.35rem)}
-#next,article button:enabled:hover {background:var(--ink);color:white;border-color:var(--ink)}
+#next,.steps button:enabled:hover {background:var(--ink);color:white;border-color:var(--ink)}
 #next:hover {background:var(--teal)}
 .kicker {color:var(--accent);line-height:1.6}
 h1 {font:normal clamp(1.55rem,2.25vw,2.15rem)/1.1 Georgia,serif;letter-spacing:-.022em;margin:.45rem 0 .8rem}
 #story,#context {line-height:1.5;font-size:clamp(.94rem,1.09vw,1.025rem);margin:.65em 0;overflow-wrap:anywhere}
 #context a,#sources .featured {font-size:.85rem;color:var(--accent);font-weight:650}
+#overview-reading {display:inline-block;font-size:.91rem;font-weight:650;margin-bottom:1.15rem}
+#overview-reading[hidden] {display:none}
+.overview {grid-template-rows:auto auto auto}
+.overview .opening,#portrait {grid-column:1 / -1}
+.overview .narrative {padding-top:var(--gutter)}
+#portrait {border-bottom:1px solid var(--line)}
+#portrait-prompt {margin:0 var(--gutter) 1.2rem;line-height:1.5;max-width:90ch;text-wrap:pretty}
+.banner,.banner img {display:block;width:100%;height:auto}
+.banner {cursor:zoom-in}
+.banner:focus-visible {outline-offset:-4px}
+#thinkers {display:grid;grid-template-columns:repeat(6,1fr);list-style:none;margin:0;padding:0}
+#thinkers li {padding:1rem clamp(.75rem,1.2vw,1.25rem);border-right:1px solid var(--line);font-size:.91rem;line-height:1.45}
+#thinkers li:last-child {border-right:0}
+#thinkers a {display:block;margin-bottom:.45rem;text-decoration:none}
+#thinkers strong {font:bold 1.06rem/1.25 Georgia,serif;text-decoration:underline}
+#thinkers span {display:block;color:var(--ink);font:650 .82rem/1.4 system-ui;margin-bottom:.25rem}
+.portrait-links {display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding:.85rem var(--gutter);border-top:1px solid var(--line);font-size:.85rem;line-height:1.5}
+.portrait-links a:first-child {font-weight:650}
+@media(min-width:901px) {
+  .spread:not(.overview) .collection {grid-column:2;grid-row:1 / 3}
+  .overview .steps {float:right;margin:.45rem 0 0 1rem}
+}
+@media(min-width:1051px) {
+  /* At full width the six column headings sit under the matching printed names. */
+  #thinkers span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+@media(max-width:1050px) {
+  #thinkers {grid-template-columns:repeat(3,1fr)}
+  #thinkers li {border-top:1px solid var(--line)}
+  #thinkers li:nth-child(3n) {border-right:0}
+}
 blockquote {margin:1rem 0 1.15rem;border-left:3px solid var(--accent);padding-left:.85rem;font:italic 1.025rem/1.4 Georgia,serif}
 #sources {display:flex;align-items:center;gap:.35rem .65rem;margin-top:auto;font-size:.82rem;line-height:1.65;flex-wrap:wrap}
 .collection {min-width:0;display:flex;flex-direction:column;background:#fcf9f0;border-left:1px solid var(--line)}
@@ -76,6 +109,10 @@ blockquote {margin:1rem 0 1.15rem;border-left:3px solid var(--accent);padding-le
 figure {margin:0;position:relative;min-height:550px;overflow:hidden;background:radial-gradient(ellipse at center,#1a4e5b,#102939 85%);color:var(--paper)}
 canvas {position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
 canvas:active {cursor:grabbing}
+#examples a {position:absolute;transform:translate(-50%,-50%);width:1.75rem;height:1.75rem;display:grid;place-items:center;border-radius:50%;border:2px solid var(--paper);background:var(--accent);color:white;text-decoration:none;font:bold .9rem system-ui;box-shadow:0 1px 5px #10293988}
+#examples a[hidden] {display:none}
+#examples span {position:absolute;top:calc(100% + 5px);padding:.25rem .45rem;border-radius:3px;white-space:nowrap;font-size:clamp(.72rem,1vw,.88rem);font-weight:600;color:var(--paper);background:#102939f5}
+#examples a:hover span,#examples a:focus-visible span {color:var(--ink);background:#ffdc9e;text-decoration:underline}
 .switch,#reset {position:absolute;top:1rem;z-index:1}
 .switch {left:1rem;display:flex;gap:4px}
 #reset {right:1rem}
@@ -87,17 +124,24 @@ figcaption strong {display:block;font:1.25rem Georgia,serif}
 footer {font-size:.78rem;padding:1.3rem 0 2rem;line-height:1.6;color:#395765}
 @media(max-width:900px) {
   header {flex-wrap:wrap;gap:.9rem}
-  .spread {grid-template-columns:1fr}
+  .spread {--gutter:1.12rem;grid-template-columns:100%}
   .collection {border-left:0}
   .collection [role=tabpanel] {height:auto;min-height:0;flex:auto}
   .collection #maps {height:clamp(375px,58vw,500px)}
   .collection section[role=tabpanel] {overflow-y:visible}
   figure {min-height:0;height:clamp(360px,58vw,500px)}
   .steps {margin-bottom:1rem}
-  article {padding:1.12rem}
   #story,#context {font-size:.96rem}
   blockquote {margin:1rem 0 1.2rem}
   footer {align-items:flex-start;flex-direction:column;gap:.7rem}
+}
+@media(max-width:600px){
+  #thinkers {grid-template-columns:repeat(2,1fr)}
+  #thinkers li {padding:.8rem;font-size:.86rem}
+  #thinkers li:nth-child(odd) {border-right:1px solid var(--line)}
+  #thinkers li:nth-child(even) {border-right:0}
+  #thinkers strong {font-size:1rem}
+  #portrait-prompt {font-size:.96rem}
 }
 @media(max-width:540px){
   .tabs {gap:0;padding:0}
