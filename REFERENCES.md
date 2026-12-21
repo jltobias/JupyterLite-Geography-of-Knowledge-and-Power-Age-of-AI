@@ -1,7 +1,7 @@
 # Geography of knowledge and power in the age of AI
 
 **An annotated narrative review · 18 December 2026**<br>
-[Six thinkers](#six-thinkers-on-power-and-health) · [Critical geography](#critical-geography-in-practice) · [Project and data credits](README.md) · [Timeline records](content/stops.json) · [Space and power](#who-gets-to-describe-a-place) · [AI and inequality](#who-gets-to-classify-compute-and-benefit) · [Foreign aid](#foreign-aid-public-authority-and-rights-in-mozambique) · [Data and rights](#health-inequality-connectivity-and-rights) · [Software, artwork and design](#software-artwork-and-design) · [CC0 images and videos](#cc0-images-and-videos)
+[Six thinkers](#six-thinkers-on-power-and-health) · [Books by Paul Farmer](#books-by-paul-farmer) · [Critical geography](#critical-geography-in-practice) · [Project and data credits](README.md) · [Timeline records](content/stops.json) · [Space and power](#who-gets-to-describe-a-place) · [AI and inequality](#who-gets-to-classify-compute-and-benefit) · [Foreign aid](#foreign-aid-public-authority-and-rights-in-mozambique) · [Data and rights](#health-inequality-connectivity-and-rights) · [Software, artwork and design](#software-artwork-and-design) · [CC0 images and videos](#cc0-images-and-videos)
 
 ## An argument for the atlas
 
@@ -36,6 +36,8 @@ The [review log](content/source-review.csv) accounts for all 184 entries in the 
 We selected [185 second-generation readings](#second-generation-readings) from the bibliographies, cited documents, archive records and links in the original collection. Each entry gives a route back to one source. A Crossref key identifies a reference deposited by a publisher. It can differ from the printed number. Selection favoured evidence from affected communities, comparisons across settings and work that tests the limits of a claim. An entry may be useful at more than one stop. Its presence indicates a connection for further reading, without implying agreement between the authors.
 
 The [critical geography essays](#critical-geography-in-practice) draw on the original journal scan, university press catalogues and primary texts. Only the Wood and Fels study traced through Harley adds to the citation count in the preceding paragraph. The [twelve primary works in the portrait review](#six-thinkers-on-power-and-health) were selected separately to examine each figure’s own arguments. The portrait, Kilburn essay, UN drafting history and collection images are outside this count.
+
+On 21 December 2026 we compared the [Goodreads author list](https://www.goodreads.com/author/list/6684.Paul_Farmer) with [*Paul Farmer: Selected Works*](https://doi.org/10.55476/001c.71389) and checked publisher and library records. The [Farmer reading list](#books-by-paul-farmer) brings together the thirteen books in *Selected Works*, including coauthored and coedited volumes. Three already appear in this review [H33, P48, P49]. The other ten [T13–T22] supplement the portrait review. We count each title once across editions and translations.
 
 ## Who gets to describe a place?
 
@@ -136,7 +138,7 @@ In Goa, the convent’s design expressed a plan for religious life. Daily ritual
 
 ### Structural violence and the right to care
 
-- <a id="H33"></a>**[H33]** Farmer, P. (2003). [*Pathologies of Power: Health, Human Rights, and the New War on the Poor*](https://www.ucpress.edu/book/9780520243262/pathologies-of-power). Foreword by Amartya Sen. University of California Press (link to the paperback edition).<br>
+- <a id="H33"></a>**[H33]** Farmer, P. (2003). [*Pathologies of Power: Health, Human Rights, and the New War on the Poor*](https://www.ucpress.edu/books/pathologies-of-power-2/paper). Foreword by Amartya Sen. University of California Press (link to the 2004 paperback).<br>
   **Haiti, Chiapas, Peru, Russia and the United States.** Farmer connects individual suffering to social arrangements that expose some groups to preventable illness and restrict access to treatment. His idea of pragmatic solidarity asks what practical support would let people exercise a right to care. See also Farmer’s account of the cost of reaching care in rural Haiti [H35].
 - <a id="H34"></a>**[H34]** Farmer, P. (1999). [Pathologies of power: Rethinking health and human rights](https://pmc.ncbi.nlm.nih.gov/articles/PMC1508789/). *American Journal of Public Health, 89*(10), 1486–1496. [DOI](https://doi.org/10.2105/AJPH.89.10.1486).<br>
   **Rights and scientific advances.** Farmer asks how the benefits of science reach people living in poverty. Applied to the atlas, an accurate forecast of attendance can still reproduce unequal access. Ask who gets transport, treatment or a right of appeal after a model is adopted.
@@ -281,6 +283,8 @@ Farmer also challenges aid programmes that count on neighbours to provide unpaid
 - <a id="T07"></a>**[T07]** Farmer, P. (2004). [An anthropology of structural violence](https://doi.org/10.1086/382250). *Current Anthropology, 45*(3), 305–325. See pp. 307–308 on historical evidence and the limits of survivors’ accounts.
 - <a id="T08"></a>**[T08]** Farmer, P. (2008). [Challenging orthodoxies: The road ahead for health and human rights](https://www.hhrjournal.org/2013/09/11/challenging-orthodoxies-the-road-ahead-for-health-and-human-rights/). *Health and Human Rights, 10*(1), 5–19. See p. 12 on unpaid work. [Publication record](https://pubmed.ncbi.nlm.nih.gov/20845827/).
 
+Continue with [books by Paul Farmer](#books-by-paul-farmer) on Haiti, epidemics and the right to care.
+
 ### Paulo Freire and who defines the problem
 
 Freire’s [*Pedagogy of the Oppressed*](#H32) uses *problem-posing education* to give [learners](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/storymap/#stop=dialogue) a role in choosing what to investigate. In *Extensão ou comunicação?* he considers an agronomist and a farmer. A specialist can transmit a technical term while the two still understand the problem differently [T09](#T09). In an essay on reading, Freire connects the word *tijolo* (brick) with an image of people building a house. Their work gives the word a history learners can interpret [T10](#T10).
@@ -308,6 +312,45 @@ Begin with Du Bois’s question about who enters the comparison. Compare sites r
 Massey and Foucault direct attention to different decisions. Trace the contracts that kept the reporting system running across borders, then identify who can change the allocation when a flag appears on a local screen. Freire and Roosevelt bring a further tension into view. People should be able to contest the definition of a successful visit. A person who needs treatment today also needs someone empowered to resolve a denial before the next round of consultations.
 
 **Try it in [chapter 5](https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/book/05-aid.html).** Compare Cabo Delgado with Manica. Calculate how much of each province’s change came from sites that reported in both years and how much came from changes in which sites reported. Propose one way to check continuity of care with patients’ consent and one reason to pause a model’s recommendation. A case for a power vacuum would also need evidence of who stopped making decisions and who, if anyone, assumed that authority.
+
+## Books by Paul Farmer
+
+### Who gets to explain a crisis in Haiti?
+
+In [*AIDS and Accusation: Haiti and the Geography of Blame* (1992)](#P48), Farmer traces how Haitians came to be blamed for the spread of HIV. Compare the accounts of villagers in that book with those of survivors in [*Haiti After the Earthquake*](#T15). What do they tell us about conditions before each crisis?
+
+- <a id="T13"></a>**[T13]** Farmer, P. (1994). [*The Uses of Haiti*](https://openlibrary.org/books/OL1085438M/The_uses_of_Haiti). Common Courage Press.<br>
+  Farmer examines how US policy shaped political life in Haiti. Which decisions affecting Haitian households took place outside the country?
+- <a id="T14"></a>**[T14]** Chomsky, N., Farmer, P., & Goodman, A. (2004). [*Getting Haiti Right This Time: The U.S. and the Coup*](https://iucat.iu.edu/iuc/6074132). Common Courage Press.<br>
+  The authors examine the US role in President Jean-Bertrand Aristide’s removal in 2004. What evidence would let a reader test their account of who exercised power?
+- <a id="T15"></a>**[T15]** Farmer, P. (2011). [*Haiti After the Earthquake*](https://openlibrary.org/books/OL25032565M/Haiti_after_the_earthquake) (A. Gardner & C. Van Der Hoof Holstein, Eds.). PublicAffairs.<br>
+  Read the accounts of the January 2010 earthquake alongside the chapter on reconstruction during the cholera epidemic. Who could direct relief funds as the need for care changed?
+
+### Who faces the greatest risk of illness?
+
+In [*Infections and Inequalities: The Modern Plagues* (1999)](#P49), Farmer follows patients seeking treatment for HIV and tuberculosis. For each case below, sketch two maps. Where did people fall ill? Where could they obtain care?
+
+- <a id="T16"></a>**[T16]** Farmer, P., Connors, M., & Simmons, J. (Eds.). (1996). [*Women, Poverty, and AIDS: Sex, Drugs, and Structural Violence*](https://libraryopac.searo.who.int/cgi-bin/koha/opac-detail.pl?biblionumber=4729). Common Courage Press.<br>
+  The contributors examine how poverty and unequal power between partners shape women’s exposure to HIV. What would a survey of individual behaviour miss?
+- <a id="T17"></a>**[T17]** Rylko-Bauer, B., Whiteford, L., & Farmer, P. (Eds.). (2009). [*Global Health in Times of Violence*](https://sarpress.org/global-health-in-times-of-violence/). School for Advanced Research Press.<br>
+  Compare Linda Whiteford’s chapter on refugees’ reproductive rights with Didier Fassin’s account of AIDS in post-apartheid South Africa. How long do the health effects of displacement or segregation persist?
+- <a id="T18"></a>**[T18]** Farmer, P. (2020). [*Fevers, Feuds, and Diamonds: Ebola and the Ravages of History*](https://us.macmillan.com/books/9780374716981/feversfeudsanddiamonds/). Farrar, Straus and Giroux.<br>
+  Farmer sets Ebola survivors’ accounts alongside the history of colonial rule and war in West Africa. What can a survivor tell us about the search for treatment that a map of reported cases cannot?
+
+### What does a right to care require?
+
+Read [*Pathologies of Power: Health, Human Rights, and the New War on the Poor* (2003)](#H33) with the [clinic exercise](content/02-clinic.ipynb). If a patient has to choose between a day’s wages and a visit, whose budget could cover the cost?
+
+- <a id="T19"></a>**[T19]** Farmer, P. (2010). [*Partner to the Poor: A Paul Farmer Reader*](https://www.ucpress.edu/books/partner-to-the-poor/paper) (H. Saussy, Ed.). University of California Press.<br>
+  Chapters 8 and 9 examine tuberculosis in rural Haiti and in prisons. In each setting, who controls whether a patient can finish a course of treatment?
+- <a id="T20"></a>**[T20]** Farmer, P., & Gutiérrez, G. (2013). [*In the Company of the Poor: Conversations with Dr. Paul Farmer and Fr. Gustavo Gutiérrez*](https://orbisbooks.com/products/in-the-company-of-the-poor) (M. Griffin & J. W. Block, Eds.). Orbis Books.<br>
+  Farmer and Gutiérrez discuss accompaniment in medicine and liberation theology. Return to [the journey to treatment in rural Haiti](#H35). Who stays with a patient when the fare runs out?
+- <a id="T21"></a>**[T21]** Farmer, P., Kleinman, A., Kim, J. Y., & Basilico, M. (Eds.). (2013). [*Reimagining Global Health: An Introduction*](https://www.ucpress.edu/books/reimagining-global-health/paper). University of California Press.<br>
+  Chapter 6 compares rural health services in Haiti and Rwanda. Identify the work that happens between clinic visits. Where would it appear in a district budget?
+- <a id="T22"></a>**[T22]** Farmer, P. (2013). [*To Repair the World: Paul Farmer Speaks to the Next Generation*](https://www.ucpress.edu/books/to-repair-the-world/hardcover) (J. L. Weigel, Ed.). University of California Press.<br>
+  Compare Farmer’s 2010 talk at Harvard Medical School with his [2011 book on the earthquake](#T15). Whose accounts enter the record as more people tell their stories?
+
+**A note on dates.** [Goodreads](https://www.goodreads.com/author/list/6684.Paul_Farmer) dates *A Path Out of Poverty* to 2015. [Google Books](https://books.google.com/books/about/A_Path_Out_of_Poverty.html?id=xDjXCwAAQBAJ) lists a 2023 PublicAffairs edition. We could not verify a publication date for this title, so it falls outside the thirteen books above.
 
 ## Who gets to classify, compute and benefit?
 
