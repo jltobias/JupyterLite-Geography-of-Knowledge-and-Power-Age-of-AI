@@ -49,11 +49,34 @@ export function initTabs() {
   });
 }
 
+function trackerCredit(t) {
+  return t.title+" v"+t.version+" © "+t.released.slice(0,4)+" "+t.creator;
+}
+function trackerLinks(t) {
+  const block = node("div",null,"fine");
+  block.append(link(trackerCredit(t),t.doi)," · ",link(t.license,t.licenseUrl),
+    node("p",t.changes),links(...t.records.map(r => link(r.id+" · "+r.label,r.url))));
+  return block;
+}
 function csv(s, evidence) {
   const rows = [["stop","date","place","latitude","longitude","location_type","field","value","sources"],
     ...[...evidence.rows,{label:"Interpretation",value:evidence.limit}].map(r =>
       [s.id,s.date,s.place,s.lat ?? "",s.lon ?? "",s.examples ? "comparison" : "approximate viewing center",r.label,r.value,s.refs.join(" ")]
     )];
+  const t = s.tracker;
+  if (t) {
+    const credit = [trackerCredit(t),t.doi,t.license,t.licenseUrl,t.changes,
+      ...t.records.map(r => r.id+" "+r.url)].join(" · ");
+    rows[0].push("tracker_attribution");
+    for (const row of rows.slice(1)) row.push(credit);
+  }
+  if (s.refs.includes("G08") || s.refs.includes("G11")) {
+    rows[0].push("coordinate_attribution");
+    const credit = s.refs.includes("G11")
+      ? "GeoNames · https://www.geonames.org/ · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/"
+      : "Wikidata contributors · https://www.wikidata.org/ · CC0";
+    for (const row of rows.slice(1)) row.push(credit+" · Rounded map centre");
+  }
   const body = rows.map(row => row.map(x => '"'+String(x).replaceAll('"','""')+'"').join(",")).join("\r\n");
   csvURL = URL.createObjectURL(new Blob(["\uFEFF",body], {type:"text/csv;charset=utf-8"}));
   return link("Download stop CSV",csvURL,s.id+".csv");
@@ -102,6 +125,7 @@ function describe(panel,s,guide) {
   }
   const files=links(csv(s,guide),link("All stops · JSON","../content/stops.json"),
     link("All evidence · JSON","evidence.json"));
+  if (s.tracker) panel.append(trackerLinks(s.tracker));
   if (s.id==="rosling") files.append(link("Life expectancy · CSV","../content/life.csv","life.csv"),source("G03","Gapminder terms"));
   if (s.theme==="Aid" && s.place.includes("Mozambique")) files.append(
     link("Mozambique aid, FY2001–24 · CSV","../content/aid.csv","aid.csv"),source("G06","Series notes"));
@@ -169,6 +193,7 @@ function original(panel,s,guide,video) {
     card.append(details);
   }
   card.append(links(link("Download "+(video?"WebM":"PNG"),media+file,file.split("/")[1]),source("R13","Map & icon credits")));
+  if (s.tracker) card.append(trackerLinks(s.tracker));
   panel.append(card);
 }
 function itemNavigation(panel) {
@@ -278,7 +303,7 @@ export async function showPanel(name,s) {
       original(panel,s,guide,true);
       for (const item of related.filter(x=>x.file.endsWith(".webm"))) panel.append(itemCard(item,true));
       itemNavigation(panel);
-      if (s.id==="cabo" || s.id==="onset") panel.append(links(link("CNN field report · external video, © CNN","https://www.cnn.com/videos/title-2573517")));
+      if (s.id==="cabo" || s.id==="onset") panel.append(links(link("CNN field report · external video, © CNN","https://www.cnn.com/videos/title-2573517"),source("A16","Credit A16")));
       if (guide.recording) {
         const {key,title,url} = guide.recording;
         panel.append(node("h3","Harvard CID · external discussion"),

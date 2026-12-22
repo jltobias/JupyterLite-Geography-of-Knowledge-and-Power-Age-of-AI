@@ -310,7 +310,7 @@
   "P45": {
     "parent": "H30",
     "locator": "Crossref ref23, journal lists 2021 online",
-    "citation": "Oliveira, R. M. V. (2021). Cartas de freiras: Os dois lados de uma crise conventual na Goa setecentista. Prajna: Revista de Culturas Orientais, 1(1), 149–176.",
+    "citation": "Menezes Vigas Oliveira, R. (2021). Cartas de freiras: Os dois lados de uma crise conventual na Goa setecentista. Prajna: Revista de Culturas Orientais, 1(1), 149–176.",
     "url": "https://doi.org/10.56120/prco.v1i1.8",
     "reason": "Compare the competing accounts preserved in the sisters’ letters during the Goa convent crisis."
   },
@@ -996,7 +996,7 @@
   "B03": {
     "parent": "A21",
     "locator": "ref. 22",
-    "citation": "Popay, J., Whitehead, M., Ponsford, R., Egan, M., et al. (2021). Power, control, communities and health inequalities I: theories, concepts and analytical frameworks. Health Promotion International 36, 1253-1263.",
+    "citation": "Popay, J., Whitehead, M., Ponsford, R., Egan, M., & Mead, R. (2021). Power, control, communities and health inequalities I: theories, concepts and analytical frameworks. Health Promotion International, 36(5), 1253–1263.",
     "url": "https://doi.org/10.1093/heapro/daaa133",
     "reason": "Ask whether participation includes control over resources."
   },
@@ -1045,7 +1045,7 @@
   "B10": {
     "parent": "A21",
     "locator": "ref. 73",
-    "citation": "Kerasidou, A. (2019). The role of trust in global health research collaborations. Bioethics 33, 495-501.",
+    "citation": "Kerasidou, A. (2019). The role of trust in global health research collaborations. Bioethics, 33(4), 495–501.",
     "url": "https://doi.org/10.1111/bioe.12536",
     "reason": "Ask how research partners can challenge one another while maintaining trust."
   },

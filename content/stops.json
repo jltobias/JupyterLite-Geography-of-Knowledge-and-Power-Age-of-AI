@@ -150,7 +150,7 @@
       "P45",
       "P43"
     ],
-    "context": "Oliveira compares letters from Magdalena de Santo Agostinho, who represented the rebels, and Brites do Sacramento, who led those loyal to the archbishop. Both sides sought powerful allies. Their correspondence stretches the map of the dispute from Goa to Lisbon.",
+    "context": "Rozely Menezes Vigas Oliveira compares letters from Magdalena de Santo Agostinho, who represented the rebels, and Brites do Sacramento, who led those loyal to the archbishop. Both sides sought powerful allies. Their correspondence stretches the map of the dispute from Goa to Lisbon.",
     "reading": "P45"
   },
   {
@@ -1215,6 +1215,7 @@
     "question": "How could you separate fewer tests from fewer reports?",
     "refs": [
       "A06",
+      "G06",
       "A04",
       "E14",
       "E39",
@@ -1425,6 +1426,29 @@
     "reading": "E16"
   },
   {
+    "id": "nepal-school",
+    "year": 2025,
+    "date": "23 Dec 2025",
+    "place": "Ganeshman Charnath · Nepal",
+    "lat": 26.9,
+    "lon": 86.09,
+    "theme": "Aid",
+    "type": "Field report published",
+    "title": "Who finds the children missing from school?",
+    "story": "Teachers travelled to villages to teach girls who had never attended school. When the US-funded project closed, education officer Chhoti Mukhiya reported that visits stopped and classes broke up. The computers remained, but nobody had the training to use them.",
+    "question": "If an AI system used school attendance to decide where to send teachers, how would a girl who had never enrolled enter the count?",
+    "refs": [
+      "A51",
+      "G08",
+      "A50",
+      "D21",
+      "P34"
+    ],
+    "context": "Banerjee and colleagues studied obstacles to local participation in education in India. In Nepal, ask who could tell the municipality which children still needed a class, and who could pay a teacher to return.",
+    "reading": "D21",
+    "review": "the-geography-of-aid-withdrawal-knowledge-loss-and-shifting-power"
+  },
+  {
     "id": "measuring",
     "year": 2025,
     "date": "2025",
@@ -1530,6 +1554,29 @@
     "review": "paul-farmer-and-the-costs-of-care"
   },
   {
+    "id": "quibdo",
+    "year": 2026,
+    "date": "25 Feb 2026",
+    "place": "Quibdó · Chocó, Colombia",
+    "lat": 5.69,
+    "lon": -76.66,
+    "theme": "Aid",
+    "type": "Field report published",
+    "title": "Who can still reach young people in Quibdó?",
+    "story": "In February 2025 a youth programme in Quibdó closed its doors. Young people lost a place to dance, practise leadership and learn business skills. In the Reposo neighbourhood, former participant Luz Mely Moreno described feeling abandoned and said some young people had turned to illegal work.",
+    "question": "Who could offer a young person paid work after the classes ended? Whose account would you seek alongside Moreno’s?",
+    "refs": [
+      "A52",
+      "G11",
+      "A50",
+      "E22",
+      "E19"
+    ],
+    "context": "Christoph Zürcher reviewed research on aid and violence. Apply his question about how far findings travel. What would it take to connect one participant’s account to a change in recruitment across the city?",
+    "reading": "E22",
+    "review": "the-geography-of-aid-withdrawal-knowledge-loss-and-shifting-power"
+  },
+  {
     "id": "deliveries",
     "year": 2026,
     "date": "Apr–May 2026",
@@ -1575,6 +1622,52 @@
     "context": "Althaus and colleagues distinguish 19 ways that event data can go wrong. Consider a district where local reporting stops. A fall in recorded incidents might reflect the loss of observers, a possibility worth checking before drawing conclusions about peace.",
     "reading": "E26",
     "review": "who-names-a-crisis"
+  },
+  {
+    "id": "uganda-tb",
+    "year": 2026,
+    "date": "29 May 2026",
+    "place": "Kampala · Uganda",
+    "lat": 0.33,
+    "lon": 32.61,
+    "theme": "Aid",
+    "type": "Field report published",
+    "title": "Who gets as far as a TB test?",
+    "story": "At Naguru General Hospital, a worker at the entrance asked about coughs and directed people to tuberculosis testing. Across Uganda, cuts cost outreach workers and motorcycle couriers their jobs. Some clinics depended on those riders to carry samples to a laboratory.",
+    "question": "Whose illness might go unrecorded even if an AI system read every X-ray correctly?",
+    "refs": [
+      "A53",
+      "G08",
+      "A50",
+      "P41",
+      "D38"
+    ],
+    "context": "Uganda was also expanding AI-assisted X-ray screening. Gulliford and colleagues distinguish having a service available from being able to use it. Follow a patient from the first conversation through screening to a confirmed result.",
+    "reading": "P41",
+    "review": "the-geography-of-aid-withdrawal-knowledge-loss-and-shifting-power"
+  },
+  {
+    "id": "bamenda",
+    "year": 2026,
+    "date": "11 Jun 2026",
+    "place": "Bamenda · Cameroon",
+    "lat": 5.96,
+    "lon": 10.15,
+    "theme": "Aid",
+    "type": "Field report published",
+    "title": "When does a promised grant arrive?",
+    "story": "Lum Nicole was preparing to open a shop when a US-funded programme closed in March 2025. She sought farm work while she waited. Catholic Relief Services later secured private funding and trainees received a single payment of 100,000 CFA francs each, less than they had expected.",
+    "question": "If a register says “paid”, where would you look for the cost of waiting? Who could renegotiate the terms?",
+    "refs": [
+      "A54",
+      "G11",
+      "A50",
+      "B03",
+      "E10"
+    ],
+    "context": "Popay and colleagues ask how much control communities have over resources. In Bamenda, compare the trainee’s freedom to choose a business with the funder’s power to decide how much money was available and when.",
+    "reading": "B03",
+    "review": "the-geography-of-aid-withdrawal-knowledge-loss-and-shifting-power"
   },
   {
     "id": "xolobeni",
@@ -1745,6 +1838,8 @@
     "question": "If a partner wanted to train an AI model on health records, who could refuse? Who would benefit from its use?",
     "refs": [
       "A22",
+      "A28",
+      "A50",
       "A26",
       "A27",
       "A12",

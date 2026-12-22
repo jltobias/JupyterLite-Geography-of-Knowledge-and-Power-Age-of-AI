@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / "_build"
 SITE = WORK / "site"
 NOTEBOOKS = ROOT / "content"
+PUBLIC_SITE = "https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/"
 
 
 def package_notices():
@@ -56,7 +57,7 @@ def chapter_links(book):
 
 
 def page(name):
-    """Render the two trusted local Markdown documents with stable anchors."""
+    """Render the trusted local Markdown documents with stable anchors."""
     md = MarkdownIt("commonmark", {"html": True}).enable("table")
     tokens = md.parse((ROOT / f"{name}.md").read_text(encoding="utf-8"))
     for i, token in enumerate(tokens):
@@ -66,10 +67,12 @@ def page(name):
         for child in token.children or []:
             if child.type == "link_open":
                 href = child.attrGet("href")
-                if href.startswith(("README.md", "REFERENCES.md")):
+                if href.startswith(("README.md", "REFERENCES.md", "CITATION_AUDIT.md")):
                     child.attrSet("href", href.replace(".md", ".html", 1))
-                elif href.startswith("http://127.0.0.1:8000/"):
-                    child.attrSet("href", href.removeprefix("http://127.0.0.1:8000/"))
+                elif href.startswith((PUBLIC_SITE, "http://127.0.0.1:8000/")):
+                    # GitHub documents need absolute links. Each built edition
+                    # should open its own tours, including a preview before publication.
+                    child.attrSet("href", href.removeprefix(PUBLIC_SITE).removeprefix("http://127.0.0.1:8000/"))
                 elif href.endswith(".ipynb") and href.startswith("content/"):
                     child.attrSet("href", "lite/lab/index.html?path=" + Path(href).name)
                 elif href == "book/index.md":
@@ -77,7 +80,7 @@ def page(name):
     html = md.renderer.render(tokens, md.options, {})
     doc = f"""<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{name.title()} · Geography of Knowledge and Power</title>
+<title>{name.replace('_', ' ').title()} · Geography of Knowledge and Power</title>
 <style>
 body{{max-width:54rem;padding:1.5rem;margin:auto;background:#f8f5ec;color:#122f40;
 font:1.04rem/1.65 system-ui;overflow-wrap:anywhere}}
@@ -100,7 +103,7 @@ def build():
     for folder in ("storymap", "assets", "content", "scripts", "book"):
         shutil.copytree(ROOT / folder, SITE / folder, dirs_exist_ok=True,
                         ignore=shutil.ignore_patterns("__pycache__", ".ipynb_checkpoints"))
-    for name in ("README", "REFERENCES"):
+    for name in ("README", "REFERENCES", "CITATION_AUDIT"):
         page(name)
     shutil.copy2(ROOT / "requirements.txt", SITE)
     (SITE / "index.html").write_text(
@@ -113,6 +116,7 @@ def build():
     lab = WORK / "lab-content"
     shutil.copytree(NOTEBOOKS, lab, dirs_exist_ok=True)
     shutil.copy2(ROOT / "REFERENCES.md", lab)
+    shutil.copy2(ROOT / "CITATION_AUDIT.md", lab)
     # On Windows, --user installations can put the kernel outside sys.prefix.
     # Include just the requested kernel, without unrelated local extensions.
     ext = "@jupyterlite/pyodide-kernel-extension"
@@ -134,6 +138,10 @@ def build():
         shutil.copy2(ROOT / "assets" / "atlas-of-power.png", book)
         subprocess.run(["jupyter-book", "build", str(book), "--all", "-W"], cwd=WORK, check=True)
         shutil.copytree(book / "_build" / "html", SITE / "book", dirs_exist_ok=True)
+        for notebook in NOTEBOOKS.glob("*.ipynb"):
+            chapter = SITE / "book" / notebook.with_suffix(".html").name
+            html = chapter.read_text(encoding="utf-8")
+            chapter.write_text(html.replace(f'href="{PUBLIC_SITE}', 'href="../'), encoding="utf-8")
     print(f"Ready to serve {SITE}")
 
 

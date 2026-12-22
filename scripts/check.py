@@ -1,11 +1,15 @@
 """Check the local site after a build, without contacting any upstream service."""
+import argparse
 import csv
 from functools import cache
+from hashlib import sha256
 from html.parser import HTMLParser
+import io
 import json
 from pathlib import Path
 import re
 from urllib.parse import parse_qsl, urlsplit
+from zipfile import ZipFile
 
 if __package__:
     from .sync_citations import cite_readings, collections, credit_media, reading_paths, synchronize
@@ -54,15 +58,20 @@ def check_resources(stops, refs):
             else:
                 assert "G09" in stop["refs"] and item["credit"].split(" · ")[0] in citation, key
     illustrated = set()
+    credited = set()
     for item in collections():
         assert item["stops"] and set(item["stops"]) <= ids
         assert all(item[k].strip() for k in ("title", "alt", "creator", "caption"))
         assert all(item[k].startswith("https://") for k in ("source", "rights"))
         path = root / item["file"]
         assert path.is_file() and path.stat().st_size > 0, path
+        credited.add(item["file"])
         if path.suffix in {".jpg", ".png"}:
             illustrated.update(item["stops"])
     assert illustrated == ids, ids - illustrated
+    files = {p.relative_to(ROOT / "assets/media").as_posix()
+             for p in (ROOT / "assets/media").glob("*/*") if p.is_file() and p.parent.name != "atlas"}
+    assert files == credited, files ^ credited
     for key, guide in guides.items():
         assert guide["limit"] and len(guide["rows"]) == 3, key
         for row in guide["rows"]:
@@ -72,7 +81,61 @@ def check_resources(stops, refs):
                 assert f.read(4) == magic, key
 
 
-def check():
+def check_tracker(archive, entries):
+    """Match the curated links to the publisher's CSV without distributing the archive."""
+    with ZipFile(archive) as bundle:
+        raw = bundle.read("the-aid-report-impact-tracker-v1.0-2026-08-18.csv")
+    assert sha256(raw).hexdigest() == "69e91c83076736eabf16fef45ce8cdceadbd23bdbb934c87b064ac5b3c71c6df"
+    rows = csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline=""))
+    original = {r["impact_id"]: r["impact_details_url"] for r in rows}
+    assert len(original) == 1090
+    for key, url in entries.items():
+        assert original[key] == url, key
+    print(f"Verified {len(entries)} tracker entries against the v1.0 archive.")
+
+
+def check_withdrawal(records, refs, archive):
+    path = ROOT / "content/withdrawal.json"
+    tour = json.loads(path.read_text(encoding="utf-8"))
+    assert (SITE / "content/withdrawal.json").read_bytes() == path.read_bytes()
+    assert tour["title"] in refs and tour["intro"].strip()
+    tracker = tour["tracker"]
+    citation = refs.split('<a id="A50"></a>', 1)[1].splitlines()[0]
+    for field in ("title", "creator", "version", "doi", "license", "licenseUrl"):
+        assert tracker[field] in citation, field
+    assert tracker["changes"].strip()
+    stops = {s["id"]: s for s in records if s["theme"] == "Aid"}
+    route, entries = set(), {}
+    for chapter in tour["chapters"]:
+        assert chapter["title"] and chapter["stops"]
+        for step in chapter["stops"]:
+            key = step["id"]
+            assert key not in route and key in stops and step["note"] and step["label"], key
+            route.add(key)
+            if "link" in step:
+                url = urlsplit(step["link"]["url"])
+                target = SITE / "storymap" / url.path
+                assert target.is_file(), key
+                if url.fragment:
+                    assert url.fragment in Page(target).ids, key
+                if url.query:
+                    assert (SITE / "lite/files" / dict(parse_qsl(url.query))["path"]).is_file()
+            if "records" in step:
+                assert "A50" in stops[key]["refs"], key
+                for entry in step["records"]:
+                    tag = entry["id"]
+                    assert re.fullmatch(r"TAR-\d{4}", tag) and tag not in entries
+                    assert entry["label"] and entry["url"].startswith("https://www.theaidreport.us/")
+                    assert f'[{tag}]({entry["url"]})' in refs, tag
+                    entries[tag] = entry["url"]
+    assert set(entries) == set(re.findall(r"TAR-\d{4}", refs))
+    assert len(entries) == 8
+    if archive:
+        check_tracker(archive, entries)
+    return route
+
+
+def check(archive=None):
     # Hundreds of fragment links share the same bibliography and chapter pages.
     page = cache(Page)
     refs = (ROOT / "REFERENCES.md").read_text(encoding="utf-8")
@@ -85,7 +148,20 @@ def check():
     assert set(keys) <= page(SITE / "REFERENCES.html").ids
     assert "six-thinkers-on-power-and-health" in page(SITE / "REFERENCES.html").ids
     assert {f"REFERENCES.html#{key}" for key in keys} <= set(page(SITE / "README.html").links)
+    # JupyterLite lists some dependencies without extracting their notices.
+    supplement = set((SITE / "assets/frontend-notices.txt").read_text(encoding="utf-8").splitlines())
+    for folder in ("build", "extensions/@jupyterlite/pyodide-kernel-extension/static"):
+        manifest = SITE / "lite" / folder / "third-party-licenses.json"
+        packages = json.loads(manifest.read_text(encoding="utf-8"))["packages"]
+        missing = {f'{p["name"]}@{p["versionInfo"]}' for p in packages if not p.get("extractedText")}
+        assert missing <= supplement, ("Check frontend notices", missing - supplement)
     records = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
+    withdrawal = check_withdrawal(records, refs, archive)
+    # Source keys can also appear in prose, embedded UI links and notebooks.
+    for path in [*ROOT.glob("*.md"), *ROOT.glob("assets/*.md"),
+                 *ROOT.glob("book/*.md"), *ROOT.glob("storymap/*.*"), *ROOT.glob("content/*.ipynb")]:
+        cited = set(re.findall(r"\b[HTAIGRMPDEB]\d\d\b", path.read_text(encoding="utf-8")))
+        assert cited <= set(keys), (path, cited - set(keys))
     primary = {k for k in keys if k.startswith("T")}
     assert len(primary) >= 12 and primary == {k for s in records for k in s["refs"] if k.startswith("T")}
     readings = reading_paths()
@@ -138,12 +214,12 @@ def check():
         if path.suffix == ".ipynb":
             chapter = SITE / "book" / path.with_suffix(".html").name
             assert f"../lite/lab/index.html?path={path.name}" in page(chapter).links
-            sources = re.findall(r"\b[HTAIGRMPDEB]\d\d\b", path.read_text(encoding="utf-8"))
-            assert set(sources) <= set(keys), path
     assert (SITE / "lite/files/REFERENCES.md").read_text(encoding="utf-8") == refs
+    assert (SITE / "lite/files/CITATION_AUDIT.md").read_bytes() == (ROOT / "CITATION_AUDIT.md").read_bytes()
 
-    tours = {s["theme"] for s in records} | {"All"}
-    for path in [SITE / "README.html", SITE / "REFERENCES.html", *SITE.glob("storymap/*.html")]:
+    tours = {s["theme"] for s in records} | {"All", "Withdrawal"}
+    for path in [SITE / "README.html", SITE / "REFERENCES.html", SITE / "CITATION_AUDIT.html",
+                 *SITE.glob("storymap/*.html")]:
         for href in page(path).links:
             url = urlsplit(href.removeprefix(PUBLIC_SITE))
             if url.scheme or url.netloc:
@@ -163,7 +239,9 @@ def check():
                 assert params.get("view", "globe") in {"map", "globe"}, href
                 tour = params.get("tour", "All")
                 assert tour in tours, href
-                if "stop" in params:
+                if "stop" in params and tour == "Withdrawal":
+                    assert params["stop"] in withdrawal, href
+                elif "stop" in params:
                     assert any(s["id"] == params["stop"] and
                                (tour == "All" or s["theme"] == tour) for s in records), href
             elif url.fragment:
@@ -172,4 +250,6 @@ def check():
 
 
 if __name__ == "__main__":
-    check()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--tracker", type=Path, help="Optional local Impact Tracker v1.0 ZIP from A50")
+    check(parser.parse_args().tracker)

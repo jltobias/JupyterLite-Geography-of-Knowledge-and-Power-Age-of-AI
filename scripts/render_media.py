@@ -52,6 +52,10 @@ def main():
     ids = parser.parse_args().ids
     stops = {s["id"]: s for s in read("content/stops.json")}
     evidence = read("storymap/evidence.json")
+    tour = read("content/withdrawal.json")
+    tracker = tour["tracker"]
+    records = {s["id"]: s["records"] for chapter in tour["chapters"]
+               for s in chapter["stops"] if "records" in s}
     if set(ids) - set(evidence):
         parser.error("Unknown stop ID")
     OUT.mkdir(parents=True, exist_ok=True)
@@ -68,7 +72,14 @@ def main():
                 guide = evidence[stop["id"]]
                 sources = guide.get("sources") or [k for k in stop["refs"] if k[0] in "HAIG"]
                 examples = [stops[key] for key in stop.get("examples", [])]
-                render(page, {**stop, **guide, "refs": sources, "examples": examples})
+                credit = ""
+                if stop["id"] in records:
+                    keys = " / ".join(r["id"] for r in records[stop["id"]])
+                    credit = (f"Adapted from {tracker['creator']} · Impact Tracker v{tracker['version']} · "
+                              f"{tracker['license']} · {tracker['doi']} · {keys}")
+                    if "G11" in stop["refs"]:
+                        credit += " · Map centre © GeoNames"
+                render(page, {**stop, **guide, "refs": sources, "examples": examples, "credit": credit})
         browser.close()
 
 

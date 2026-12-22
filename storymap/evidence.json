@@ -322,6 +322,7 @@
     "limit": "The policy date alone cannot date the interruption at an individual clinic."
   },
   "tests": {
+    "sources": ["A06","A04"],
     "rows": [
       {"icon": "hospital", "label": "Scope", "value": "UNAIDS reported on Mozambique in April 2025."},
       {"icon": "doctor", "label": "Service", "value": "Testing capacity came under pressure."},
@@ -497,6 +498,7 @@
     "limit": "The comparison uses a planning target. It cannot tell us how many eligible children in each district missed vaccination."
   },
   "pepfar": {
+    "sources": ["A22","A26","A27","A28","A50"],
     "rows": [
       {"icon": "library", "label": "Reporting", "value": "HIV testing totals remained in FY2025 Q1 and Q2."},
       {"icon": "residential-community", "label": "Breakdowns", "value": "PEPFAR dropped key-population breakdowns."},
@@ -641,5 +643,41 @@
       {"icon": "roadblock", "label": "Access", "value": "A building on a map may no longer offer care."}
     ],
     "limit": "The account describes flood damage. It does not establish a change caused by an aid withdrawal."
+  },
+  "nepal-school": {
+    "sources": ["A51","A50"],
+    "rows": [
+      {"icon": "school", "label": "Outreach", "value": "Teachers took lessons to villages where girls had missed school."},
+      {"icon": "village", "label": "Closure", "value": "A municipal officer reported that visits and classes ended."},
+      {"icon": "information", "label": "Blind spot", "value": "An attendance list can miss children who never enrolled."}
+    ],
+    "limit": "One officer’s account cannot tell us how many girls across Nepal lost access to education."
+  },
+  "quibdo": {
+    "sources": ["A52","A50"],
+    "rows": [
+      {"icon": "town", "label": "Quibdó", "value": "The local youth programme closed in February 2025."},
+      {"icon": "residential-community", "label": "Testimony", "value": "A participant described a loss of support in her neighbourhood."},
+      {"icon": "information", "label": "Two entries", "value": "The two selected tracker entries draw on the same speaker."}
+    ],
+    "limit": "These accounts cannot establish how recruitment or control of territory changed across Quibdó."
+  },
+  "uganda-tb": {
+    "sources": ["A53","A50"],
+    "rows": [
+      {"icon": "entrance", "label": "Referral", "value": "A cough desk in Kampala connected patients to testing."},
+      {"icon": "hospital", "label": "Transport", "value": "Riders carried samples from smaller clinics to laboratories."},
+      {"icon": "doctor", "label": "Screening", "value": "Uganda expanded AI-assisted X-ray screening as outreach weakened."}
+    ],
+    "limit": "The pin marks a hospital. The reports on staffing, transport and AI cover a wider network."
+  },
+  "bamenda": {
+    "sources": ["A54","A50"],
+    "rows": [
+      {"icon": "shop", "label": "Plan", "value": "A trainee expected start-up money for a shop."},
+      {"icon": "watch", "label": "Delay", "value": "After the March 2025 closure she looked for farm work."},
+      {"icon": "bank", "label": "Payment", "value": "A private funder enabled a smaller payment of 100,000 CFA francs."}
+    ],
+    "limit": "A payment record alone cannot show whether the original business plans were still possible."
   }
 }

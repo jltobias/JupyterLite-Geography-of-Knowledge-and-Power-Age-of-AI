@@ -1,0 +1,144 @@
+{
+  "title": "The Geography of Aid Withdrawal, Knowledge Loss and Shifting Power",
+  "intro": "When a programme ends, who still knows which families need help? Follow the money, the people who kept the records and the decisions that changed hands.",
+  "tracker": {
+    "title": "The Aid Report — Impact Tracker",
+    "creator": "The Aid Report / Devex",
+    "version": "1.0",
+    "released": "2026-08-18",
+    "doi": "https://doi.org/10.7910/DVN/NBVE6D",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "The atlas selected records, retained their identifiers and links, and added labels, summaries and questions."
+  },
+  "references": "https://jltobias.github.io/JupyterLite-Geography-of-Knowledge-and-Power-Age-of-AI/REFERENCES.html",
+  "chapters": [
+    {
+      "title": "The funding decision",
+      "stops": [
+        {
+          "id": "pause",
+          "label": "Washington, DC",
+          "note": "Start with the date of the order. Then compare what clinics reported in Mozambique with the accounts collected by The Aid Report. Places with fewer reporters can disappear from the record even when needs grow.",
+          "link": {
+            "label": "How to read the eight tracker entries",
+            "url": "../REFERENCES.html#the-geography-of-aid-withdrawal-knowledge-loss-and-shifting-power"
+          }
+        },
+        {
+          "id": "tests",
+          "label": "Mozambique",
+          "note": "USAID disbursed $545.8 million across programmes in Mozambique in FY2024. That national figure gives a starting point. To explain a gap in testing, follow the work of reaching a patient.",
+          "link": {
+            "label": "Mozambique funding · FY2001–24",
+            "url": "../content/aid.csv"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Reaching people",
+      "stops": [
+        {
+          "id": "uganda-tb",
+          "label": "Kampala",
+          "note": "A missing courier can break the link between a patient and a lab. In Nepal, a teacher’s visit also connected a household to a public service.",
+          "records": [
+            {
+              "id": "TAR-0215",
+              "label": "Outreach staff",
+              "url": "https://www.theaidreport.us/as-a-result-of-us-aid-cuts-many-staff-supporting-field-outreach"
+            },
+            {
+              "id": "TAR-0218",
+              "label": "Sample transport",
+              "url": "https://www.theaidreport.us/a-number-of-motorcycle-riders-who-transported-tuberculosis-samples"
+            }
+          ]
+        },
+        {
+          "id": "nepal-school",
+          "label": "Ganeshman Charnath",
+          "note": "A teacher could learn who was missing by visiting a village. Now consider a different way to lose that knowledge, when the reporting form itself changes.",
+          "records": [
+            {
+              "id": "TAR-0889",
+              "label": "Village classes",
+              "url": "https://www.theaidreport.us/regarding-a-closed-education-project-a-local-nepali-government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gaps in the record",
+      "stops": [
+        {
+          "id": "pepfar",
+          "label": "Uganda · HIV",
+          "note": "The tracker entry describes a global change in HIV reporting. Uganda is one place to ask what a total can hide. In Mozambique, entire clinics drop out of the figures.",
+          "records": [
+            {
+              "id": "TAR-0961",
+              "label": "HIV reporting",
+              "url": "https://www.theaidreport.us/as-a-result-of-us-foreign-aid-funding-cuts-pepfar-has-stopped-collecting"
+            }
+          ]
+        },
+        {
+          "id": "moz-treatment",
+          "label": "Cabo Delgado",
+          "note": "Imagine an AI tool sends staff where it sees the most patients. Who could challenge its recommendation on behalf of a clinic that stopped reporting?"
+        }
+      ]
+    },
+    {
+      "title": "Who sets the terms?",
+      "stops": [
+        {
+          "id": "quibdo",
+          "label": "Quibdó",
+          "note": "Two entries here draw on the same voice. Counting them as independent witnesses would give a misleading impression of what we know about the choices young people faced.",
+          "records": [
+            {
+              "id": "TAR-0641",
+              "label": "Loss of support",
+              "url": "https://www.theaidreport.us/a-former-participant-in-a-usaid-activity-in-quibd-colombia-said"
+            },
+            {
+              "id": "TAR-0647",
+              "label": "Work after closure",
+              "url": "https://www.theaidreport.us/according-to-a-former-participant-of-a-usaid-youth-empowerment"
+            }
+          ]
+        },
+        {
+          "id": "bamenda",
+          "label": "Bamenda",
+          "note": "Put the account of the delay beside the account of the payment. A replacement funder could change the amount. What changes when a government can plan for the handover?",
+          "records": [
+            {
+              "id": "TAR-0169",
+              "label": "Delayed capital",
+              "url": "https://www.theaidreport.us/delays-to-a-us-funded-livelihood-program-forced-a-woman-in-northwest-cameroon"
+            },
+            {
+              "id": "TAR-0175",
+              "label": "Private funding",
+              "url": "https://www.theaidreport.us/a-private-funder-enabled-an-organization-in-northwest-cameroon"
+            }
+          ]
+        },
+        {
+          "id": "sri-lanka",
+          "label": "Sri Lanka",
+          "note": "Look back to a planned Gavi transition in 2016. Return to one earlier stop and name the service to protect, the evidence residents would need and who could act on it.",
+          "link": {
+            "label": "Compare accounts in the Python lab",
+            "url": "../lite/lab/index.html?path=05-aid.ipynb"
+          }
+        }
+      ]
+    }
+  ]
+}

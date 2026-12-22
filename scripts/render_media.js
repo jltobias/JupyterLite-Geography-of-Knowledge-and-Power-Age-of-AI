@@ -136,7 +136,8 @@ function plate() {
   rect(65,748,1310,2,"#9ab9ae");
   text(s.type==="Scenario"?"IMAGINED CASE":"EVIDENCE LIMIT",65,788,21,coral,217);
   text(s.refs.join("  ·  "),65,830,21,green,217);
-  text(s.limit,310,781,29,ink,1060,3,"italic Georgia");
+  text(s.limit,310,781,29,ink,1060,s.credit ? 2 : 3,"italic Georgia");
+  if (s.credit) text(s.credit,65,867,18,green,1310,1,"normal Arial");
   return imageData();
 }
 function frame(part,t) {
@@ -162,6 +163,10 @@ function frame(part,t) {
   text(last?s.limit:row.value,452,251+delta,36,ink,467,5,"normal Georgia");
   c.restore();
   text(s.refs.join("   /   "),454,486,17,green,420);
+  if (s.credit) {
+    rect(0,509,960,31,navy);
+    text(s.credit,480,517,15,paper,932,1,"normal Arial","center");
+  }
   return imageData();
 }
 function sequence(part,n) {

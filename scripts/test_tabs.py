@@ -104,6 +104,75 @@ def check_introduction(page, url, stops):
         assert page.locator("#title").inner_text() == next(s["title"] for s in stops if s["theme"] == tour)
 
 
+def check_withdrawal(page, url, stops):
+    tour = json.loads((ROOT / "content/withdrawal.json").read_text(encoding="utf-8"))
+    route = [(i, step) for i, chapter in enumerate(tour["chapters"]) for step in chapter["stops"]]
+    records = {s["id"]: s for s in stops}
+
+    def wait_for_stop(key):
+        page.locator(f'#data a[download="{key}.csv"]').wait_for()
+        assert page.locator("#title").inner_text() == records[key]["title"], key
+        assert all(param in page.url for param in ("tour=Withdrawal", "view=map", "tab=data")), key
+
+    page.goto(url + "../CITATION_AUDIT.html")
+    page.locator('a[href$="#tour=Withdrawal"]').click()
+    guide = page.locator("#tour-guide")
+    guide.wait_for()
+    assert page.url == url + "#tour=Withdrawal"
+    page.locator("#flat").click()
+    page.locator('#flat[aria-pressed="true"]').wait_for()
+    page.locator("#tab-data").click()
+    assert page.locator("#theme").input_value() == "Withdrawal"
+    assert page.locator("#tour-title").text_content() == tour["title"]
+    assert route[0][1]["id"] == "pause" and page.locator("#back").is_disabled()
+    chapters = page.locator("#chapters button")
+    assert chapters.count() == len(tour["chapters"])
+    for index, (chapter, step) in enumerate(route):
+        if index:
+            page.locator("#next").click()
+        key = step["id"]
+        wait_for_stop(key)
+        reading = records[key]["reading"]
+        assert page.locator("#sources .featured").get_attribute("href") == "../REFERENCES.html#" + reading, key
+        assert step["label"] in page.locator("#timeline [aria-current=step]").text_content(), key
+        assert step["note"] in page.locator("#tour-note").text_content(), key
+        assert chapters.nth(chapter).get_attribute("aria-current") == "step", key
+        if "records" in step:
+            tracker = tour["tracker"]
+            assert page.locator(f'#data a[href="{tracker["doi"]}"]').is_visible()
+            assert page.locator(f'#data a[href="{tracker["licenseUrl"]}"]').is_visible()
+            with page.expect_download() as result:
+                page.locator(f'#data a[download="{key}.csv"]').click()
+            with result.value.path().open(encoding="utf-8-sig", newline="") as f:
+                rows = list(csv.DictReader(f))
+            for record in step["records"]:
+                assert page.locator(f'#tour-records a[href="{record["url"]}"]').is_visible()
+                for row in rows:
+                    credit = row["tracker_attribution"]
+                    assert all(v in credit for v in (tracker["doi"], tracker["licenseUrl"],
+                                                     record["id"], record["url"])), key
+                    if "G11" in records[key]["refs"]:
+                        assert "GeoNames" in row["coordinate_attribution"]
+    assert page.locator("#next").is_disabled()
+    page.locator("#back").click()
+    wait_for_stop(route[-2][1]["id"])
+    original = page.viewport_size
+    page.set_viewport_size({"width": 360, "height": 780})
+    for i, chapter in enumerate(tour["chapters"]):
+        chapters.nth(i).click()
+        first = chapter["stops"][0]["id"]
+        wait_for_stop(first)
+        assert "stop=" + first in page.url
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.reload()
+    wait_for_stop(tour["chapters"][-1]["stops"][0]["id"])
+    assert guide.is_visible() and page.locator("#flat").get_attribute("aria-pressed") == "true"
+    page.locator("#theme").select_option("All")
+    guide.wait_for(state="hidden")
+    assert page.locator("#title").inner_text() == stops[0]["title"]
+    page.set_viewport_size(original)
+
+
 def run(page, root):
     url = root + "storymap/"
     stops = json.loads((ROOT / "content/stops.json").read_text(encoding="utf-8"))
@@ -114,6 +183,7 @@ def run(page, root):
     page.on("response", lambda r: problems.append(f"{r.status} {r.url}") if r.status >= 400 else None)
     page.set_default_timeout(30000)
     check_introduction(page, url, stops)
+    check_withdrawal(page, url, stops)
     page.goto(url + "#tour=Aid&stop=onset&tab=data")
     page.locator('#data a[download="onset.csv"]').wait_for()
     assert page.get_by_role("tab").all_inner_texts() == ["Maps", "Data", "Video", "Images", "References"]

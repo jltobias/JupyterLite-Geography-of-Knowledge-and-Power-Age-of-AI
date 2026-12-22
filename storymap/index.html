@@ -23,15 +23,21 @@
   </nav>
 </header>
 <main>
-  <section class="route" aria-label="Timeline">
+  <section class="route" aria-label="Tour and stops">
     <label>Tour
       <select id="theme">
         <option value="All">Full history</option><option value="Space">Space &amp; power</option>
-        <option value="Aid">Aid &amp; power</option><option value="AI">AI &amp; inequality</option>
+        <option value="Aid">Aid &amp; power</option><option value="Withdrawal">Aid withdrawal</option>
+        <option value="AI">AI &amp; inequality</option>
         <option value="Futures">Future scenarios</option>
       </select>
     </label>
     <div id="timeline" aria-label="Choose a stop"></div>
+  </section>
+  <section id="tour-guide" aria-labelledby="tour-title" hidden>
+    <h2 id="tour-title"></h2>
+    <p id="tour-intro"></p>
+    <div id="chapters" role="group" aria-label="Jump to a chapter"></div>
   </section>
   <article class="spread" aria-labelledby="title" tabindex="-1">
     <div class="opening">
@@ -59,6 +65,10 @@
         <p id="story"></p>
         <p id="context"></p>
         <blockquote id="question"></blockquote>
+        <aside id="tour-trace" aria-label="Follow the evidence" hidden>
+          <p id="tour-note"></p>
+          <div id="tour-records"></div>
+        </aside>
         <a id="overview-reading" hidden>Read the argument for the atlas →</a>
       </div>
       <div id="sources"></div>
@@ -84,7 +94,11 @@
       <section id="references" role="tabpanel" aria-labelledby="tab-references" tabindex="0" hidden></section>
     </section>
   </article>
-  <footer><span>Dates are ordered by stop. Distances on the timeline do not represent elapsed time.</span>
+  <footer><span id="timeline-key">Dates are ordered by stop. Distances on the timeline do not represent elapsed time.</span>
+    <span id="tour-key" hidden>Stops follow themes. Gaps in reporting can hide harm.
+      <a href="../REFERENCES.html#the-geography-of-aid-withdrawal-knowledge-loss-and-shifting-power">Tour sources and methods</a> ·
+      <a href="../REFERENCES.html#A50">Impact Tracker v1.0 · CC BY 4.0</a>
+    </span>
     <span>Modern coastlines · Made with <a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="../README.html#data-sources-and-attributions">Credits</a></span>
   </footer>
   <noscript>JavaScript is required for the map. Read the <a href="../REFERENCES.html">annotated review</a>.</noscript>

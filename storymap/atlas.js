@@ -7,6 +7,7 @@ const rad = Math.PI / 180;
 const wrap = x => ((x + 180) % 360 + 360) % 360 - 180;
 const clamp = x => Math.max(-89, Math.min(89, x));
 let stops, route, active, points, grid, globe = true, lon, lat, frame;
+let withdrawal;
 
 async function readJSON(path) {
   const result = await fetch(path);
@@ -153,6 +154,50 @@ function showPortrait(portrait) {
   }));
 }
 
+// Chapters revisit dated stops in reading order. Keep one copy of each story
+// so that maps, citations and media agree across the thematic and dated tours.
+function initWithdrawal(tour) {
+  $("tour-title").textContent = tour.title;
+  $("tour-intro").textContent = tour.intro;
+  withdrawal = tour.chapters.flatMap((chapter, index) => {
+    const button = document.createElement("button");
+    button.textContent = (index + 1) + " · " + chapter.title;
+    button.onclick = () => go(chapter.stops[0].id);
+    $("chapters").append(button);
+    return chapter.stops.map(step => {
+      const stop = stops.find(s => s.id === step.id);
+      // The same source credit travels with this stop in every tour.
+      if (step.records) stop.tracker = {...tour.tracker, records:step.records};
+      return {...step, chapter:button, stop};
+    });
+  });
+}
+
+function showChapter(step) {
+  $("timeline-key").hidden = !!step;
+  for (const id of ["tour-guide", "tour-trace", "tour-key"]) $(id).hidden = !step;
+  if (!step) return;
+  for (const button of $("chapters").children) {
+    if (button === step.chapter) button.setAttribute("aria-current","step");
+    else button.removeAttribute("aria-current");
+  }
+  $("tour-note").textContent = step.note;
+  const links = $("tour-records");
+  links.replaceChildren();
+  if (step.records) {
+    const archive = document.createElement("a");
+    archive.href = "../REFERENCES.html#A50";
+    archive.textContent = "The Aid Report";
+    links.append(archive);
+  }
+  for (const item of step.records || (step.link ? [step.link] : [])) {
+    const a = document.createElement("a");
+    a.href = item.url;
+    a.textContent = item.id ? item.label + " · " + item.id : item.label;
+    links.append(a);
+  }
+}
+
 function update() {
   const query = new URLSearchParams(location.hash.slice(1));
   let theme = query.get("tour") || "All";
@@ -160,8 +205,11 @@ function update() {
   const id = query.get("stop");
   if (stops.some(s => s.id === id && s.theme === "Futures")) theme = "Futures";
   $("theme").value = theme;
-  route = stops.filter(s => theme === "All" ? s.theme !== "Futures" : s.theme === theme);
+  const thematic = theme === "Withdrawal";
+  route = thematic ? withdrawal.map(step => step.stop) :
+    stops.filter(s => theme === "All" ? s.theme !== "Futures" : s.theme === theme);
   const i = Math.max(0, route.findIndex(s => s.id === id));
+  showChapter(thematic ? withdrawal[i] : null);
   const changed = active !== route[i];
   const leavingOverview = changed && active?.examples;
   active = route[i];
@@ -179,9 +227,9 @@ function update() {
   const hadFocus = $("timeline").contains(document.activeElement);
   $("timeline").replaceChildren(...route.map((s,index) => {
     const btn = document.createElement("button");
-    btn.textContent = s.date;
-    btn.title = s.title;
-    btn.setAttribute("aria-label", s.date + " · " + s.title);
+    btn.textContent = thematic ? withdrawal[index].label : s.date;
+    btn.title = thematic ? s.date + " · " + s.title : s.title;
+    btn.setAttribute("aria-label", btn.textContent + " · " + btn.title);
     if (i === index) btn.setAttribute("aria-current","step");
     btn.onclick = () => go(s.id);
     return btn;
@@ -198,7 +246,8 @@ function update() {
   citation.textContent = "[" + active.reading + "]";
   citation.setAttribute("aria-label", "Read source " + active.reading + " and its connection to this stop");
   $("context").replaceChildren(active.context + " ",citation);
-  document.title = active.title + " · Geography of Knowledge and Power in the Age of AI";
+  document.title = active.title + " · " +
+    (thematic ? $("tour-title").textContent : "Geography of Knowledge and Power in the Age of AI");
   $("overview-reading").hidden = !active.examples;
   if (active.examples) $("overview-reading").href = "../REFERENCES.html#" + active.review;
   $("sources").textContent = theme === "Futures" ? "Background" : "Sources";
@@ -252,8 +301,10 @@ canvas.onkeydown = e => {
 // Record tab choices in the hash even while the map files are downloading.
 initTabs();
 try {
-  const [data, land] = await Promise.all([readJSON("../content/stops.json"),readJSON("../assets/ne_110m_land.geojson")]);
+  const [data, land, tour] = await Promise.all([readJSON("../content/stops.json"),
+    readJSON("../assets/ne_110m_land.geojson"),readJSON("../content/withdrawal.json")]);
   stops = data;
+  initWithdrawal(tour);
   grid = texture(land);
   $("theme").onchange = () => go("");
   $("reset").onclick = center;

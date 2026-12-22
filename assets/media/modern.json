@@ -93,10 +93,11 @@
     "source": "https://commons.wikimedia.org/wiki/File:Class_room_in_developing_countries.jpg",
     "rights": "https://commons.wikimedia.org/wiki/File:Class_room_in_developing_countries.jpg#Licensing",
     "stops": [
-      "tutoring"
+      "tutoring",
+      "nepal-school"
     ],
     "alt": "Rows of wooden benches and desks facing a board in a classroom, seen from the back.",
-    "caption": "Classroom photographed in 2025, after the tutoring trial. Which resources would this room need to offer the same sessions?"
+    "caption": "An illustrative classroom photographed in 2025. The benches tell us how many children might sit here. Who could tell us which children never reach the room?"
   },
   {
     "key": "M29",
@@ -339,7 +340,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Rainy_sunny_Morning_in_Kampala.jpg",
     "rights": "https://commons.wikimedia.org/wiki/File:Rainy_sunny_Morning_in_Kampala.jpg#Licensing",
     "stops": [
-      "uganda-prevention"
+      "uganda-prevention",
+      "uganda-tb"
     ],
     "alt": "Morning sun breaks through dark clouds above the hills and skyline of Kampala.",
     "caption": "BMKME photographed Kampala from Kanjokya House on 4 July 2024. This view of Uganda’s capital provides geographic context for the national discussion."
@@ -512,5 +514,31 @@
     ],
     "alt": "The brick front and arched windows of West Kilburn Baptist Church face a tree-lined pavement on Carlton Vale.",
     "caption": "Hassocks5489 photographed West Kilburn Baptist Church on Carlton Vale in London on 12 June 2021. This modern view of a nearby street offers a comparison with Doreen Massey’s 1991 account of Kilburn High Road."
+  },
+  {
+    "key": "M63",
+    "file": "modern/quibdo.jpg",
+    "title": "Quibdo - The other side (52427032053)",
+    "creator": "Mussi Katz",
+    "source": "https://commons.wikimedia.org/wiki/File:Quibdo_-_The_other_side_(52427032053).jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Quibdo_-_The_other_side_(52427032053).jpg#Licensing",
+    "stops": [
+      "quibdo"
+    ],
+    "alt": "People gather on steps between riverside houses raised on stilts in Quibdó.",
+    "caption": "Quibdó, 3 October 2022. This riverside view predates the programme closure. The people pictured have no known connection to the account."
+  },
+  {
+    "key": "M64",
+    "file": "modern/bamenda.jpg",
+    "title": "Dirt road in Bamenda",
+    "creator": "Bmnda",
+    "source": "https://commons.wikimedia.org/wiki/File:Dirt_road_in_Bamenda.jpg",
+    "rights": "https://commons.wikimedia.org/wiki/File:Dirt_road_in_Bamenda.jpg#Licensing",
+    "stops": [
+      "bamenda"
+    ],
+    "alt": "A red dirt road passes low buildings and a church sign in Bamenda.",
+    "caption": "Bamenda, 3 January 2017. This street scene predates the grant. What would a shop owner need to know about passing trade before renting a space?"
   }
 ]
